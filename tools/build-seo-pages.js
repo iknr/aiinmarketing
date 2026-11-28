@@ -484,6 +484,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
 <li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is</a></li>
 <li><a href="/blogs/vibe-marketing-course-india-what-you-learn">What a vibe marketing course should teach</a></li>
+<li><a href="/case-studies/seo-case-study-rank-1-google-15-days">Case study: how this page reached first place on Google in 15 days</a></li>
 </ul>`;
   write('vibe-marketing-course.html', page({ theme: 'plum', layout: 'card',
     path: p, title, desc, kicker: 'Vibe marketing course', h1: 'Vibe marketing course in India: direct AI to do the work, then own the result',
@@ -1011,6 +1012,12 @@ ${faqHtml(faq)}
     const t = (/<h1[^>]*>([\s\S]*?)<\/h1>/.exec(h) || [])[1] || f;
     return [f.replace(/\.html$/, ''), t.replace(/<[^>]+>/g, '').trim()];
   });
+  const csDir = path.join(ROOT, 'case-studies');
+  const cases = fs.existsSync(csDir) ? fs.readdirSync(csDir).filter((f) => f.endsWith('.html') && f !== 'index.html').map((f) => {
+    const h = fs.readFileSync(path.join(csDir, f), 'utf8');
+    const t = (/<h1[^>]*>([\s\S]*?)<\/h1>/.exec(h) || [])[1] || f;
+    return [f.replace(/\.html$/, ''), t.replace(/<[^>]+>/g, '').trim()];
+  }) : [];
   const body = `
 <h2 id="main-pages">Main pages</h2>
 <ul><li><a href="/">Home: the AIM program, fee and how to apply</a></li><li><a href="/about">About AIM</a></li><li><a href="/blogs">Blog</a></li><li><a href="/terms">Terms and refund policy</a></li><li><a href="/all-pages">All pages</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul>
@@ -1020,6 +1027,8 @@ ${faqHtml(faq)}
 <ul>${CITIES.map((c) => `<li><a href="/digital-marketing-course/${c.slug}">Digital marketing course in ${esc(c.name)}</a></li>`).join('')}</ul>
 <h2 id="blog-posts">Blog posts</h2>
 <ul>${posts.map(([s, t]) => `<li><a href="/blogs/${s}">${t}</a></li>`).join('')}</ul>
+<h2 id="case-studies">Case studies</h2>
+<ul><li><a href="/case-studies">All case studies</a></li>${cases.map(([s, t]) => `<li><a href="/case-studies/${s}">${t}</a></li>`).join('')}</ul>
 <h2 id="authors">Authors</h2>
 <ul><li><a href="/author/kailasnathr">Kailas Nath R</a></li><li><a href="/author/kautilyaroshan">Kautilya Roshan</a></li></ul>`;
   write('all-pages.html', page({

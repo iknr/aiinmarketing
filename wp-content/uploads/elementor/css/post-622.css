@@ -2945,9 +2945,9 @@ html {
 .elementor-622 .am-lp .rvb-nav button{width:48px;height:48px;border:2px solid #111827;border-radius:50%;background:#fff;color:#111827;font-size:20px;font-weight:800;box-shadow:3px 3px 0 #111827;cursor:pointer;padding:0}
 .elementor-622 .am-lp .rvb-nav button:disabled{opacity:.35;cursor:default;box-shadow:none}
 .elementor-622 .am-lp .rvb-nav button:focus-visible{outline:3px solid #0b4fd6;outline-offset:2px}
-.elementor-622 .am-lp .rvb-list{display:flex !important;grid-template-columns:none !important;gap:16px !important;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 8px 16px 4px !important;margin:0 !important;max-width:none !important;scrollbar-width:thin}
+.elementor-622 .am-lp .rvb-list{display:grid !important;grid-auto-flow:column !important;grid-template-rows:repeat(2,auto) !important;grid-template-columns:none !important;grid-auto-columns:340px !important;gap:16px !important;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 8px 16px 4px !important;margin:0 !important;max-width:none !important;scrollbar-width:thin}
 .elementor-622 .am-lp .rvb-list:focus-visible{outline:3px solid #0b4fd6;outline-offset:4px}
-.elementor-622 .am-lp .rvb-list .am-rv{flex:0 0 340px;scroll-snap-align:start;border:2px solid #111827 !important;border-radius:20px !important;box-shadow:4px 4px 0 #111827 !important;background:#fff !important}
+.elementor-622 .am-lp .rvb-list .am-rv{min-width:0;scroll-snap-align:start;border:2px solid #111827 !important;border-radius:20px !important;box-shadow:4px 4px 0 #111827 !important;background:#fff !important}
 @media (max-width:900px){
  .elementor-622 .am-lp .rvb{padding:36px 0 !important}
  .elementor-622 .am-lp .rvb-in{grid-template-columns:1fr;gap:16px}

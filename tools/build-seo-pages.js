@@ -99,6 +99,17 @@ const GBP_REVIEWS = [
   ['Vivek Jain', 'The classes are well-structured, interactive, and focused on real-world applications.'],
   ['Anirudh Praveen', 'I got hands-on exposure to DV360, CM360, Marketplace Ads, and much more.'],
   ['Aditya Shekhar', 'One of the best mentors a student can have. Highly Recommend.'],
+  ['Rupsha Ray', 'He taught us amazing tools of digital marketing which is actually helpful for our upcoming time.'],
+  ['Hardayal Saw', 'Best training session 6 days for useful information of the digital marketing'],
+  ['Basistha Sahu', 'Sir was so humble, nice and supportive.'],
+  ['Yashwanth Kumar', 'Very much skilled in the subject.'],
+  ['Narsipuram Prasant', 'One of the best trainers of digital marketing.'],
+  ['Rahul Bose', 'Truly a work of a genius.'],
+  ['Joyshree Goswami', 'Kautilya Roshan sir was our trainer! He was very helpful and we have enjoyed his class!!'],
+];
+const LI_HOME = [
+  ['Meena Chalapathi', 'Search, Social and Content Marketing', 'I highly recommend Kautilya Roshan as an expert in problem solving and critical thinking. His work ethics is immaculate.'],
+  ['Sharmila Kommajosyula', 'Amazon and Flipkart PPC Specialist', 'Very patient, calm and extremely knowledgeable person. Excellent trainer and guide.'],
 ];
 const LI_RECS = [
   ['Priyanka Mishra', 'Brand and Integrated Marketing Manager', 'An incredible ability to simplify complex digital marketing concepts and make them practical.'],
@@ -116,9 +127,9 @@ const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 </ul>
 <h2 id="student-reviews">What students and colleagues say</h2>
 <p>These are public reviews of the Adsmentor program and its trainer. AIM is the AI-first program from the same team. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
-<div class="aimb-rev">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, Google review</cite></blockquote>`).join('')}${LI_RECS.map(([n, r, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, ${r}. <a href="${LI_RECS_URL}" target="_blank" rel="noopener">LinkedIn recommendation</a></cite></blockquote>`).join('')}</div>`;
+<div class="aimb-rev" tabindex="0" aria-label="Reviews, scroll sideways">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, <a href="${GBP_URL}" target="_blank" rel="noopener">Google review</a></cite></blockquote>`).join('')}${LI_RECS.concat(LI_HOME).map(([n, r, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, ${r}. <a href="${LI_RECS_URL}" target="_blank" rel="noopener">LinkedIn recommendation</a></cite></blockquote>`).join('')}</div>`;
 const RATING_LINE = `<p class="aimb-rating"><a href="${GBP_URL}" target="_blank" rel="noopener"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 out of 5</strong> from 59 Google reviews of the Adsmentor program &#8599;</a></p>`;
-const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0 22px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
+const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:min(300px,82vw);gap:14px;margin:14px 0 22px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 12px}.aimb-rev blockquote{scroll-snap-align:start}.aimb-rev:focus-visible{outline:3px solid #0b4fd6;outline-offset:3px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
 
 function page(o) {
   const url = SITE + o.path;

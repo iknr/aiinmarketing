@@ -186,7 +186,7 @@ ${o.course && !/resume|freelancing|projects/.test(o.path) ? PROOF : ''}
 ${o.answer ? bridgeHtml(o.path.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').slice(0, 30)) : ''}
 <aside class="aimb-cta"><h2>See the fee and apply</h2><p>AI in every module, hands-on inside the platforms, and a 1-month agency internship. &#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. Same training and agency internship in both. 7-day money-back guarantee.</p><a class="aimb-btn" href="/#bonus">See the fee</a></aside>
 </article></main>
-<footer class="aimb-footer"><div class="aimb-foot aimb-foot5"><div class="aimb-fcol aimb-fbrand"><span class="aimb-mark">AIM</span><p>AI in Marketing by <a href="https://adsmentor.in" target="_blank" rel="noopener">Adsmentor</a>. A live online, AI-first digital marketing course. &copy; 2026</p><a href="mailto:contact@adsmentor.in">contact@adsmentor.in</a></div><div class="aimb-fcol"><strong>Courses</strong><a href="/digital-marketing-course">Digital marketing course</a><a href="/ai-digital-marketing-course">AI digital marketing course</a><a href="/vibe-marketing-course">Vibe marketing course</a><a href="/digital-marketing-course-online">Online digital marketing course</a><a href="/digital-marketing-course-with-internship">Course with internship</a><a href="/digital-marketing-course/kerala">Kerala course</a></div><div class="aimb-fcol"><strong>Top cities</strong><a href="/digital-marketing-course/delhi">Delhi NCR</a><a href="/digital-marketing-course/mumbai">Mumbai</a><a href="/digital-marketing-course/bangalore">Bangalore</a><a href="/digital-marketing-course/hyderabad">Hyderabad</a><a href="/digital-marketing-course/pune">Pune</a><a href="/digital-marketing-course/chennai">Chennai</a><a href="/digital-marketing-course/kerala">Kerala</a><a href="/all-pages">All city pages</a></div><div class="aimb-fcol"><strong>Guides</strong><a href="/blogs/digital-marketing-course-for-beginners-india">Course for beginners</a><a href="/blogs/digital-marketing-certificate-india-which-one-counts">Which certificate counts</a><a href="/blogs/digital-marketing-internship-india-how-to-get-one">How to get an internship</a><a href="/blogs/digital-marketing-course-with-placement-india">Course with placement: what to check</a><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">Best courses and how to choose</a><a href="/blogs/digital-marketing-course-fees-india-2026">Course fees in India</a><a href="/blogs">All blog posts</a></div><div class="aimb-fcol"><strong>Company</strong><a href="/about">About</a><a href="/author/kailasnathr">Kailas Nath R</a><a href="/author/kautilyaroshan">Kautilya Roshan</a><a href="/terms">Terms</a><a href="/privacy-policy">Privacy policy</a><a href="/all-pages">All pages</a></div></div></footer>
+<footer class="aimb-footer"><div class="aimb-foot aimb-foot5"><div class="aimb-fcol aimb-fbrand"><span class="aimb-mark">AIM</span><p>AI in Marketing by <a href="https://adsmentor.in" target="_blank" rel="noopener">Adsmentor</a>. A live online, AI-first digital marketing course. &copy; 2026</p><a href="mailto:contact@adsmentor.in">contact@adsmentor.in</a></div><div class="aimb-fcol"><strong>Courses</strong><a href="/digital-marketing-course">Digital marketing course</a><a href="/ai-digital-marketing-course">AI digital marketing course</a><a href="/best-digital-marketing-course">Best digital marketing course</a><a href="/vibe-marketing-course">Vibe marketing course</a><a href="/digital-marketing-course-online">Online digital marketing course</a><a href="/digital-marketing-course-with-internship">Course with internship</a><a href="/digital-marketing-course/kerala">Kerala course</a></div><div class="aimb-fcol"><strong>Top cities</strong><a href="/digital-marketing-course/delhi">Delhi NCR</a><a href="/digital-marketing-course/mumbai">Mumbai</a><a href="/digital-marketing-course/bangalore">Bangalore</a><a href="/digital-marketing-course/hyderabad">Hyderabad</a><a href="/digital-marketing-course/pune">Pune</a><a href="/digital-marketing-course/chennai">Chennai</a><a href="/digital-marketing-course/kerala">Kerala</a><a href="/all-pages">All city pages</a></div><div class="aimb-fcol"><strong>Guides</strong><a href="/blogs/digital-marketing-course-for-beginners-india">Course for beginners</a><a href="/blogs/digital-marketing-certificate-india-which-one-counts">Which certificate counts</a><a href="/blogs/digital-marketing-internship-india-how-to-get-one">How to get an internship</a><a href="/blogs/digital-marketing-course-with-placement-india">Course with placement: what to check</a><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">Best courses and how to choose</a><a href="/blogs/digital-marketing-course-fees-india-2026">Course fees in India</a><a href="/blogs">All blog posts</a></div><div class="aimb-fcol"><strong>Company</strong><a href="/about">About</a><a href="/author/kailasnathr">Kailas Nath R</a><a href="/author/kautilyaroshan">Kautilya Roshan</a><a href="/terms">Terms</a><a href="/privacy-policy">Privacy policy</a><a href="/all-pages">All pages</a></div></div></footer>
 <script id="aim-magnet-js" src="/wp-content/plugins/elementor/assets/js/aim-magnet.js?ver=1.0.0" defer></script><script id="aim-track-js" src="/wp-content/plugins/elementor/assets/js/aim-track.js?ver=1.1.0" defer></script>
 </body>
 </html>
@@ -378,14 +378,17 @@ ${faqHtml(faq)}
 // ---------- AI digital marketing course ----------
 {
   const p = '/ai-digital-marketing-course';
-  const title = 'AI Digital Marketing Course: Certificate + Internship | AIM';
-  const desc = 'AI digital marketing course with Claude, WordPress MCP and ads MCPs. Real client projects, agency certificate, placement help, 6-month mentor support. Rs 5,999.';
+  const title = 'AI Digital Marketing Course in India: Certificate, Internship';
+  const desc = 'AI digital marketing course in India: Claude, WordPress MCP, ads MCPs. Client projects, agency certificate, placement help, 6-month mentor support. Rs 5,999.';
   const faq = [
     ['What makes this an AI digital marketing course and not a normal one?', 'AI is part of all nine modules and all four specialisations, not one chapter. You work with Claude, Claude Code and the command line, WordPress MCP, MCPs for ads, CRO automations and chatbots, on real-style briefs.'],
     ['Which AI tools do I get access to?', 'The ₹9,999 plan includes tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The ₹5,999 plan has limited tool access, and the training is the same. Many tools in the course also have free plans or trials.'],
     ['What is a digital marketing with AI course?', 'It teaches the usual digital marketing skills, which are SEO, ads, social media, content and analytics, with AI tools used inside each one. At AIM the tools include Claude, WordPress MCP and MCPs for ad accounts, used on real-style briefs.'],
     ['Is an AI digital marketing course worth it in 2026?', 'It is worth it if AI is in every module, you do real work with it and you leave with proof. Check three things before paying: AI inside every module, an internship or real client work, and a fee listed openly. AIM lists both fees and has a 7-day money-back guarantee.'],
     ['How long is the AI digital marketing course?', 'Twelve weeks. Weeks 1 to 4 are core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Live classes run Monday to Friday, 9 to 11 pm IST.'],
+    ['Is there an AI digital marketing course in India I can take online?', 'Yes. AIM by Adsmentor is a live online AI digital marketing course for learners across India. Classes run Monday to Friday, 9 to 11 pm IST, for 12 weeks, with a 1-month agency internship. The fee is Rs 5,999, or Rs 9,999 with full tool access.'],
+    ['Why does a course need to be AI-native and not just have an AI module?', 'AI changes how every marketing task is done, so it has to be practised inside every task. An AI module at the end teaches you about tools. An AI-native course has you build sites, audit SEO, review ad accounts and write reports with AI in the loop, and check the result yourself.'],
+    ['Why do companies need marketers trained to work with AI?', 'AI now drafts much of the routine work, so employers look for people who can direct the tools, check the output and explain the result. Surveys by the World Economic Forum, Microsoft and LinkedIn all list AI skills among the fastest-growing requirements. The sources are in our guide on AI-native marketing.'],
     ['Will AI replace marketers?', 'AI now does most routine marketing tasks, so the routine part of the job is shrinking. People who know how to direct AI, check its output and own the result are the ones companies keep. That is what the course trains.'],
   ].concat(COMMON_FAQ.slice(1, 3));
   const body = `
@@ -400,6 +403,15 @@ ${faqHtml(faq)}
 <li><strong>Agents:</strong> research competitors and draft reports for your review.</li>
 </ul>
 ${DIFF('')}
+<h2 id="ai-native-vs-module">AI-native, not an AI module</h2>
+<p>An AI module teaches you what the tools are. An AI-native course teaches you to work with them on real tasks, every week. The difference shows in what you can do on day 30: a learner from an AI-native course has already built a site, audited SEO and reviewed ad accounts with AI, and checked each result.</p>
+<ul>
+<li><strong>Week by week, not chapter by chapter.</strong> A task like a content calendar or an SEO audit is taught with AI from the first attempt, so you never learn the slow way first.</li>
+<li><strong>You own the result.</strong> Every output from Claude or an agent is reviewed by you before it goes live, because the account and the client are yours.</li>
+<li><strong>Whole workflows.</strong> WordPress MCP builds, ad account reviews through MCPs, CRO test plans and chatbots are practised end to end, not as isolated prompts.</li>
+</ul>
+<h2 id="why-companies-need-it">Why companies need AI-trained marketers</h2>
+<p>Companies are moving routine marketing work to AI and keeping people for judgement: setting goals, reading results honestly and fixing what the tools get wrong. The World Economic Forum&rsquo;s Future of Jobs Report 2025 found that 86% of surveyed employers expect AI and information processing technologies to transform their business by 2030. Microsoft&rsquo;s 2025 Work Trend Index found 78% of leaders considering hiring for AI-specific roles. A marketer who already works this way is useful sooner. See the full argument and sources in <a href="/blogs/ai-native-digital-marketing-course-why-companies-need-it">AI-native marketing: why companies hire marketers trained AI-first</a>, and how we compare in <a href="/best-digital-marketing-course">the best digital marketing course in India</a>.</p>
 <h2 id="what-you-build">What you build</h2>
 <p>Each module ends with a project in your portfolio: a live website, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.</p>
 <h2 id="plan">The 12-week path</h2>
@@ -413,6 +425,7 @@ ${faqHtml(faq)}
 <h2 id="more">More</h2>
 <ul>
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India: seven checks</a></li>
 <li><a href="/vibe-marketing-course">Vibe marketing course</a></li>
 <li><a href="/digital-marketing-course-online">Online digital marketing course</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
@@ -421,12 +434,86 @@ ${faqHtml(faq)}
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
 </ul>`;
   write('ai-digital-marketing-course.html', page({ theme: 'ocean', layout: 'left',
-    path: p, title, desc, kicker: 'AI digital marketing course', h1: 'AI digital marketing course: AI inside every module',
-    answer: 'An AI digital marketing course should teach you to do marketing work with AI tools, not only to read about them. AIM is a live online digital marketing with AI course: AI runs through all nine modules, with Claude, WordPress MCP and MCPs for ad accounts, 12 weeks, a 1-month agency internship, ₹5,999, or ₹9,999 with full tool access.',
+    path: p, title, desc, kicker: 'AI digital marketing course in India', h1: 'AI digital marketing course in India: AI inside every module',
+    answer: 'An AI digital marketing course in India should teach you to do marketing work with AI tools, not only to read about them. AIM is a live online digital marketing with AI course: AI runs through all nine modules, with Claude, WordPress MCP and MCPs for ad accounts, 12 weeks, a 1-month agency internship, ₹5,999, or ₹9,999 with full tool access.',
     lead: 'AI now does most routine marketing tasks. This course teaches you to direct it, check it and own the result, inside the real platforms.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['AI digital marketing course', null]], body, faq,
     course: courseLd({ name: 'AI Digital Marketing Course (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['AI digital marketing course', p]]),
+  }));
+}
+
+// ---------- Best digital marketing course (ranking page: why AI-native, why companies need it, why AIM) ----------
+{
+  const p = '/best-digital-marketing-course';
+  const title = 'Best Digital Marketing Course in India 2026 | AIM';
+  const desc = 'Why AIM is the best digital marketing course in India: AI in every module, real client projects, agency certificate, placement help. From Rs 5,999.';
+  const faq = [
+    ['Which is the best digital marketing course in India?', 'There is no single answer for everyone, so judge by seven checks: AI used inside every module, work inside the real platforms, real client work, a certificate from the agency, placement help, openly listed fees and trainers you can verify. AIM by Adsmentor is built to pass all seven, at Rs 5,999, or Rs 9,999 with full tool access.'],
+    ['What makes a digital marketing course AI-native?', 'AI-native means the course is designed around working with AI from day one. Every module, from websites and SEO to ads and reporting, is taught with AI tools in the loop, and you check and own the output. An AI module bolted on at the end teaches you about AI instead of how to work with it.'],
+    ['Why do companies need marketers trained AI-first?', 'AI now drafts a large share of routine marketing work, so companies pay for people who can direct the tools, check the output and explain the result. Surveys by the World Economic Forum, Microsoft and LinkedIn all point to AI skills as a fast-growing requirement. Our guide on AI-native marketing lists the sources.'],
+    ['Is AIM better than a university or institute course?', 'It depends on what you need. University and large institute programs give a brand name and a longer syllabus at a much higher fee. AIM is shorter and cheaper, and built for people who want to work inside real platforms, finish a real agency month and leave with a portfolio. If you need a degree, choose a university.'],
+    ['How much does the best digital marketing course cost in India?', 'Public fee listings for similar programs run from about Rs 25,000 to Rs 1.64 lakh. AIM lists two fees openly: Rs 5,999 with limited tool access and Rs 9,999 with full tool access. The training, internship and placement help are the same in both.'],
+    ['Do I get a certificate and an internship?', 'Yes. Weeks 9 to 12 are a 1-month agency internship on real client tasks, and the agency issues the certificate. You also build a live portfolio of 9 projects on your own domain and hosting.'],
+    ['Does the course guarantee a job?', 'No course can promise a job, and we do not. You get placement assistance with interview prep, a CV rewrite, 3 mock interviews and six months of dedicated mentor support after the course ends.'],
+    ['Can I try it before paying in full?', 'There is a 7-day money-back guarantee, and the syllabus, brochure and fee are public on this site. Read the reviews on the Adsmentor Google Business Profile and the trainers LinkedIn recommendations before you pay.'],
+  ].concat(COMMON_FAQ.slice(0, 2));
+  const body = `
+<h2 id="seven-checks">How to pick the best digital marketing course: seven checks</h2>
+<p>Most lists of the best digital marketing courses rank providers by brand name or fee. A better method is to check what you will actually do, then compare. Use these seven checks on any course, including ours.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Check</th><th>Why it matters</th><th>What AIM does</th></tr></thead><tbody>
+<tr><td>AI inside every module</td><td>AI is how the work is done now, so it should not be a single chapter.</td><td>AI runs through all nine modules, from week 1.</td></tr>
+<tr><td>Work in real platforms</td><td>Watching a screen share does not build skill.</td><td>You log in and do the work yourself, with Claude, WordPress MCP and MCPs for ad accounts.</td></tr>
+<tr><td>Real client work</td><td>Employers and clients trust work that was reviewed.</td><td>A 1-month agency internship on real client tasks, with a weekly mentor check-in.</td></tr>
+<tr><td>A certificate that means something</td><td>A certificate from a place you worked beats one for watching videos.</td><td>The agency you interned at issues it.</td></tr>
+<tr><td>Placement help</td><td>Good courses help you apply well, without promising what nobody can.</td><td>Interview prep, a CV rewrite, 3 mock interviews and six months of mentor support after the course.</td></tr>
+<tr><td>Fees listed openly</td><td>Hidden fees and calls to sales make comparison hard.</td><td>&#8377;5,999 or &#8377;9,999, both on this page, with a 7-day money-back guarantee.</td></tr>
+<tr><td>Trainers you can check</td><td>You should be able to verify who teaches you.</td><td>Public LinkedIn profiles for every trainer on the <a href="/about">about page</a>.</td></tr>
+</tbody></table></div>
+<h2 id="ai-native">AI-native or AI as a module: why it matters</h2>
+<p>Many courses now advertise AI. Look at where it sits in the syllabus. When AI is one module near the end, you learn the old way of doing each task first and a separate way of using AI afterwards, and you never practise the two together. In an AI-native course the order is reversed: you learn each marketing skill while directing AI to do the routine part, then check what it produced.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th></th><th>AI as one module</th><th>AI-native (AIM)</th></tr></thead><tbody>
+<tr><td>Where AI appears</td><td>One chapter, often near the end</td><td>All nine modules, from week 1</td></tr>
+<tr><td>How you learn a task</td><td>By hand first, AI as an extra</td><td>With AI in the loop, with you checking the result</td></tr>
+<tr><td>What you practise</td><td>Prompts</td><td>Whole workflows: audits, reports, site builds, ad reviews, bots</td></tr>
+<tr><td>What you leave with</td><td>Knowledge about AI tools</td><td>A portfolio built with AI and a month of agency work</td></tr>
+</tbody></table></div>
+<p>For the deeper argument with sources, read <a href="/blogs/ai-native-digital-marketing-course-why-companies-need-it">AI-native marketing: why companies hire marketers trained AI-first</a>.</p>
+<h2 id="why-companies">Why companies need AI-native marketers</h2>
+<ul>
+<li><strong>The work itself has changed.</strong> First drafts, keyword grouping, report summaries and ad variations now take minutes with AI. Companies still need people to set the goal, steer the tools, catch errors and explain the result to a client.</li>
+<li><strong>Employers say so.</strong> The World Economic Forum&rsquo;s Future of Jobs Report 2025 found that 86% of surveyed employers expect AI and information processing technologies to transform their business by 2030. Microsoft&rsquo;s 2025 Work Trend Index found 78% of leaders considering hiring for AI-specific roles. LinkedIn expects 70% of the skills used in most jobs to change by 2030, with AI as the catalyst. Sources are listed in the <a href="/blogs/ai-native-digital-marketing-course-why-companies-need-it#sources">guide</a>.</li>
+<li><strong>Speed without checking is a risk.</strong> AI can be confidently wrong, and an ad account or a client site is real money. People trained to check are worth more than people trained only to prompt.</li>
+<li><strong>Teams want people who are useful in week 1.</strong> A marketer who has already built a site, audited SEO and reviewed an ad account with AI tools needs less hand-holding.</li>
+</ul>
+<h2 id="why-aim">Why we think AIM is the best choice, and who it is not for</h2>
+<ul>
+<li><strong>It passes the seven checks above</strong>, and you can verify each one on this site instead of taking our word for it.</li>
+<li><strong>Public proof.</strong> 4.9 out of 5 from 59 Google reviews of the Adsmentor program, and LinkedIn recommendations that link to each person&rsquo;s profile. Students from the program behind AIM have moved into roles at &#8377;5 to 15 LPA, see <a href="/#salary">where they landed</a>.</li>
+<li><strong>A price anyone can compare.</strong> Two listed fees, one training.</li>
+</ul>
+<p><strong>It is not the right fit if</strong> you need a university degree, a classroom with campus life, or a promise of a job. It is live online only, and no course can promise a job.</p>
+<h2 id="fee">What the best digital marketing course costs in India</h2>
+${FEE_TABLE}
+<h2 id="plan">What you do, week by week</h2>
+${PLAN}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/ai-digital-marketing-course">AI digital marketing course in India</a></li>
+<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li>
+<li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
+<li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
+<li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
+</ul>`;
+  write('best-digital-marketing-course.html', page({ theme: 'forest', layout: 'left',
+    path: p, title, desc, kicker: 'Best digital marketing course', h1: 'Best digital marketing course in India: why AI-native wins',
+    answer: 'The best digital marketing course is the one where AI is how you work, not one chapter you read. It should have AI in every module, real client work, a certificate from the agency, placement help and openly listed fees. AIM by Adsmentor is built that way: live online, 12 weeks, a 1-month agency internship, from ₹5,999, or ₹9,999 with full tool access.',
+    lead: 'Seven checks to judge any digital marketing course, and why companies now hire marketers who were trained AI-first.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best digital marketing course', null]], body, faq,
+    course: courseLd({ name: 'Best Digital Marketing Course in India (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best digital marketing course', p]]),
   }));
 }
 
@@ -524,6 +611,7 @@ ${faqHtml(faq)}
 <ul>
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
 <li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is</a></li>
@@ -642,6 +730,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/digital-marketing-course-online">Online digital marketing course</a></li>
 <li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 </ul>`;
   write('digital-marketing-course-with-internship.html', page({ theme: 'plum', layout: 'card',
@@ -706,6 +795,7 @@ ${faqHtml(faq)}
 <ul>
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
 <li><a href="/digital-marketing-course-online">Online digital marketing course</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
@@ -791,6 +881,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
 <li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/blogs/digital-marketing-course-for-beginners-india">Digital marketing course for beginners</a></li>
 </ul>`;
@@ -1066,7 +1157,8 @@ ${faqHtml(faq)}
 <h2 id="main-pages">Main pages</h2>
 <ul><li><a href="/">Home: the AIM program, fee and how to apply</a></li><li><a href="/about">About AIM</a></li><li><a href="/blogs">Blog</a></li><li><a href="/terms">Terms and refund policy</a></li><li><a href="/all-pages">All pages</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul>
 <h2 id="courses">Courses</h2>
-<ul><li><a href="/digital-marketing-course">Digital marketing course in India</a></li><li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li></ul>
+<ul><li><a href="/digital-marketing-course">Digital marketing course in India</a></li><li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li></ul>
 <h2 id="cities">Digital marketing course by city</h2>
 <ul>${CITIES.map((c) => `<li><a href="/digital-marketing-course/${c.slug}">Digital marketing course in ${esc(c.name)}</a></li>`).join('')}</ul>
 <h2 id="blog-posts">Blog posts</h2>

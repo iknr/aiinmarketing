@@ -39,7 +39,7 @@ const PLAN = `<ul>
 <li><strong>Weeks 1 to 4, core skills with AI in every module:</strong> websites with WordPress and WordPress MCP, SEO and AI search, social media and automations, ads on five platforms, media planning.</li>
 <li><strong>Weeks 5 to 8, four specialisations, all included:</strong> AI Generalist, Marktech, Branding and Content, Performance and Growth.</li>
 <li><strong>Weeks 9 to 12, a 1-month agency internship</strong> on real client tasks, with a certificate issued by the agency.</li>
-<li><strong>Also included:</strong> a live portfolio site on your own domain and hosting, a CV rewrite and 3 mock interviews.</li>
+<li><strong>Also included:</strong> a live portfolio site on your own domain and hosting, a CV rewrite, 3 mock interviews, placement assistance with interview prep, and six months of dedicated mentor support after the course.</li>
 </ul>`;
 
 const NAV = '<nav class="aimb-links" aria-label="Main"><a href="/">Home</a><details class="aimb-dd" name="aimnav"><summary>Courses</summary><div class="aimb-ddp aimb-ddp2"><div><strong>Courses</strong><a href="/digital-marketing-course">Digital marketing course</a><a href="/ai-digital-marketing-course">AI digital marketing course</a><a href="/vibe-marketing-course">Vibe marketing course</a><a href="/digital-marketing-course-online">Online digital marketing course</a></div><div><strong>By city</strong><a href="/digital-marketing-course/delhi">Delhi NCR</a><a href="/digital-marketing-course/mumbai">Mumbai</a><a href="/digital-marketing-course/bangalore">Bangalore</a><a href="/digital-marketing-course/hyderabad">Hyderabad</a><a href="/digital-marketing-course/pune">Pune</a><a href="/digital-marketing-course/chennai">Chennai</a><a href="/digital-marketing-course/kerala">Kerala</a><a href="/all-pages">All city pages</a></div></div></details><details class="aimb-dd" name="aimnav"><summary>Guides</summary><div class="aimb-ddp"><a href="/blogs/digital-marketing-course-for-beginners-india">Course for beginners</a><a href="/blogs/digital-marketing-certificate-india-which-one-counts">Which certificate counts</a><a href="/blogs/digital-marketing-internship-india-how-to-get-one">How to get an internship</a><a href="/blogs/digital-marketing-course-with-placement-india">Course with placement: what to check</a><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">Best courses and how to choose</a><a href="/blogs/digital-marketing-course-fees-india-2026">Course fees in India</a><a href="/blogs/online-vs-classroom-digital-marketing-course">Online vs classroom</a><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing: what you learn</a><a href="/blogs/digital-marketing-course-kerala-what-to-look-for">Course in Kerala: what to look for</a><a href="/blogs">All blog posts</a></div></details><a href="/about">About</a><a class="aimb-apply" href="/#bonus">See the fee</a></nav>';
@@ -91,6 +91,34 @@ const answerHtml = (t) => `<div class="aimb-takeaways"><strong>Short answer</str
 <p class="aimb-small">Free download: <a href="#free-guide-box">The 12-week syllabus</a>, sent to your phone and email.</p>`;
 const bridgeHtml = (k) => `<section class="aimb-bridge"><div class="aimb-bridge-copy"><span class="aimb-bridge-eye">Free download</span><h2 id="free-guide">See the whole 12-week path before you decide</h2><p>The syllabus shows every module, what you build in each and how the agency internship fits in, so you can compare it with any other option.</p><p class="aimb-bridge-link">The full path is &#8377;5,999, or &#8377;9,999 with full tool access, paid only after your onboarding call. <a href="/#bonus">See what is included</a>.</p></div><div id="free-guide-box" class="aimp-mag"><h3>The 12-week syllabus</h3><p>Every module, what you build in each, and how the agency internship fits in. See the whole path before you spend a rupee.</p><form class="aim-magnet-form" method="post" action="/wp-admin/admin-ajax.php" data-file="/wp-content/uploads/2026/11/guides/aim-12-week-syllabus.pdf" novalidate><input type="hidden" name="form_name" value="magnet_syllabus"><input type="hidden" name="form_fields[source]" value="magnet-syllabus"><label for="${k}-syllabus-n">Name</label><input id="${k}-syllabus-n" name="form_fields[name]" type="text" autocomplete="name" placeholder="Your name" required><label for="${k}-syllabus-p">WhatsApp number</label><input id="${k}-syllabus-p" name="form_fields[phone]" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required><label for="${k}-syllabus-e">Email</label><input id="${k}-syllabus-e" name="form_fields[email]" type="email" autocomplete="email" placeholder="you@email.com" required><button type="submit">Send me the syllabus</button><p class="aimp-msg" role="status" hidden></p></form></div></section>`;
 
+
+// ---------- proof: what you finish with + real reviews (Google Business Profile of Adsmentor, LinkedIn recommendations) ----------
+const GBP_URL = 'https://share.google/klspcrG4NiSVKVm7u';
+const LI_RECS_URL = 'https://www.linkedin.com/in/kautilyaroshan/details/recommendations/';
+const GBP_REVIEWS = [
+  ['Vivek Jain', 'The classes are well-structured, interactive, and focused on real-world applications.'],
+  ['Anirudh Praveen', 'I got hands-on exposure to DV360, CM360, Marketplace Ads, and much more.'],
+  ['Aditya Shekhar', 'One of the best mentors a student can have. Highly Recommend.'],
+];
+const LI_RECS = [
+  ['Priyanka Mishra', 'Brand and Integrated Marketing Manager', 'An incredible ability to simplify complex digital marketing concepts and make them practical.'],
+  ['Shikhar Khanna', 'Chief Strategy Officer, Creative and Media', 'Guides students through foundational and advanced topics with remarkable structure, patience and care.'],
+  ['Tamanna Jain', 'Digital Marketing Freelancer', 'His support did not stop when he left the institute. He kept guiding us whenever we needed help.'],
+];
+const REVIEWS_LD = GBP_REVIEWS.map(([n, t]) => ({ '@type': 'Review', author: { '@type': 'Person', name: n }, reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' }, reviewBody: t, publisher: { '@type': 'Organization', name: 'Google' } }));
+const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
+<ul>
+<li><strong>Real live projects:</strong> a project from each of the nine modules, plus a 1-month agency internship on real client tasks.</li>
+<li><strong>Agency certificate:</strong> the internship ends with a certificate issued by the agency you worked at.</li>
+<li><strong>A live portfolio of 9 projects</strong> on your own domain and hosting, ready to show in interviews or to first clients.</li>
+<li><strong>Placement assistance:</strong> interview prep sessions, job application support and guidance, a CV rewrite and 3 mock interviews.</li>
+<li><strong>Six months of dedicated mentor support</strong> after the course ends.</li>
+</ul>
+<h2 id="student-reviews">What students and colleagues say</h2>
+<p>These are public reviews of the Adsmentor program and its trainer. AIM is the AI-first program from the same team. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
+<div class="aimb-rev">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, Google review</cite></blockquote>`).join('')}${LI_RECS.map(([n, r, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, ${r}. <a href="${LI_RECS_URL}" target="_blank" rel="noopener">LinkedIn recommendation</a></cite></blockquote>`).join('')}</div>`;
+const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0 22px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
+
 function page(o) {
   const url = SITE + o.path;
   const ld = [o.course, o.breadcrumb, o.faq && faqLd(o.faq)].filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n');
@@ -125,6 +153,7 @@ ${GTM}<meta charset="UTF-8">
 ${ld}
 ${ORG_SCRIPT}
 ${PLACED_CSS}
+${o.course && !/resume|freelancing|projects/.test(o.path) ? PROOF_CSS : ''}
 </head>
 <body class="page page-template-default elementor-default" data-aimtheme="${o.theme || 'sunrise'}" data-aimlayout="${o.layout || 'left'}">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPKP66BD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -142,6 +171,7 @@ ${NAV}
 ${o.answer ? answerHtml(o.answer) : ''}
 ${rs(o.body)}
 ${PLACED}
+${o.course && !/resume|freelancing|projects/.test(o.path) ? PROOF : ''}
 ${o.answer ? bridgeHtml(o.path.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').slice(0, 30)) : ''}
 <aside class="aimb-cta"><h2>See the fee and apply</h2><p>AI in every module, hands-on inside the platforms, and a 1-month agency internship. &#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. Same training and agency internship in both. 7-day money-back guarantee.</p><a class="aimb-btn" href="/#bonus">See the fee</a></aside>
 </article></main>
@@ -172,7 +202,9 @@ function courseLd(o) {
     ],
     hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT2H per weekday' },
   };
-  if (o.reviews) c.review = o.reviews;
+  c.review = o.reviews || REVIEWS_LD;
+  c.timeRequired = 'P12W';
+  c.educationalCredentialAwarded = 'Agency internship certificate';
   if (o.rating) c.provider.aggregateRating = { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' };
   if (o.city) c.areaServed = { '@type': 'City', name: o.city };
   else c.areaServed = { '@type': 'Country', name: 'India' };
@@ -182,7 +214,7 @@ const COMMON_FAQ = [
   ['How much does the course cost?', 'It costs ₹5,999 with limited tool access, or ₹9,999 with full tool access. The training, all four specialisations and the 1-month agency internship are the same in both. The ₹9,999 plan adds access to Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. Only this plan includes live ad experience on an agency or brand account with a real ad budget. The ₹5,999 plan has no ad budget, and there is no other add-on.'],
   ['Do I need marketing experience to join?', 'No. The program starts from building a website and goes step by step to AI-run workflows, so beginners can join.'],
   ['Is there a refund if it is not right for me?', 'Yes. There is a 7-day money-back guarantee. Tell us within 7 days of your first live class, with at least 70% attendance in those days, and the program fee is refunded. You pay only after an onboarding call, once your questions are answered.'],
-  ['Do you offer placement support?', 'Yes. Placement support is included: interview prep sessions, job application support and guidance, along with real work, an agency internship and a CV rewrite. Recent students have been placed at ₹5 to 15 LPA, with public profiles you can check.'],
+  ['Do you offer placement support?', 'Yes. Placement assistance is included: interview prep sessions, job application support and guidance, a CV rewrite and 3 mock interviews. After the course you also get six months of dedicated mentor support. Recent students have been placed at ₹5 to 15 LPA, with public profiles you can check. No course can promise a job, and we do not.'],
 ];
 
 const out = [];
@@ -195,9 +227,9 @@ for (const c of CITIES) {
   let title = `Digital Marketing Course in ${c.name} (Live Online, AI) | AIM`;
   if (title.length > 60) title = `Digital Marketing Course in ${c.name} | AIM`;
   if (c.title) title = c.title;
-  let desc = `Live online AI digital marketing course for learners in ${c.name}. 12 weeks, agency internship, Rs 5,999 or Rs 9,999 with full tool access. Evening batches.`;
-  if (desc.length > 160) desc = `Live online AI digital marketing course for ${c.name}. 12 weeks, agency internship, Rs 5,999 or Rs 9,999 with tools. Evening classes.`;
-  if (c.desc) desc = c.desc;
+  let desc = `Live online AI digital marketing course for learners in ${c.name}. Agency internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
+  if (desc.length > 160) desc = `Live online AI digital marketing course for ${c.name}. Internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
+  if (c.desc) desc = c.desc.replace('agency internship, Rs 5,999 or Rs 9,999 with full tool access.', 'internship certificate, 6-month mentor support, from Rs 5,999.');
   const faq = [
     [`Is there a physical centre in ${c.name}?`, `No. AIM is a live online program, so there is no classroom in ${c.name} to travel to. You join the live classes from home and get the same training and internship as every other learner.`],
     c.faq,
@@ -282,8 +314,8 @@ ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-
 // ---------- pillar ----------
 {
   const p = '/digital-marketing-course';
-  const title = 'Digital Marketing Course in India (Live Online, AI) | AIM';
-  const desc = 'Live online digital marketing course in India: AI in every module, 4 specialisations, 1-month agency internship. Rs 5,999, or Rs 9,999 with full tool access.';
+  const title = 'Digital Marketing Course in India: Certificate, Internship';
+  const desc = 'Live online digital marketing course in India with AI in every module. Agency internship certificate, placement help, 6 months of mentor support. From Rs 5,999.';
   const faq = COMMON_FAQ.concat([['Can I join from any city?', 'Yes. Classes are live online from 9 to 11 pm IST on weekdays, so learners in any city in India can join. See the city pages below for local context.'],
     ['What should a good digital marketing course in India include in 2026?', 'Look for five things: AI used inside every module, hands-on work in the real platforms, a portfolio you can show, real client work through an internship, and a fee listed openly. AIM covers all five in 12 weeks.'],
     ['How long does it take to learn digital marketing?', 'The AIM program takes 12 weeks: four weeks of core skills, four weeks of specialisation and a 1-month agency internship. Skill grows with practice after that, so the portfolio and internship matter as much as the classes.'],
@@ -334,8 +366,8 @@ ${faqHtml(faq)}
 // ---------- AI digital marketing course ----------
 {
   const p = '/ai-digital-marketing-course';
-  const title = 'AI Digital Marketing Course (Live Online, Rs 5,999) | AIM';
-  const desc = 'An AI digital marketing course where AI runs through all 9 modules: Claude, WordPress MCP, ads MCPs, chatbots. 1-month agency internship. Rs 5,999 or Rs 9,999.';
+  const title = 'AI Digital Marketing Course: Certificate + Internship | AIM';
+  const desc = 'AI digital marketing course with Claude, WordPress MCP and ads MCPs. Real client projects, agency certificate, placement help, 6-month mentor support. Rs 5,999.';
   const faq = [
     ['What makes this an AI digital marketing course and not a normal one?', 'AI is part of all nine modules and all four specialisations, not one chapter. You work with Claude, Claude Code and the command line, WordPress MCP, MCPs for ads, CRO automations and chatbots, on real-style briefs.'],
     ['Which AI tools do I get access to?', 'The ₹9,999 plan includes tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The ₹5,999 plan has limited tool access, and the training is the same. Many tools in the course also have free plans or trials.'],
@@ -389,8 +421,8 @@ ${faqHtml(faq)}
 // ---------- vibe marketing course ----------
 {
   const p = '/vibe-marketing-course';
-  const title = 'Vibe Marketing Course in India: Live Online, Rs 5,999 | AIM';
-  const desc = 'A hands-on vibe marketing course in India, live online: build sites, content, ads and automations by directing AI. 12 weeks, agency internship, from Rs 5,999.';
+  const title = 'Vibe Marketing Course India: Certificate + Internship | AIM';
+  const desc = 'Live online vibe marketing course in India. Real client projects, agency certificate, 9-project portfolio, placement help, 6-month mentor support. Rs 5,999.';
   const faq = [
     ['Is there a vibe marketing course in India?', 'Yes. AIM by Adsmentor teaches vibe marketing live online to students across India, Monday to Friday, 9 to 11 pm IST. It runs 12 weeks with a 1-month agency internship, and costs Rs 5,999, or Rs 9,999 with full tool access.'],
     ['What is vibe marketing?', 'Vibe marketing means describing the marketing outcome you want in plain language and directing AI tools to build and run it, then checking and improving the result yourself. Our guide on what vibe marketing is explains it in full.'],
@@ -499,8 +531,8 @@ ${faqHtml(faq)}
 // ---------- online course ----------
 {
   const p = '/digital-marketing-course-online';
-  const title = 'Online Digital Marketing Course With Live Classes | AIM';
-  const desc = 'A live online digital marketing course: weekday evening classes 9 to 11 pm IST, weekend doubt clearing, 1-month agency internship. Rs 5,999 or Rs 9,999.';
+  const title = 'Online Digital Marketing Course: Certificate, Internship';
+  const desc = 'Live online digital marketing course: evening classes, agency internship certificate, placement help, 6 months of mentor support after the course. From Rs 5,999.';
   const faq = [
     ['Are the classes live or pre-recorded?', 'They are live, Monday to Friday, 9 to 11 pm IST. Weekends are used for one-on-one doubt clearing, project reviews and interview prep.'],
     ['Is an online digital marketing course as good as a classroom one?', 'It can be, if the classes are live and you do real work. AIM is live, with weekly assignments for your portfolio, one-on-one doubt clearing on weekends and a 1-month online agency internship.'],
@@ -534,8 +566,8 @@ ${faqHtml(faq)}
 // ---------- digital marketing course with internship ----------
 {
   const p = '/digital-marketing-course-with-internship';
-  const title = 'Digital Marketing Course With Internship (Live Online) | AIM';
-  const desc = 'Digital marketing course with a 1-month agency internship on real client tasks, weekly mentor check-in and agency certificate. Live online, Rs 5,999 or Rs 9,999.';
+  const title = 'Digital Marketing Course With Internship Certificate | AIM';
+  const desc = 'Digital marketing course with a 1-month agency internship on real client tasks, agency certificate, placement help and 6 months of mentor support. From Rs 5,999.';
   const faq = [
     ['Is the internship really included in the fee?', 'Yes. The 1-month agency internship is weeks 9 to 12 of the program and is in both plans, ₹5,999 and ₹9,999. There is no separate internship fee.'],
     ['Is the internship paid?', 'No. It is a training internship. You get real client tasks, a weekly mentor check-in and an agency certificate, not a stipend.'],

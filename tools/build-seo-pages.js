@@ -117,7 +117,8 @@ const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 <h2 id="student-reviews">What students and colleagues say</h2>
 <p>These are public reviews of the Adsmentor program and its trainer. AIM is the AI-first program from the same team. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
 <div class="aimb-rev">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, Google review</cite></blockquote>`).join('')}${LI_RECS.map(([n, r, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, ${r}. <a href="${LI_RECS_URL}" target="_blank" rel="noopener">LinkedIn recommendation</a></cite></blockquote>`).join('')}</div>`;
-const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0 22px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
+const RATING_LINE = `<p class="aimb-rating"><a href="${GBP_URL}" target="_blank" rel="noopener"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 out of 5</strong> from 59 Google reviews of the Adsmentor program &#8599;</a></p>`;
+const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0 22px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
 
 function page(o) {
   const url = SITE + o.path;
@@ -168,6 +169,7 @@ ${NAV}
 <h1>${esc(o.h1)}</h1></div></div></header>
 <nav class="aimb-small" aria-label="Breadcrumb">${o.crumbs.map(([n, u]) => (u ? `<a href="${u}">${esc(n)}</a>` : esc(n))).join(' &rsaquo; ')}</nav>
 <p class="aimb-lead">${rs(o.lead)}</p>
+${o.course && !/resume|freelancing|projects/.test(o.path) ? RATING_LINE : ''}
 ${o.answer ? answerHtml(o.answer) : ''}
 ${rs(o.body)}
 ${PLACED}
@@ -204,6 +206,7 @@ function courseLd(o) {
   };
   c.review = o.reviews || REVIEWS_LD;
   c.timeRequired = 'P12W';
+  c.aggregateRating = { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' };
   c.educationalCredentialAwarded = 'Agency internship certificate';
   if (o.rating) c.provider.aggregateRating = { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' };
   if (o.city) c.areaServed = { '@type': 'City', name: o.city };

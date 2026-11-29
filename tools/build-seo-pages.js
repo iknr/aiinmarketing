@@ -102,9 +102,7 @@ const GBP_REVIEWS = [
   ['Rupsha Ray', 'He taught us amazing tools of digital marketing which is actually helpful for our upcoming time.'],
   ['Hardayal Saw', 'Best training session 6 days for useful information of the digital marketing'],
   ['Basistha Sahu', 'Sir was so humble, nice and supportive.'],
-  ['Yashwanth Kumar', 'Very much skilled in the subject.'],
   ['Narsipuram Prasant', 'One of the best trainers of digital marketing.'],
-  ['Rahul Bose', 'Truly a work of a genius.'],
   ['Joyshree Goswami', 'Kautilya Roshan sir was our trainer! He was very helpful and we have enjoyed his class!!'],
 ];
 const LI_HOME = [

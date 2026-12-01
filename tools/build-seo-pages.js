@@ -125,6 +125,7 @@ const LI_KNR = [
   ['Manojkumar S Bikkannavar', 'Digital Marketer', 'https://www.linkedin.com/in/manojkumarbikkannavar/', 'You taught us SEO, website development, and Google Ads in a clear and easy-to-understand manner.'],
   ['Kaarthikeyan S', 'Digital Marketer, Performance Marketing', 'https://www.linkedin.com/in/kaarthikeyan-digital-marketing/', 'After his SEO classes, I audited a website on my own.'],
   ['Syed Irshan Z', 'Customer Support and Travel Operations', 'https://www.linkedin.com/in/syed-irshan-z/', 'An extremely knowledgeable, supportive, and approachable trainer who genuinely cares about his students\u2019 learning and growth.'],
+  ['Kavya M', 'Ads Monetisation, Onboarding at Instamart', 'https://www.linkedin.com/in/kavya-m-digital-marketer/', 'His way of explaining concepts and making complex topics easier to understand made the learning process really valuable.'],
 ];
 const LI_KR = [
   ['Pavithra H.N', 'Process excellence consultant, a Google Ads client', 'https://www.linkedin.com/in/pavithrahn/', 'Kautilya has been an outstanding Google Ads consultant for our company.'],

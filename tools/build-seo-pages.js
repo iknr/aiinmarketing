@@ -587,7 +587,7 @@ ${PLAN}
 </ul>
 <p>Together they have managed &#8377;9 Cr+ in media spend. Check every profile yourself before you pay.</p>
 <h2 id="cities">Vibe marketing course in Bangalore, Chennai, Hyderabad and other cities</h2>
-<p>Most searches for a vibe marketing course name a city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 9 to 11 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city.</p>
+<p>Many people look for a vibe marketing course in their own city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 9 to 11 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>City</th><th>How you join</th><th>Local page</th></tr></thead><tbody>
 <tr><td>Bangalore</td><td>Live online after work, no commute across the city</td><td><a href="/digital-marketing-course/bangalore">Course in Bangalore</a></td></tr>
 <tr><td>Chennai</td><td>Live online in the evening, weekend project reviews</td><td><a href="/digital-marketing-course/chennai">Course in Chennai</a></td></tr>

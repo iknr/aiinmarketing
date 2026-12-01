@@ -308,7 +308,7 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
   sec.inst = `<h2 id="institute-${c.slug}">Best digital marketing institute in ${N}, or live online?</h2>
 <p>Searching for the best digital marketing institute or academy in ${N} mostly returns ranking lists and centres. A centre means travelling across ${N} on a fixed timetable, and the fee is only part of the cost. AIM is live online, so you compare on what you learn: tools included, AI in every module, trainers who run client campaigns, and the fee in writing.</p>
 <p>Use the questions in the table above with any institute in ${N}. For a wider comparison, read <a href="/best-digital-marketing-course">what the best digital marketing course should include</a> and the <a href="/best-vibe-marketing-courses-india">side by side comparison of vibe marketing courses</a>.</p>`;
-  const INST = ['bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
+  const INST = ['delhi', 'pune', 'bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
   const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
   const keralaBlock = c.hub ? `<h2 id="kerala-cities">Digital marketing course by city in Kerala</h2>
 <p>One live online program serves every Kerala city. Pick the page closest to where you live to see projects and context for your area.</p>

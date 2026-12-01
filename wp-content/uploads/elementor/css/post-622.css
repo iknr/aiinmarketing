@@ -2874,6 +2874,7 @@ html {
 
 /* HERO 2026-11 (yellow fee block + track cards) */
 .elementor-622 .am-lp .amh-about{max-width:860px;margin:26px 0 0!important;font-size:16px}
+.elementor-622 .am-lp .amh-about a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .elementor-622 .am-lp .amh{padding-bottom:40px}
 .elementor-622 .am-lp .amh-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
 .elementor-622 .am-lp .amh-copy h1{margin:16px 0 18px}

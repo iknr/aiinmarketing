@@ -301,7 +301,7 @@ ${FEE_TABLE}`,
 ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 <li><a href="/blogs/digital-marketing-course-fees-india-2026">Digital marketing course fees in India</a></li>
-<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing course in India: what you learn</a></li>${kerala ? '\n<li><a href="/blogs/digital-marketing-course-kerala-what-to-look-for">Digital marketing course in Kerala: what to look for</a></li>' : ''}
+<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist</a></li>${kerala ? '\n<li><a href="/blogs/digital-marketing-course-kerala-what-to-look-for">Digital marketing course in Kerala: what to look for</a></li>' : ''}
 </ul>`,
   };
   const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
@@ -363,7 +363,7 @@ ${faqHtml(faq)}
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
 <li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is and how to start</a></li>
 <li><a href="/blogs/digital-marketing-course-fees-india-2026">Digital marketing course fees in India, and what to ask</a></li>
-<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">What a vibe marketing course should teach</a></li>
+<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist: what to learn</a></li>
 </ul>`;
   write('digital-marketing-course/index.html', page({ theme: 'sunrise', layout: 'center',
     path: p, title, desc, kicker: 'Digital marketing course in India', h1: 'Digital marketing course in India: live online, AI in every module',
@@ -532,6 +532,9 @@ ${faqHtml(faq)}
     ['How many hours a day do I need?', 'Plan for about 2 hours a day on live class days, plus time for projects. If you can use a laptop and give the program 2 hours a day, you can keep up.'],
     ['Who teaches the course?', 'Four trainers, each owning an area: Kautilya Roshan (advertising), Sumit Chaudhari (performance and growth), Kailas Nath R (agentic AI and digital marketing) and Ankita Kumari (CRM and retention). Each has a public LinkedIn profile you can check before you pay.'],
     ['Is the course suitable for beginners, freelancers and job seekers?', 'Yes, all three take the same nine modules at the same fee. Freelancers use the portfolio and SOPs to find first clients, the agency track adds the internship, and job seekers get a CV rewrite, 3 mock interviews and placement support. No course can promise a job, and we do not.'],
+    ['Is there a vibe marketing course in Bangalore?', 'Yes. Learners in Bangalore join the AIM vibe marketing course live online, Monday to Friday, 9 to 11 pm IST, so it fits around a day job and there is no commute to a centre. It is the same 12-week course with a 1-month agency internship, for Rs 5,999 or Rs 9,999 with full tool access.'],
+    ['Is there a vibe marketing course in Chennai?', 'Yes. Learners in Chennai take the same live online AIM vibe marketing course: 12 weeks, evening classes from 9 to 11 pm IST, a 1-month agency internship and a 7-day money-back guarantee. Fees are Rs 5,999, or Rs 9,999 with full tool access.'],
+    ['Is a 2-month vibe marketing program enough?', 'It can teach the tools, but two months rarely leaves time for real client work. Check whether the program ends with an internship or live projects you can show, whether the fee is published, and whether you will build with AI yourself or watch demos. AIM runs 12 weeks so the last month can be an agency internship.'],
   ].concat(COMMON_FAQ.slice(0, 3));
   const body = `
 <h2 id="what-it-is">What a vibe marketing course should teach</h2>
@@ -583,6 +586,26 @@ ${PLAN}
 <li><a href="https://www.linkedin.com/in/ankita-kumari-0510/" target="_blank" rel="noopener">Ankita Kumari</a>: retention and lifecycle specialist.</li>
 </ul>
 <p>Together they have managed &#8377;9 Cr+ in media spend. Check every profile yourself before you pay.</p>
+<h2 id="cities">Vibe marketing course in Bangalore, Chennai, Hyderabad and other cities</h2>
+<p>Most searches for a vibe marketing course name a city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 9 to 11 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>City</th><th>How you join</th><th>Local page</th></tr></thead><tbody>
+<tr><td>Bangalore</td><td>Live online after work, no commute across the city</td><td><a href="/digital-marketing-course/bangalore">Course in Bangalore</a></td></tr>
+<tr><td>Chennai</td><td>Live online in the evening, weekend project reviews</td><td><a href="/digital-marketing-course/chennai">Course in Chennai</a></td></tr>
+<tr><td>Hyderabad</td><td>Live online, same batch as every other city</td><td><a href="/digital-marketing-course/hyderabad">Course in Hyderabad</a></td></tr>
+<tr><td>Mumbai and Pune</td><td>Live online, internship done remotely with the agency</td><td><a href="/digital-marketing-course/mumbai">Mumbai</a>, <a href="/digital-marketing-course/pune">Pune</a></td></tr>
+<tr><td>Delhi NCR</td><td>Live online, 9 to 11 pm IST</td><td><a href="/digital-marketing-course/delhi">Course in Delhi NCR</a></td></tr>
+<tr><td>Kerala</td><td>Live online from Kochi, Thiruvananthapuram, Kozhikode or anywhere in the state</td><td><a href="/digital-marketing-course/kerala">Course in Kerala</a></td></tr>
+</tbody></table></div>
+<h2 id="vs-short-programs">12-week vibe marketing course vs a 2-month AI marketing program</h2>
+<p>Several institutes now sell short AI and vibe marketing programs of about two months. They can be a good taste of the tools. Before you choose, compare them on the points that decide whether you can get work afterwards.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What to check</th><th>Typical 2-month program</th><th>AIM vibe marketing course</th></tr></thead><tbody>
+<tr><td>Length</td><td>About 8 weeks</td><td>12 weeks: 8 weeks of modules, then a 1-month agency internship</td></tr>
+<tr><td>Fee on the page</td><td>Often hidden behind a call</td><td>Published: &#8377;5,999 or &#8377;9,999</td></tr>
+<tr><td>Who builds</td><td>Often tool demos and brand case studies</td><td>You build: a live site, ads on five platforms, automations and your own AI assistant</td></tr>
+<tr><td>Proof at the end</td><td>Course certificate</td><td>Agency internship certificate plus a 9-project portfolio</td></tr>
+<tr><td>Refund</td><td>Varies, check the policy</td><td>7-day money-back guarantee</td></tr>
+</tbody></table></div>
+<p>Ask for each of these in writing, whichever course you pick.</p>
 <h2 id="online-vs-campus">Online vibe marketing course or a city campus course?</h2>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What to check</th><th>AIM (live online)</th></tr></thead><tbody>
 <tr><td>Where you attend</td><td>From home, any city in India</td></tr>
@@ -615,7 +638,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
 <li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is</a></li>
-<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">What a vibe marketing course should teach</a></li>
+<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist: what to learn</a></li>
 <li><a href="/case-studies/seo-case-study-rank-1-google-15-days">Case study: how this page reached first place on Google in 15 days</a></li>
 </ul>`;
   write('vibe-marketing-course.html', page({ theme: 'plum', layout: 'card',

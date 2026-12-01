@@ -136,6 +136,8 @@ const LI_KR = [
   ['Kajal Singh Pawar', 'Marketing Manager', 'https://www.linkedin.com/in/kajalsinghpawar/', 'I am incredibly grateful for the opportunity to learn from Kautilya Roshan as my digital marketing trainer and mentor.'],
   ['Sonam Rajput', 'Digital marketing intern', 'https://www.linkedin.com/in/sonam-rajput-b797272bb/', 'Not only a highly knowledgeable expert in the field, but also a fantastic mentor who fosters a positive learning environment.'],
   ['Puneeth Kumar U', 'Digital Marketing Manager and Mentor', 'https://www.linkedin.com/in/puneethkumaru/', 'Explanation is clear cut with live practical examples.'],
+  ['Meena Chalapathi', 'Search, Social and Content Marketing', LI_RECS_URL, 'I highly recommend Kautilya Roshan as an expert in problem solving and critical thinking. His work ethics is immaculate.'],
+  ['Sharmila Kommajosyula', 'Amazon and Flipkart PPC Specialist', LI_RECS_URL, 'Very patient, calm and extremely knowledgeable person. Excellent trainer and guide.'],
   ['Sasidhar P', 'Digital Marketer', 'https://www.linkedin.com/in/sasidhar-p-9111242b0/', 'He stays up-to-date with current trends and is a true gem in the field.'],
 ];
 const liCards = (arr, trainerUrl, who) => arr.map(([n, r, u, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite><a href="${u}" target="_blank" rel="noopener nofollow">${n}</a>, ${r}. <a href="${trainerUrl}" target="_blank" rel="noopener nofollow">LinkedIn recommendation for ${who}</a></cite></blockquote>`).join('');

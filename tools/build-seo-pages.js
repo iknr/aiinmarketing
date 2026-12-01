@@ -104,6 +104,7 @@ const bridgeHtml = (k) => `<section class="aimb-bridge"><div class="aimb-bridge-
 
 
 // ---------- proof: what you finish with + real reviews (Google Business Profile of Adsmentor, LinkedIn recommendations) ----------
+const RV = require('./reviews-data.js');
 const GBP_URL = 'https://share.google/klspcrG4NiSVKVm7u';
 const LI_RECS_URL = 'https://www.linkedin.com/in/kautilyaroshan/details/recommendations/';
 const GBP_REVIEWS = [
@@ -116,32 +117,6 @@ const GBP_REVIEWS = [
   ['Narsipuram Prasant', 'One of the best trainers of digital marketing.'],
   ['Joyshree Goswami', 'Kautilya Roshan sir was our trainer! He was very helpful and we have enjoyed his class!!'],
 ];
-const LI_KNR_URL = 'https://www.linkedin.com/in/iamknr/details/recommendations/';
-// Real LinkedIn recommendations, quotes cut to short verbatim parts, each linked to the recommender's own profile.
-// Naveeda Begum is excluded on purpose (works at a competitor); parts that name other institutes are left out.
-const LI_KNR = [
-  ['Mahesh Garajur', 'Digital Marketing and Performance Marketing', 'https://www.linkedin.com/in/maheshgarajur/', 'He taught me Digital Marketing, SEO and Website Development, explaining concepts from the basics to advanced levels with practical examples.'],
-  ['Atul Soni', 'SEO and Performance Marketing Specialist', 'https://www.linkedin.com/in/atul-soni28/', 'His sessions were informative, easy to understand, and provided valuable insights into digital marketing and advertising.'],
-  ['Manojkumar S Bikkannavar', 'Digital Marketer', 'https://www.linkedin.com/in/manojkumarbikkannavar/', 'You taught us SEO, website development, and Google Ads in a clear and easy-to-understand manner.'],
-  ['Kaarthikeyan S', 'Digital Marketer, Performance Marketing', 'https://www.linkedin.com/in/kaarthikeyan-digital-marketing/', 'After his SEO classes, I audited a website on my own.'],
-  ['Syed Irshan Z', 'Customer Support and Travel Operations', 'https://www.linkedin.com/in/syed-irshan-z/', 'An extremely knowledgeable, supportive, and approachable trainer who genuinely cares about his students\u2019 learning and growth.'],
-  ['Kavya M', 'Ads Monetisation, Onboarding at Instamart', 'https://www.linkedin.com/in/kavya-m-digital-marketer/', 'His way of explaining concepts and making complex topics easier to understand made the learning process really valuable.'],
-];
-const LI_KR = [
-  ['Pavithra H.N', 'Process excellence consultant, a Google Ads client', 'https://www.linkedin.com/in/pavithrahn/', 'Kautilya has been an outstanding Google Ads consultant for our company.'],
-  ['Priyanka Mishra', 'Brand and Integrated Marketing Manager', 'https://www.linkedin.com/in/priyankamishraoffcial/', 'An incredible ability to simplify complex digital marketing concepts and make them practical.'],
-  ['Shikhar Khanna', 'Chief Strategy Officer, Creative and Media', 'https://www.linkedin.com/in/shekharkhanna-integratedstrategist/', 'Guides students through foundational and advanced topics with remarkable structure, patience and care.'],
-  ['Mano R', 'Performance Marketing and Growth', 'https://www.linkedin.com/in/manoram-growth/', 'A remarkable ability to break down complex performance marketing ecosystems.'],
-  ['Tamanna Jain', 'Digital Marketing Freelancer', 'https://www.linkedin.com/in/tamanna-jain-dm/', 'His support did not stop when he left the institute. He kept guiding us whenever we needed help.'],
-  ['Dr. Nikitha Sreekantha', 'Principal, Dayananda Sagar Business Academy', 'https://www.linkedin.com/in/dr-nikitha-sreekantha-1b857458/', 'A knack for keeping the sessions interactive.'],
-  ['Kajal Singh Pawar', 'Marketing Manager', 'https://www.linkedin.com/in/kajalsinghpawar/', 'I am incredibly grateful for the opportunity to learn from Kautilya Roshan as my digital marketing trainer and mentor.'],
-  ['Sonam Rajput', 'Digital marketing intern', 'https://www.linkedin.com/in/sonam-rajput-b797272bb/', 'Not only a highly knowledgeable expert in the field, but also a fantastic mentor who fosters a positive learning environment.'],
-  ['Puneeth Kumar U', 'Digital Marketing Manager and Mentor', 'https://www.linkedin.com/in/puneethkumaru/', 'Explanation is clear cut with live practical examples.'],
-  ['Meena Chalapathi', 'Search, Social and Content Marketing', LI_RECS_URL, 'I highly recommend Kautilya Roshan as an expert in problem solving and critical thinking. His work ethics is immaculate.'],
-  ['Sharmila Kommajosyula', 'Amazon and Flipkart PPC Specialist', LI_RECS_URL, 'Very patient, calm and extremely knowledgeable person. Excellent trainer and guide.'],
-  ['Sasidhar P', 'Digital Marketer', 'https://www.linkedin.com/in/sasidhar-p-9111242b0/', 'He stays up-to-date with current trends and is a true gem in the field.'],
-];
-const liCards = (arr, trainerUrl, who) => arr.map(([n, r, u, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite><a href="${u}" target="_blank" rel="noopener nofollow">${n}</a>, ${r}. <a href="${trainerUrl}" target="_blank" rel="noopener nofollow">LinkedIn recommendation for ${who}</a></cite></blockquote>`).join('');
 const REVIEWS_LD = GBP_REVIEWS.map(([n, t]) => ({ '@type': 'Review', author: { '@type': 'Person', name: n }, reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' }, reviewBody: t, publisher: { '@type': 'Organization', name: 'Google' } }));
 const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 <ul>
@@ -151,17 +126,9 @@ const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 <li><strong>Placement assistance:</strong> interview prep sessions, job application support and guidance, a CV rewrite and 3 mock interviews.</li>
 <li><strong>Six months of dedicated mentor support</strong> after the course ends.</li>
 </ul>
-<h2 id="student-reviews">What students and colleagues say</h2>
-<p>These are public reviews of the Adsmentor program and its trainer. AIM is the AI-first program from the same team. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
-<div class="aimb-rev" tabindex="0" aria-label="Reviews, scroll sideways">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, <a href="${GBP_URL}" target="_blank" rel="noopener">Google review</a></cite></blockquote>`).join('')}</div>
-<h2 id="linkedin-recommendations">LinkedIn recommendations for your trainers</h2>
-<p>Each card links to the person who wrote it, so you can open their profile and ask them directly. Recommendations are shown as written, cut short.</p>
-<h3>For Kailas Nath R</h3>
-<div class="aimb-rev" tabindex="0" aria-label="LinkedIn recommendations for Kailas Nath R, scroll sideways">${liCards(LI_KNR, LI_KNR_URL, 'Kailas')}</div>
-<h3>For Kautilya Roshan</h3>
-<div class="aimb-rev" tabindex="0" aria-label="LinkedIn recommendations for Kautilya Roshan, scroll sideways">${liCards(LI_KR, LI_RECS_URL, 'Kautilya')}</div>`;
+${RV.articleBlock()}`;
 const RATING_LINE = `<p class="aimb-rating"><a href="${GBP_URL}" target="_blank" rel="noopener"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 out of 5</strong> from 59 Google reviews of the Adsmentor program &#8599;</a></p>`;
-const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:min(300px,82vw);gap:14px;margin:14px 0 22px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 12px}.aimb-rev blockquote{scroll-snap-align:start}.aimb-rev:focus-visible{outline:3px solid #0b4fd6;outline-offset:3px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
+const PROOF_CSS = `<style>${RV.CSS}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}</style>`;
 
 function page(o) {
   const url = SITE + o.path;

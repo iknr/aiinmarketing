@@ -33,7 +33,18 @@ const DIFF = (N) => `<h2 id="what-sets-aim-apart">What AIM does that most digita
 <li><strong>Four specialisations, all included.</strong> AI Generalist, Marktech, Branding and Content, and Performance and Growth, with no add-on fee.</li>
 <li><strong>Two openly listed fees, one training.</strong> &#8377;5,999 with limited tool access or &#8377;9,999 with full tool access. Only tool access and live ad experience differ.</li>
 <li><strong>Trainers you can check.</strong> Both trainers are practitioners with public profiles on the <a href="/about">about page</a>, so you can verify them before you pay.</li>
-</ul>`;
+</ul>
+<h2 id="compare-institutes">Choosing a digital marketing institute${N ? ' in ' + N : ''}: what to ask, and AIM&rsquo;s answers</h2>
+<p>Put these seven questions to any institute or academy, including us, and get the answers in writing before you pay.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What to check</th><th>Ask any institute</th><th>AIM&rsquo;s answer</th></tr></thead><tbody>
+<tr><td>Tools</td><td>Are the tools in the fee, or do you buy them yourself?</td><td>Listed by name. Limited access in the &#8377;5,999 plan, full access in the &#8377;9,999 plan, set up on your own email ID.</td></tr>
+<tr><td>AI</td><td>Is AI in every module, or one chapter near the end? Ask for the week-by-week plan.</td><td>AI in all 12 weeks: Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots.</td></tr>
+<tr><td>Trainers</td><td>Who teaches, which brands have they worked with, and what budgets have they run?</td><td>Four trainers with public LinkedIn profiles and &#8377;19 Cr+ combined media spend managed. Brands are named on the <a href="/about">about page</a>.</td></tr>
+<tr><td>Cost of attending</td><td>What is the fee plus daily travel, rent and the working hours you lose${N ? ' crossing ' + N : ''}?</td><td>&#8377;5,999 or &#8377;9,999, live from home 9 to 11 pm IST. No commute, no relocation.</td></tr>
+<tr><td>Fee in writing</td><td>Is the fee on the website, or only after a sales call?</td><td>Public on this site, paid only after the onboarding call, with a 7-day money-back guarantee.</td></tr>
+<tr><td>Proof of work</td><td>Do you leave with a certificate only, or with work you can show?</td><td>A 1-month agency internship, a live portfolio of 9 projects and an agency certificate.</td></tr>
+<tr><td>Placement</td><td>Can they name placed students with public profiles?</td><td>Placed students are listed with public profiles on the <a href="/">home page</a>.</td></tr>
+</tbody></table></div>`;
 
 const PLAN = `<ul>
 <li><strong>Weeks 1 to 4, core skills with AI in every module:</strong> websites with WordPress and WordPress MCP, SEO and AI search, social media and automations, ads on five platforms, media planning.</li>
@@ -105,15 +116,29 @@ const GBP_REVIEWS = [
   ['Narsipuram Prasant', 'One of the best trainers of digital marketing.'],
   ['Joyshree Goswami', 'Kautilya Roshan sir was our trainer! He was very helpful and we have enjoyed his class!!'],
 ];
-const LI_HOME = [
-  ['Meena Chalapathi', 'Search, Social and Content Marketing', 'I highly recommend Kautilya Roshan as an expert in problem solving and critical thinking. His work ethics is immaculate.'],
-  ['Sharmila Kommajosyula', 'Amazon and Flipkart PPC Specialist', 'Very patient, calm and extremely knowledgeable person. Excellent trainer and guide.'],
+const LI_KNR_URL = 'https://www.linkedin.com/in/iamknr/details/recommendations/';
+// Real LinkedIn recommendations, quotes cut to short verbatim parts, each linked to the recommender's own profile.
+// Naveeda Begum is excluded on purpose (works at a competitor); parts that name other institutes are left out.
+const LI_KNR = [
+  ['Mahesh Garajur', 'Digital Marketing and Performance Marketing', 'https://www.linkedin.com/in/maheshgarajur/', 'He taught me Digital Marketing, SEO and Website Development, explaining concepts from the basics to advanced levels with practical examples.'],
+  ['Atul Soni', 'SEO and Performance Marketing Specialist', 'https://www.linkedin.com/in/atul-soni28/', 'His sessions were informative, easy to understand, and provided valuable insights into digital marketing and advertising.'],
+  ['Manojkumar S Bikkannavar', 'Digital Marketer', 'https://www.linkedin.com/in/manojkumarbikkannavar/', 'You taught us SEO, website development, and Google Ads in a clear and easy-to-understand manner.'],
+  ['Kaarthikeyan S', 'Digital Marketer, Performance Marketing', 'https://www.linkedin.com/in/kaarthikeyan-digital-marketing/', 'After his SEO classes, I audited a website on my own.'],
+  ['Syed Irshan Z', 'Customer Support and Travel Operations', 'https://www.linkedin.com/in/syed-irshan-z/', 'An extremely knowledgeable, supportive, and approachable trainer who genuinely cares about his students\u2019 learning and growth.'],
 ];
-const LI_RECS = [
-  ['Priyanka Mishra', 'Brand and Integrated Marketing Manager', 'An incredible ability to simplify complex digital marketing concepts and make them practical.'],
-  ['Shikhar Khanna', 'Chief Strategy Officer, Creative and Media', 'Guides students through foundational and advanced topics with remarkable structure, patience and care.'],
-  ['Tamanna Jain', 'Digital Marketing Freelancer', 'His support did not stop when he left the institute. He kept guiding us whenever we needed help.'],
+const LI_KR = [
+  ['Pavithra H.N', 'Process excellence consultant, a Google Ads client', 'https://www.linkedin.com/in/pavithrahn/', 'Kautilya has been an outstanding Google Ads consultant for our company.'],
+  ['Priyanka Mishra', 'Brand and Integrated Marketing Manager', 'https://www.linkedin.com/in/priyankamishraoffcial/', 'An incredible ability to simplify complex digital marketing concepts and make them practical.'],
+  ['Shikhar Khanna', 'Chief Strategy Officer, Creative and Media', 'https://www.linkedin.com/in/shekharkhanna-integratedstrategist/', 'Guides students through foundational and advanced topics with remarkable structure, patience and care.'],
+  ['Mano R', 'Performance Marketing and Growth', 'https://www.linkedin.com/in/manoram-growth/', 'A remarkable ability to break down complex performance marketing ecosystems.'],
+  ['Tamanna Jain', 'Digital Marketing Freelancer', 'https://www.linkedin.com/in/tamanna-jain-dm/', 'His support did not stop when he left the institute. He kept guiding us whenever we needed help.'],
+  ['Dr. Nikitha Sreekantha', 'Principal, Dayananda Sagar Business Academy', 'https://www.linkedin.com/in/dr-nikitha-sreekantha-1b857458/', 'A knack for keeping the sessions interactive.'],
+  ['Kajal Singh Pawar', 'Marketing Manager', 'https://www.linkedin.com/in/kajalsinghpawar/', 'I am incredibly grateful for the opportunity to learn from Kautilya Roshan as my digital marketing trainer and mentor.'],
+  ['Sonam Rajput', 'Digital marketing intern', 'https://www.linkedin.com/in/sonam-rajput-b797272bb/', 'Not only a highly knowledgeable expert in the field, but also a fantastic mentor who fosters a positive learning environment.'],
+  ['Puneeth Kumar U', 'Digital Marketing Manager and Mentor', 'https://www.linkedin.com/in/puneethkumaru/', 'Explanation is clear cut with live practical examples.'],
+  ['Sasidhar P', 'Digital Marketer', 'https://www.linkedin.com/in/sasidhar-p-9111242b0/', 'He stays up-to-date with current trends and is a true gem in the field.'],
 ];
+const liCards = (arr, trainerUrl, who) => arr.map(([n, r, u, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite><a href="${u}" target="_blank" rel="noopener nofollow">${n}</a>, ${r}. <a href="${trainerUrl}" target="_blank" rel="noopener nofollow">LinkedIn recommendation for ${who}</a></cite></blockquote>`).join('');
 const REVIEWS_LD = GBP_REVIEWS.map(([n, t]) => ({ '@type': 'Review', author: { '@type': 'Person', name: n }, reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' }, reviewBody: t, publisher: { '@type': 'Organization', name: 'Google' } }));
 const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 <ul>
@@ -125,7 +150,13 @@ const PROOF = `<h2 id="what-you-finish-with">What you finish with</h2>
 </ul>
 <h2 id="student-reviews">What students and colleagues say</h2>
 <p>These are public reviews of the Adsmentor program and its trainer. AIM is the AI-first program from the same team. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
-<div class="aimb-rev" tabindex="0" aria-label="Reviews, scroll sideways">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, <a href="${GBP_URL}" target="_blank" rel="noopener">Google review</a></cite></blockquote>`).join('')}${LI_RECS.concat(LI_HOME).map(([n, r, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, ${r}. <a href="${LI_RECS_URL}" target="_blank" rel="noopener">LinkedIn recommendation</a></cite></blockquote>`).join('')}</div>`;
+<div class="aimb-rev" tabindex="0" aria-label="Reviews, scroll sideways">${GBP_REVIEWS.map(([n, t]) => `<blockquote><p>&ldquo;${t}&rdquo;</p><cite>${n}, <a href="${GBP_URL}" target="_blank" rel="noopener">Google review</a></cite></blockquote>`).join('')}</div>
+<h2 id="linkedin-recommendations">LinkedIn recommendations for your trainers</h2>
+<p>Each card links to the person who wrote it, so you can open their profile and ask them directly. Recommendations are shown as written, cut short.</p>
+<h3>For Kailas Nath R</h3>
+<div class="aimb-rev" tabindex="0" aria-label="LinkedIn recommendations for Kailas Nath R, scroll sideways">${liCards(LI_KNR, LI_KNR_URL, 'Kailas')}</div>
+<h3>For Kautilya Roshan</h3>
+<div class="aimb-rev" tabindex="0" aria-label="LinkedIn recommendations for Kautilya Roshan, scroll sideways">${liCards(LI_KR, LI_RECS_URL, 'Kautilya')}</div>`;
 const RATING_LINE = `<p class="aimb-rating"><a href="${GBP_URL}" target="_blank" rel="noopener"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 out of 5</strong> from 59 Google reviews of the Adsmentor program &#8599;</a></p>`;
 const PROOF_CSS = `<style>.aimb-rev{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:min(300px,82vw);gap:14px;margin:14px 0 22px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 12px}.aimb-rev blockquote{scroll-snap-align:start}.aimb-rev:focus-visible{outline:3px solid #0b4fd6;outline-offset:3px}.aimb-rev blockquote{margin:0;padding:16px;border:1px solid #dbe3f5;border-radius:14px;background:#fff;color:#1f2a44}.aimb-rev blockquote p{margin:0 0 8px;font-size:15px;line-height:1.5}.aimb-rating{margin:6px 0 14px}.aimb-rating a{display:inline-block;padding:8px 14px;border:1px solid #f1c232;border-radius:999px;background:#fff8e1;color:#1f2a44;text-decoration:none;font-size:15px}.aimb-rating span{color:#e0a800;letter-spacing:2px}.aimb-rev cite{font-size:13px;font-style:normal;color:#44506b}</style>`;
 
@@ -304,13 +335,17 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
 <li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist</a></li>${kerala ? '\n<li><a href="/blogs/digital-marketing-course-kerala-what-to-look-for">Digital marketing course in Kerala: what to look for</a></li>' : ''}
 </ul>`,
   };
+  sec.inst = `<h2 id="institute-${c.slug}">Best digital marketing institute in ${N}, or live online?</h2>
+<p>Searching for the best digital marketing institute or academy in ${N} mostly returns ranking lists and centres. A centre means travelling across ${N} on a fixed timetable, and the fee is only part of the cost. AIM is live online, so you compare on what you learn: tools included, AI in every module, trainers who run client campaigns, and the fee in writing.</p>
+<p>Use the questions in the table above with any institute in ${N}. For a wider comparison, read <a href="/best-digital-marketing-course">what the best digital marketing course should include</a> and the <a href="/best-vibe-marketing-courses-india">side by side comparison of vibe marketing courses</a>.</p>`;
+  const INST = ['bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
   const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
   const keralaBlock = c.hub ? `<h2 id="kerala-cities">Digital marketing course by city in Kerala</h2>
 <p>One live online program serves every Kerala city. Pick the page closest to where you live to see projects and context for your area.</p>
 <ul>
 ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-marketing-course/${x.slug}">Digital marketing course in ${esc(x.name)}</a></li>`).join('\n')}
 </ul>` : (c.region === 'kerala' ? `<p class="aimb-small">Also in Kerala: <a href="/digital-marketing-course/kerala">digital marketing course in Kerala, all cities</a>.</p>` : '');
-  const body = '\n' + orders[v].map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
+  const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({
     path: p, title, desc, kicker: 'Live online, for learners in ' + c.name,
     h1: `Digital marketing course in ${c.name}: live online, AI built into every module`,
@@ -446,10 +481,11 @@ ${faqHtml(faq)}
 // ---------- Best digital marketing course (ranking page: why AI-native, why companies need it, why AIM) ----------
 {
   const p = '/best-digital-marketing-course';
-  const title = 'Best Digital Marketing Course in India 2026 | AIM';
-  const desc = 'Why AIM is the best digital marketing course in India: AI in every module, real client projects, agency certificate, placement help. From Rs 5,999.';
+  const title = 'Best Digital Marketing Academy & Course India 2026 | AIM';
+  const desc = 'Best digital marketing academy or course in India? Compare tools, AI, trainers and fees. AI in every module, agency internship, placement help. From Rs 5,999.';
   const faq = [
     ['Which is the best digital marketing course in India?', 'There is no single answer for everyone, so judge by seven checks: AI used inside every module, work inside the real platforms, real client work, a certificate from the agency, placement help, openly listed fees and trainers you can verify. AIM by Adsmentor is built to pass all seven, at Rs 5,999, or Rs 9,999 with full tool access.'],
+    ['Which is the best digital marketing academy or institute in India?', 'Lists of the best institutes differ by who wrote them, so check the same things at each one: tools in the fee, AI in every module, trainers with public profiles and client budgets, the fee in writing, and what you can show at the end. AIM by Adsmentor is a live online academy that answers each of those openly, and the table on this page lets you put the same questions to any other institute.'],
     ['What makes a digital marketing course AI-native?', 'AI-native means the course is designed around working with AI from day one. Every module, from websites and SEO to ads and reporting, is taught with AI tools in the loop, and you check and own the output. An AI module bolted on at the end teaches you about AI instead of how to work with it.'],
     ['Why do companies need marketers trained AI-first?', 'AI now drafts a large share of routine marketing work, so companies pay for people who can direct the tools, check the output and explain the result. Surveys by the World Economic Forum, Microsoft and LinkedIn all point to AI skills as a fast-growing requirement. Our guide on AI-native marketing lists the sources.'],
     ['Is AIM better than a university or institute course?', 'It depends on what you need. University and large institute programs give a brand name and a longer syllabus at a much higher fee. AIM is shorter and cheaper, and built for people who want to work inside real platforms, finish a real agency month and leave with a portfolio. If you need a degree, choose a university.'],
@@ -585,7 +621,7 @@ ${PLAN}
 <li><a href="https://www.linkedin.com/in/iamknr" target="_blank" rel="noopener">Kailas Nath R</a>: digital marketing and agentic AI consultant who delivers and audits GTM and CRM automation builds.</li>
 <li><a href="https://www.linkedin.com/in/ankita-kumari-0510/" target="_blank" rel="noopener">Ankita Kumari</a>: retention and lifecycle specialist.</li>
 </ul>
-<p>Together they have managed &#8377;9 Cr+ in media spend. Check every profile yourself before you pay.</p>
+<p>Together they have managed &#8377;19 Cr+ in media spend. Check every profile yourself before you pay.</p>
 <h2 id="cities">Vibe marketing course in Bangalore, Chennai, Hyderabad and other cities</h2>
 <p>Many people look for a vibe marketing course in their own city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 9 to 11 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>City</th><th>How you join</th><th>Local page</th></tr></thead><tbody>

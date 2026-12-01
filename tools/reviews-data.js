@@ -1,8 +1,8 @@
 'use strict';
 // One source for every review shown on the site (home page and generated course/city pages).
 // Text is shown in full, as written by the reviewer. A name of another institute inside a review is
-// replaced by an ellipsis (...) and nothing else is changed. Alfina Johnson and Naveeda Begum are left out on
-// purpose (they work at a competitor). Kamalnath Ravi is left out (his note is about career services, not teaching).
+// replaced by an ellipsis (...) and nothing else is changed. Alfina Johnson is left out on
+// purpose (she works at a competitor). Kamalnath Ravi is left out (his note is about career services, not teaching).
 const GBP_URL = 'https://share.google/klspcrG4NiSVKVm7u';
 const GBP_HOME_URL = 'https://share.google/3I2iXEhTI1lQ2Bw6f';
 const LI_KNR_URL = 'https://www.linkedin.com/in/iamknr/details/recommendations/';
@@ -20,6 +20,8 @@ const REVIEWS = [
     'I’ve had the privilege of working closely with Mr Kautilya Roshan, and I can confidently say that his depth of knowledge and distinctive teaching style are truly exceptional. He has an incredible ability to simplify complex digital marketing concepts and make them practical, engaging, and results-driven.\nHaving him as a mentor has been invaluable—not just for our team, but especially for our students at Elewayte, who genuinely admire and enjoy learning from him. His vast industry experience, professionalism, and passion for mentoring make him stand out as a leader in his field.\nI highly recommend Mr Kautilya to anyone seeking expert digital marketing services or looking for a mentor who genuinely invests in the growth and success of others. Learning from him is an experience you won’t regret.'],
   ['Kavya M', 'Ads Monetisation, Onboarding at Instamart', 'https://www.linkedin.com/in/kavya-m-digital-marketer/', 'K', 'Dec 2026',
     'I had a great learning experience under his guidance during our Digital Marketing training, especially in SEO and Google Analytics. His way of explaining concepts, sharing practical insights, and making complex topics easier to understand made the learning process really valuable.\nI truly appreciate his knowledge, patience, and supportive approach throughout the training. I’m grateful for the guidance and practical understanding I gained from him. I would highly recommend him as a trainer to anyone looking to build their skills in SEO and Google Analytics.'],
+  ['Naveeda Begum', 'Search Engine Optimization Intern', 'https://www.linkedin.com/in/naveeda-begum-62b666222/', 'K', 'Nov 2026',
+    'I had a great learning experience under Kailas sir , he taught me SEO, google ads , meta ads and Social Media in a clear and practical way, making even complex concepts easy to understand. His guidance, patience, and willingness to clear doubts made learning much easier. I truly appreciate the knowledge and practical insights he shared throughout the training. Grateful to have learned from him'],
   ['Pavithra H.N', 'Process excellence consultant, a Google Ads client', 'https://www.linkedin.com/in/pavithrahn/', 'R', 'Aug 2026',
     'Kautilya has been an outstanding Google Ads consultant for our company. He’s knowledgeable, deeply professional, and humble always going above and beyond to support us, whether that means responding to queries late at night or staying engaged well beyond our scheduled calls.\nWhat I appreciate most is how he tailors his explanations to our level of understanding, making complex advertising strategies simple and actionable. His passion for the work truly shows in the quality of guidance he provides. I highly recommend him to any business seeking a dedicated, knowledgeable digital marketing partner.'],
   ['Syed Irshan Z', 'Customer Support and Travel Operations', 'https://www.linkedin.com/in/syed-irshan-z/', 'K', 'Nov 2026',

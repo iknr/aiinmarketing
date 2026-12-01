@@ -637,6 +637,7 @@ ${faqHtml(faq)}
 <li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li>
+<li><a href="/best-vibe-marketing-courses-india">Best vibe marketing courses in India, compared</a></li>
 <li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is</a></li>
 <li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist: what to learn</a></li>
 <li><a href="/case-studies/seo-case-study-rank-1-google-15-days">Case study: how this page reached first place on Google in 15 days</a></li>
@@ -648,6 +649,83 @@ ${faqHtml(faq)}
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Vibe marketing course', null]], body, faq,
     course: courseLd({ name: 'Vibe Marketing Course (AIM)', desc, path: p, rating: true, reviews: [{ '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' }, author: { '@type': 'Person', name: 'Joyshree Goswami' }, reviewBody: 'Kautilya Roshan sir was our trainer! He was very helpful and we have enjoyed his class!!', publisher: { '@type': 'Organization', name: 'Google' } }] }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Vibe marketing course', p]]),
+  }));
+}
+
+// ---------- Best vibe marketing courses (comparison page for the head term; checked 1 Dec 2026) ----------
+{
+  const p = '/best-vibe-marketing-courses-india';
+  const title = 'Best Vibe Marketing Courses in India 2026, Compared | AIM';
+  const desc = 'Vibe marketing courses in India compared: length, format, fee shown, internship and who each suits. AIM, Digital Academy 360, StraTechGy, Udemy, Lapaas.';
+  const faq = [
+    ['Which is the best vibe marketing course in India?', 'It depends on what you need. A self-paced Udemy course or a one-day recorded workshop suits a cheap first look. A classroom program in Bangalore or Chennai suits people who want a centre. AIM suits people who want live online classes, a published fee and a 1-month agency internship at the end. Compare on length, fee shown, who builds, proof at the end and refund rules.'],
+    ['What is a vibe marketing course?', 'A vibe marketing course teaches you to describe the marketing result you want in plain language, direct AI tools to build it, and check the output yourself. Typical topics are AI-driven campaigns, vibe coding for landing pages and tools, and automated marketing workflows.'],
+    ['How long is a vibe marketing course?', 'It ranges from a few hours (self-paced video courses) to one day (workshops), two to three months (institute programs) and 12 weeks (AIM, which ends with a 1-month agency internship).'],
+    ['How much does a vibe marketing course cost in India?', 'Prices vary a lot, and several institutes do not show the fee on the page. AIM lists Rs 5,999 with limited tool access and Rs 9,999 with full tool access. For the others, check the current fee on their own pages before you decide.'],
+    ['Do I need to know coding to join?', 'No, for the programs compared here the point is to describe what you want to AI tools. Ask whichever course you pick whether you will build things yourself or watch demos.'],
+    ['Is a 2-month vibe marketing program enough?', 'It can teach the tools. Two months rarely leaves room for real client work, so check whether the program ends with an internship or live projects you can show.'],
+    ['Online or in a city centre?', 'Online suits people with a job or college and anyone outside a big city. A centre suits people who learn better in a room. AIM is live online only, so you can join from Bangalore, Chennai, Hyderabad or any other city.'],
+    ['Where can I read the fee, syllabus and trainers for AIM?', 'On the AIM vibe marketing course page: fee, 12-week syllabus, tools and the four trainers with public LinkedIn profiles.'],
+  ];
+  const body = `
+<h2 id="compared">Vibe marketing courses in India, compared</h2>
+<p>This table uses only what each provider shows publicly. Details were checked on 1 December 2026 and can change, so confirm them on the provider&rsquo;s own page before you pay. We run AIM, so read our row with that in mind.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee shown on the page</th><th>Ends with</th></tr></thead><tbody>
+<tr><td><a href="/vibe-marketing-course">AIM vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Yes: &#8377;5,999 or &#8377;9,999</td><td>1-month agency internship and agency certificate</td></tr>
+<tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Not on the page we checked</td><td>Course certificate</td></tr>
+<tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Capstone project</td></tr>
+<tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Check the Udemy listing</td></tr>
+<tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>A client-ready system you build during the workshop</td></tr>
+</tbody></table></div>
+<h2 id="who-suits">Who each option suits</h2>
+<ul>
+<li><strong>Self-paced video course:</strong> you want a low-cost first look at the tools and can stay disciplined without a teacher.</li>
+<li><strong>One-day recorded workshop:</strong> you already work in marketing and want a fast, practical start in Hindi.</li>
+<li><strong>Institute program in Bangalore or Chennai:</strong> you want a set timetable, a centre to attend, or a short structured program.</li>
+<li><strong>AIM:</strong> you want live online classes from any city, a published fee, and a real agency month so you leave with proof of work. It is not for you if you need a classroom or a university degree. No course can promise a job, and we do not.</li>
+</ul>
+<h2 id="checks">Five checks before you pay for any vibe marketing course</h2>
+<ol>
+<li><strong>Is the fee on the page?</strong> If you need a call to learn the price, ask why.</li>
+<li><strong>Do you build or watch?</strong> Ask for the list of things you will make in week 1.</li>
+<li><strong>Is there real work at the end?</strong> An internship or client brief beats a certificate for watching videos.</li>
+<li><strong>Can you check the trainers?</strong> Look for public profiles and real accounts they have managed.</li>
+<li><strong>What is the refund rule?</strong> Get it in writing. AIM gives a 7-day money-back guarantee.</li>
+</ol>
+<p>The full version, with examples, is in our <a href="/blogs/vibe-marketing-course-india-what-you-learn">vibe marketing buyer checklist</a>. New to the term? Start with <a href="/blogs/what-is-vibe-marketing">what vibe marketing is</a>.</p>
+<h2 id="aim">What the AIM vibe marketing course includes</h2>
+<ul>
+<li><strong>Build:</strong> a WordPress site and landing page created by describing them, with WordPress MCP and AI coding tools.</li>
+<li><strong>Run:</strong> ads on five platforms, DM and WhatsApp automations, chatbots and CRO tests.</li>
+<li><strong>Check:</strong> you review every output, because AI can be confidently wrong and the account is yours.</li>
+<li><strong>Prove:</strong> a 9-project portfolio and a 1-month agency internship with an agency certificate.</li>
+</ul>
+<p>Rating: 4.9 out of 5 from 59 Google reviews of the Adsmentor program behind AIM. Full syllabus, tools and trainers are on the <a href="/vibe-marketing-course">vibe marketing course page</a>.</p>
+<h2 id="fee">Fee</h2>
+${FEE_TABLE}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/vibe-marketing-course">Vibe marketing course in India: AIM syllabus, fee and internship</a></li>
+<li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist: what to learn</a></li>
+<li><a href="/blogs/what-is-vibe-marketing">What vibe marketing is</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+<li><a href="/ai-digital-marketing-course">AI digital marketing course in India</a></li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.digitalacademy360.com/ai-automation-vibe-marketing-courses" target="_blank" rel="noopener">Digital Academy 360: AI vibe marketing certification course page</a>, checked 1 Dec 2026</li>
+<li><a href="https://www.stratechgy.in/courses/vibe-marketing" target="_blank" rel="noopener">StraTechGy: vibe marketing course page</a>, checked 1 Dec 2026</li>
+<li>Udemy: Vibe Coding for Digital Marketing course listing (search results summary), checked 1 Dec 2026</li>
+<li><a href="https://lapaas.com/vibe-marketing-workshop" target="_blank" rel="noopener">Lapaas: vibe marketing workshop page</a>, checked 1 Dec 2026</li>
+</ul>`;
+  write('best-vibe-marketing-courses-india.html', page({ theme: 'plum', layout: 'left',
+    path: p, title, desc, kicker: 'Best vibe marketing courses', h1: 'Best vibe marketing courses in India, compared',
+    answer: 'A vibe marketing course teaches you to direct AI tools to build campaigns, landing pages and automations, then check the result yourself. In India the options run from self-paced video courses and one-day workshops to 2 and 3 month institute programs and AIM, a 12-week live online course with a 1-month agency internship, from ₹5,999 (₹9,999 with full tool access).',
+    lead: 'Length, format, fee shown and what each course ends with, so you can compare before you pay.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best vibe marketing courses', null]], body, faq,
+    course: courseLd({ name: 'Vibe Marketing Course (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best vibe marketing courses', p]]),
   }));
 }
 

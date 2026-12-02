@@ -25,6 +25,13 @@ const FEE_TABLE = `<div class="aimb-tablewrap"><table class="aimb-table"><thead>
 <p class="aimb-small">Ranges come from public fee listings for 10 programs, checked October 2026. Fees change, so check each provider before you decide. The two AIM plans differ only in tool access and live ad experience (Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva).</p>`;
 
 
+const COMPARE = `<h2 id="aim-vs-academies">AIM compared with other academies: fees</h2>
+<p>This table uses public fee listings collected by our team on 3 November 2026. Fees and programs change, so confirm each number with the provider before you decide. We run AIM, so we are not neutral. The full table and notes are in the <a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">guide to choosing a course</a>.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Provider</th><th>Program in the listing</th><th>Listed fee</th><th>Compared with AIM&rsquo;s fee</th></tr></thead><tbody><tr class="aimb-hot"><td><strong>AIM (us)</strong></td><td>AI in all 9 modules, 1-month agency internship, tool access in the ₹9,999 plan</td><td>₹5,999, or ₹9,999 with tools</td><td>Baseline</td></tr><tr><td><strong>Digital Academy 360</strong></td><td>Bangalore programs</td><td>₹1,35,000 to ₹3,30,000</td><td>about 22× to 55×</td></tr><tr><td><strong>Kraftshala</strong></td><td>Online, placement-linked</td><td>₹1,93,520 incl. GST</td><td>about 32×</td></tr><tr><td><strong>Bluetick Academy</strong></td><td>PCP ₹50,150, PGCP ₹89,680, ELEVATE ₹1,35,000</td><td>₹50,150 to ₹1,35,000 incl. GST</td><td>about 8× to 22×</td></tr><tr><td><strong>Web Marketing Academy</strong></td><td>Indiranagar</td><td>₹49,000 to ₹65,000 + GST</td><td>about 8× to 11×</td></tr><tr><td><strong>Digital Monk</strong></td><td>Bangalore</td><td>₹44,999 to ₹64,999 incl. taxes</td><td>about 7.5× to 11×</td></tr><tr><td><strong>NIDM</strong></td><td>BTM Layout, Bangalore</td><td>₹25,000 to ₹75,000</td><td>about 4× to 12.5×</td></tr><tr><td><strong>Indras Academy</strong></td><td>AI-Powered Digital Marketing Master Program (4 months); masterclasses ₹8,000 to ₹15,000</td><td>₹28,000 for the master program</td><td>about 4.7×</td></tr><tr><td><strong>Digital Kora</strong></td><td>BTM Layout and other locations</td><td>₹18,000 to ₹35,000</td><td>about 3× to 6×</td></tr><tr><td><strong>Digital Vidya</strong></td><td>Certified AI Digital Marketing Master</td><td>Varies by online cohort tier</td><td>Check with provider</td></tr><tr><td><strong>Learn Digital Academy</strong></td><td>Indiranagar</td><td>Varies by batch; contact the institute</td><td>Check with provider</td></tr></tbody></table></div>`;
+const COMPARE_AI = `<h2 id="aim-vs-ai-vibe">AIM compared with other AI and vibe marketing courses: fees and benefits</h2>
+<p>Details were checked on 1 December 2026 from each provider&rsquo;s public page and can change, so confirm them before you pay. See the <a href="/best-vibe-marketing-courses-india">full vibe marketing comparison</a>.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
+
 const DIFF = (N) => `<h2 id="what-sets-aim-apart">What AIM does that most digital marketing courses${N ? ' in ' + N : ''} do not</h2>
 <ul>
 <li><strong>AI in every module, not one chapter.</strong> From week 1 you work with Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots.</li>
@@ -424,6 +431,8 @@ ${DIFF('')}
 <p>Each module ends with a project in your portfolio: a live website, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
+${COMPARE}
+${COMPARE_AI}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. The tiers differ only in tool access and live ad experience.</p>
 ${FEE_TABLE}
@@ -509,6 +518,8 @@ ${faqHtml(faq)}
 ${FEE_TABLE}
 <h2 id="plan">What you do, week by week</h2>
 ${PLAN}
+${COMPARE}
+${COMPARE_AI}
 ${faqHtml(faq)}
 <h2 id="more">More</h2>
 <ul>
@@ -790,6 +801,7 @@ ${DIFF('')}
 <p>Weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks, with a mentor check-in every week. The certificate comes from the agency, so it shows real work and not only that you finished classes.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
+${COMPARE}
 <h2 id="fee">Online course fee compared with other programs</h2>
 ${FEE_TABLE}
 ${faqHtml(faq)}

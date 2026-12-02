@@ -26,7 +26,9 @@ function upgrade(html) {
   });
   const hero = `<header class="cv-hero"><div class="cv-hero-in"><div class="cv-hero-copy"><p class="aimb-kicker">${kicker}</p><h1>${h1}</h1><p class="aimb-lead">${lead}</p><div class="cv-actions"><a class="cv-btn" href="/#bonus">See the fee and apply</a><a class="cv-link" href="#sec-plan">See the 12-week plan</a></div><ul class="cv-facts"><li><b>12 weeks</b><span>live online, Monday to Friday</span></li><li><b>1 month</b><span>inside a partner agency</span></li><li><b>9 modules</b><span>AI in every one</span></li></ul></div><aside class="cv-fee" aria-label="Fee"><span class="cv-fee-tag">The fee</span><div class="cv-fee-row"><div><b>&#8377;5,999</b><span>Limited tool access</span></div><div><b>&#8377;9,999</b><span>Full tool access</span></div></div><p>Same training and agency internship in both plans. 7-day money-back guarantee.</p><a class="cv-btn" href="/#bonus">See the fee and apply</a></aside></div></header>`;
   const cta2 = cta.replace('<aside class="aimb-cta">', '<aside class="aimb-cta cv-cta">').replace('class="aimb-btn"', 'class="aimb-btn cv-btn"');
-  const out = `<article class="aimb-article aimb-fw cv-page">${crumbs.replace('aimb-small', 'aimb-small cv-crumbs')}${hero}${secs.join('\n')}${cta2}</article>`;
+  // v2 design layer pilot: only the vibe marketing course page for now
+  const v2 = html.includes('<link rel="canonical" href="https://aiinmarketing.in/vibe-marketing-course">') ? ' cv-v2' : '';
+  const out = `<article class="aimb-article aimb-fw cv-page${v2}">${crumbs.replace('aimb-small', 'aimb-small cv-crumbs')}${hero}${secs.join('\n')}${cta2}</article>`;
   return html.replace(m[0], out);
 }
 module.exports = { upgrade };

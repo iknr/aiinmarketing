@@ -73,12 +73,21 @@ function upgrade(html) {
       const band = '<section class="cv-sec cv-s-magnet-band" id="sec-magnet-band"><div class="cv-in">' +
         gb[0].replace('id="free-guide-box"', 'id="free-guide-box-top"').replace(/id="([a-z0-9-]+)-([nep])"/g, 'id="$1-top-$2"').replace(/for="([a-z0-9-]+)-([nep])"/g, 'for="$1-top-$2"') + '</div></section>';
       putAfter(['what-sets-aim-apart', 'plan', 'what-you-learn'], band);
-      putAfter(['magnet-band'], EARN);
     }
+    putAfter(['magnet-band', 'what-sets-aim-apart', 'plan', 'what-you-learn'], EARN);
     if (trainers) { const a = startOf('trainers'); if (a > 0) { const z = endOf('trainers'); o2 = o2.slice(0, a) + o2.slice(z); } }
     const chain = (trainers || '') + (rv ? rv[0] : '');
     putAfter(['compare-institutes'], (compare || '') + (tools || ''));
     putBefore(['fee', 'plans', 'faq'], chain);
+  }
+  if (v2 && !/id="sec-earn"/.test(o2)) {
+    for (const id of ['magnet-band', 'what-sets-aim-apart', 'plan', 'what-you-learn', 'faq']) {
+      const k = o2.indexOf(`id="sec-${id}"`);
+      if (k < 0) continue;
+      const e = o2.indexOf('</section>', k) + 10;
+      o2 = o2.slice(0, e) + EARN + o2.slice(e);
+      break;
+    }
   }
   return html.replace(m[0], o2);
 }

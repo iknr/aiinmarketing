@@ -30,7 +30,7 @@ const COMPARE = `<h2 id="aim-vs-academies">AIM compared with other academies: fe
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Provider</th><th>Program in the listing</th><th>Listed fee</th><th>Compared with AIM&rsquo;s fee</th></tr></thead><tbody><tr class="aimb-hot"><td><strong>AIM (us)</strong></td><td>AI in all 9 modules, 1-month agency internship, tool access in the ₹9,999 plan</td><td>₹5,999, or ₹9,999 with tools</td><td>Baseline</td></tr><tr><td><strong>Digital Academy 360</strong></td><td>Bangalore programs</td><td>₹1,35,000 to ₹3,30,000</td><td>about 22× to 55×</td></tr><tr><td><strong>Kraftshala</strong></td><td>Online, placement-linked</td><td>₹1,93,520 incl. GST</td><td>about 32×</td></tr><tr><td><strong>Bluetick Academy</strong></td><td>PCP ₹50,150, PGCP ₹89,680, ELEVATE ₹1,35,000</td><td>₹50,150 to ₹1,35,000 incl. GST</td><td>about 8× to 22×</td></tr><tr><td><strong>Web Marketing Academy</strong></td><td>Indiranagar</td><td>₹49,000 to ₹65,000 + GST</td><td>about 8× to 11×</td></tr><tr><td><strong>Digital Monk</strong></td><td>Bangalore</td><td>₹44,999 to ₹64,999 incl. taxes</td><td>about 7.5× to 11×</td></tr><tr><td><strong>NIDM</strong></td><td>BTM Layout, Bangalore</td><td>₹25,000 to ₹75,000</td><td>about 4× to 12.5×</td></tr><tr><td><strong>Indras Academy</strong></td><td>AI-Powered Digital Marketing Master Program (4 months); masterclasses ₹8,000 to ₹15,000</td><td>₹28,000 for the master program</td><td>about 4.7×</td></tr><tr><td><strong>Digital Kora</strong></td><td>BTM Layout and other locations</td><td>₹18,000 to ₹35,000</td><td>about 3× to 6×</td></tr><tr><td><strong>StraTechGy</strong></td><td>Vibe marketing AI powered, 3 months, online and Tamil Nadu centres. Tools not included in the fee</td><td>Check their page</td><td>Check with provider</td></tr><tr><td><strong>UpskillRocket</strong></td><td>Digital marketing programs. Tools not included in the fee</td><td>Check their page</td><td>Check with provider</td></tr><tr><td><strong>Digital Vidya</strong></td><td>Certified AI Digital Marketing Master</td><td>Varies by online cohort tier</td><td>Check with provider</td></tr><tr><td><strong>Learn Digital Academy</strong></td><td>Indiranagar</td><td>Varies by batch; contact the institute</td><td>Check with provider</td></tr></tbody></table></div>`;
 const COMPARE_AI = `<h2 id="aim-vs-ai-vibe">AIM compared with other AI and vibe marketing courses: fees and benefits</h2>
 <p>Details were checked on 1 December 2026 from each provider&rsquo;s public page and can change, so confirm them before you pay. See the <a href="/best-vibe-marketing-courses-india">full vibe marketing comparison</a>.</p>
-<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, 100 to 120 hours of training, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
 
 const DIFF = (N) => `<h2 id="what-sets-aim-apart">What AIM does that most digital marketing courses${N ? ' in ' + N : ''} do not</h2>
 <ul>
@@ -255,7 +255,7 @@ for (const c of CITIES) {
     c.faq,
     ...(c.faq2 ? [c.faq2] : []),
     [`How much does a digital marketing course in ${c.name} cost?`, `AIM costs ₹5,999 with limited tool access, or ₹9,999 with full tool access. Because the course is live online, the fee is the same for ${c.name} as for every other city. You pay only after an onboarding call, and there is a 7-day money-back guarantee.`],
-    [`How long is the digital marketing course for learners in ${c.name}?`, `The program runs 12 weeks. Weeks 1 to 4 cover the core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Live classes are Monday to Friday, 9 to 11 pm IST.`],
+    [`How long is the digital marketing course for learners in ${c.name}?`, `The program runs 12 weeks, with 100 to 120 hours of training. Weeks 1 to 4 cover the core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Live classes are Monday to Friday, 9 to 11 pm IST.`],
     ...COMMON_FAQ.slice(0, 3),
     COMMON_FAQ[3],
   ];
@@ -343,7 +343,7 @@ ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-
   const desc = 'Live online digital marketing course in India with AI in every module. Agency internship certificate, placement help, 6 months of mentor support. From Rs 5,999.';
   const faq = COMMON_FAQ.concat([['Can I join from any city?', 'Yes. Classes are live online from 9 to 11 pm IST on weekdays, so learners in any city in India can join. See the city pages below for local context.'],
     ['What should a good digital marketing course in India include in 2027?', 'Look for five things: AI used inside every module, hands-on work in the real platforms, a portfolio you can show, real client work through an internship, and a fee listed openly. AIM covers all five in 12 weeks.'],
-    ['How long does it take to learn digital marketing?', 'The AIM program takes 12 weeks: four weeks of core skills, four weeks of specialisation and a 1-month agency internship. Skill grows with practice after that, so the portfolio and internship matter as much as the classes.'],
+    ['How long does it take to learn digital marketing?', 'The AIM program takes 12 weeks and 100 to 120 hours of training: four weeks of core skills, four weeks of specialisation and a 1-month agency internship. Skill grows with practice after that, so the portfolio and internship matter as much as the classes.'],
     ['Is a digital marketing course worth it in India?', 'It is worth it when the course gives you work you can show and teaches how companies use AI today. A certificate alone rarely decides a hire. Compare fees, check what you build, and use the 7-day refund window if it is not right.']]);
   const body = `
 <h2 id="what-you-learn">What the course covers</h2>
@@ -575,7 +575,7 @@ ${faqHtml(faq)}
 <h3>Vibe marketing course at a glance</h3>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody>
 <tr><td>Format</td><td>Live online, Monday to Friday, 9 to 11 pm IST</td></tr>
-<tr><td>Length</td><td>12 weeks, nine modules, ending with a 1-month agency internship</td></tr>
+<tr><td>Length</td><td>12 weeks (100 to 120 hours of training), nine modules, ending with a 1-month agency internship</td></tr>
 <tr><td>Coding</td><td>Not needed. You start from zero and describe what you want to AI coding tools.</td></tr>
 <tr><td>Fee</td><td>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. Same training in both.</td></tr>
 <tr><td>Refund</td><td>7-day money-back guarantee</td></tr>
@@ -636,7 +636,7 @@ ${PLAN}
 <h2 id="vs-short-programs">12-week vibe marketing course vs a 2-month AI marketing program</h2>
 <p>Several institutes now sell short AI and vibe marketing programs of about two months. They can be a good taste of the tools. Before you choose, compare them on the points that decide whether you can get work afterwards.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What to check</th><th>Typical 2-month program</th><th>AIM vibe marketing course</th></tr></thead><tbody>
-<tr><td>Length</td><td>About 8 weeks</td><td>12 weeks: 8 weeks of modules, then a 1-month agency internship</td></tr>
+<tr><td>Length</td><td>About 8 weeks</td><td>12 weeks (100 to 120 hours of training): 8 weeks of modules, then a 1-month agency internship</td></tr>
 <tr><td>Fee on the page</td><td>Often hidden behind a call</td><td>Published: &#8377;5,999 or &#8377;9,999</td></tr>
 <tr><td>Who builds</td><td>Often tool demos and brand case studies</td><td>You build: a live site, ads on five platforms, automations and your own AI assistant</td></tr>
 <tr><td>Proof at the end</td><td>Course certificate</td><td>Agency internship certificate plus a 9-project portfolio</td></tr>
@@ -708,7 +708,7 @@ ${faqHtml(faq)}
 <h2 id="compared">Vibe marketing courses in India, compared</h2>
 <p>This table uses what each provider shows publicly, plus fee and tool details that AIM confirmed directly with the providers. Details were checked on 1 December 2026 and can change, so confirm them on the provider&rsquo;s own page before you pay. We run AIM, so read our row with that in mind.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody>
-<tr><td><a href="/vibe-marketing-course">AIM vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr>
+<tr><td><a href="/vibe-marketing-course">AIM vibe marketing course</a></td><td>12 weeks, 100 to 120 hours of training, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr>
 <tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr>
 <tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr>
 <tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr>
@@ -824,10 +824,11 @@ ${faqHtml(faq)}
 // ---------- digital marketing course with real projects ----------
 {
   const p = '/digital-marketing-course-with-real-projects';
-  const title = 'Digital Marketing Course With Real Projects | AIM';
+  const title = 'Digital Marketing Course With Real and Live Projects | AIM';
   const desc = 'Digital marketing course with real projects: 9 portfolio projects, a live site on your own domain and a 1-month agency internship on client tasks. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Which digital marketing course has real projects?', 'Look for work that could go in front of a client, done in the real platforms, and reviewed by someone. AIM has nine portfolio projects, one per module, and weeks 9 to 12 are real client tasks at a partner agency with a weekly mentor check-in.'],
+    ['Is this a digital marketing course with live projects?', 'Yes. Every project runs live: your own website on your own domain and hosting, campaign setups in the real ad platforms, a working automation and a chatbot. Weeks 9 to 12 are live client tasks at a partner agency, reviewed by a mentor every week.'],
     ['What is the difference between a real project and a mock project?', 'A mock project is a made-up brief, often marked once or not at all. A real project uses a live site or account, or a real client task, and someone reviews it. Ask any course which one it means and ask to see sample work.'],
     ['What projects do I build at AIM?', 'A live website on your own domain, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.'],
     ['Are the client tasks in the internship real?', 'Yes. Weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks in the areas you trained in. A mentor checks in every week and the agency issues the certificate.'],
@@ -879,7 +880,7 @@ ${faqHtml(faq)}
 <li><a href="/blogs/best-online-digital-marketing-course-under-10000-india">Best online digital marketing course under &#8377;10,000: seven checks</a></li>
 </ul>`;
   write('digital-marketing-course-with-real-projects.html', page({ theme: 'ember', layout: 'left',
-    path: p, title, desc, kicker: 'Digital marketing course with real projects', h1: 'Digital marketing course with real projects, not mock briefs',
+    path: p, title, desc, kicker: 'Digital marketing course with real projects', h1: 'Digital marketing course with real, live projects, not mock briefs',
     answer: 'A digital marketing course with real projects gives you work you could hand to a client: a live site, real platforms and a reviewer. AIM has nine portfolio projects and a 1-month agency internship on real client tasks, for ₹5,999, or ₹9,999 with full tool access.',
     lead: 'Build nine portfolio projects, then spend a month on real client tasks at an agency. Online, from ₹5,999.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with real projects', null]], body, faq,
@@ -961,7 +962,7 @@ ${faqHtml(faq)}
 <h2 id="what-10000-buys">What a digital marketing course under &#8377;10,000 can include</h2>
 <p>A low fee does not have to mean a thin course. It does mean you should check what the fee covers. AIM keeps both plans under &#8377;10,000 and lists exactly what each one includes.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What is included</th><th>&#8377;5,999</th><th>&#8377;9,999</th></tr></thead><tbody>
-<tr><td>12 weeks of live online classes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>12 weeks, 100 to 120 hours of training, live online</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Nine portfolio projects and a 1-month agency internship</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Domain and hosting for your portfolio</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Tool access</td><td>Limited: Spectra Pro, Elementor Pro, Canva and Semrush</td><td>Full: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva</td></tr>
@@ -1102,7 +1103,7 @@ ${faqHtml(faq)}
   const title = 'Digital Marketing Course Syllabus: AI Integrated, Online | AIM';
   const desc = '12-week digital marketing course syllabus: 9 modules, AI integrated in every one, live online, 4 specialisations and an agency internship. From Rs 5,999.';
   const faq = [
-    ['What is in the AIM digital marketing course syllabus?', 'Nine modules over 12 weeks. Weeks 1 to 4 are five core modules: web development with WordPress, WordPress MCP and vibe coding; SEO and AI search; social media, content and automations; ads on Facebook, Instagram, LinkedIn, Snapchat and X; and media planning. Weeks 5 to 8 are four specialisations: AI Generalist, Marktech, Branding and Content, and Performance and Growth. Weeks 9 to 12 are a 1-month agency internship.'],
+    ['What is in the AIM digital marketing course syllabus?', 'Nine modules over 12 weeks, 100 to 120 hours of training. Weeks 1 to 4 are five core modules: web development with WordPress, WordPress MCP and vibe coding; SEO and AI search; social media, content and automations; ads on Facebook, Instagram, LinkedIn, Snapchat and X; and media planning. Weeks 5 to 8 are four specialisations: AI Generalist, Marktech, Branding and Content, and Performance and Growth. Weeks 9 to 12 are a 1-month agency internship.'],
     ['What does an AI integrated digital marketing course mean?', 'AI is used inside every module, not taught as one separate chapter. You use Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots on the same tasks a marketer does at work, such as building a site, auditing SEO, running ads and planning media.'],
     ['Is the course fully online, and can I join from anywhere in India?', 'Yes. Classes are live online, Monday to Friday, 9 to 11 pm IST, so you can join from any city in India without moving. Class recordings are available in the LMS.'],
     ['How many hours a day are the classes?', 'Two hours a day, Monday to Friday, 9 to 11 pm IST, which suits students and working people.'],
@@ -1156,7 +1157,7 @@ ${faqHtml(faq)}
 </ul>`;
   write('digital-marketing-course-syllabus.html', page({ theme: 'ocean', layout: 'card',
     path: p, title, desc, kicker: 'Digital marketing course syllabus', h1: 'Digital marketing course syllabus: 12 weeks, AI in every module, live online',
-    answer: 'The AIM digital marketing course syllabus is 12 weeks and nine modules, taught live online. Weeks 1 to 4 cover five core modules, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. AI is built into every module, so you learn to work with it, not just hear about it. From ₹5,999, or ₹9,999 with full tool access.',
+    answer: 'The AIM digital marketing course syllabus is 12 weeks, 100 to 120 hours of training and nine modules, taught live online. Weeks 1 to 4 cover five core modules, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. AI is built into every module, so you learn to work with it, not just hear about it. From ₹5,999, or ₹9,999 with full tool access.',
     lead: 'Every module, what you build in each, and why AI sits inside all of them. Online, from ₹5,999.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Syllabus', null]], body, faq,
     course: courseLd({ name: 'Digital Marketing Course Syllabus: AI Integrated, Live Online (AIM)', desc, path: p }),

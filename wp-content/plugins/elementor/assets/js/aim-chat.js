@@ -54,7 +54,7 @@
     },
     classes: {
       say: ['Live online, Monday to Friday, 9 to 11 pm IST. Weekends are for doubt clearing, project reviews and interview prep.',
-        'You need a laptop and about 2 hours a day. Classes run in the evening, so you can keep your job or studies.'],
+        'The program is 100 to 120 hours of training in total. You need a laptop and about 2 hours a day. Classes run in the evening, so you can keep your job or studies.'],
       options: [{ label: 'Tell me about the internship', to: 'internship' }, { label: 'What does it cost?', to: 'fees' }, BACK]
     },
     internship: {

@@ -27,10 +27,10 @@ const FEE_TABLE = `<div class="aimb-tablewrap"><table class="aimb-table"><thead>
 
 const COMPARE = `<h2 id="aim-vs-academies">AIM compared with other academies: fees</h2>
 <p>This table uses public fee listings collected by our team on 3 November 2026. Fees and programs change, so confirm each number with the provider before you decide. We run AIM, so we are not neutral. The full table and notes are in the <a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">guide to choosing a course</a>.</p>
-<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Provider</th><th>Program in the listing</th><th>Listed fee</th><th>Compared with AIM&rsquo;s fee</th></tr></thead><tbody><tr class="aimb-hot"><td><strong>AIM (us)</strong></td><td>AI in all 9 modules, 1-month agency internship, tool access in the ₹9,999 plan</td><td>₹5,999, or ₹9,999 with tools</td><td>Baseline</td></tr><tr><td><strong>Digital Academy 360</strong></td><td>Bangalore programs</td><td>₹1,35,000 to ₹3,30,000</td><td>about 22× to 55×</td></tr><tr><td><strong>Kraftshala</strong></td><td>Online, placement-linked</td><td>₹1,93,520 incl. GST</td><td>about 32×</td></tr><tr><td><strong>Bluetick Academy</strong></td><td>PCP ₹50,150, PGCP ₹89,680, ELEVATE ₹1,35,000</td><td>₹50,150 to ₹1,35,000 incl. GST</td><td>about 8× to 22×</td></tr><tr><td><strong>Web Marketing Academy</strong></td><td>Indiranagar</td><td>₹49,000 to ₹65,000 + GST</td><td>about 8× to 11×</td></tr><tr><td><strong>Digital Monk</strong></td><td>Bangalore</td><td>₹44,999 to ₹64,999 incl. taxes</td><td>about 7.5× to 11×</td></tr><tr><td><strong>NIDM</strong></td><td>BTM Layout, Bangalore</td><td>₹25,000 to ₹75,000</td><td>about 4× to 12.5×</td></tr><tr><td><strong>Indras Academy</strong></td><td>AI-Powered Digital Marketing Master Program (4 months); masterclasses ₹8,000 to ₹15,000</td><td>₹28,000 for the master program</td><td>about 4.7×</td></tr><tr><td><strong>Digital Kora</strong></td><td>BTM Layout and other locations</td><td>₹18,000 to ₹35,000</td><td>about 3× to 6×</td></tr><tr><td><strong>Digital Vidya</strong></td><td>Certified AI Digital Marketing Master</td><td>Varies by online cohort tier</td><td>Check with provider</td></tr><tr><td><strong>Learn Digital Academy</strong></td><td>Indiranagar</td><td>Varies by batch; contact the institute</td><td>Check with provider</td></tr></tbody></table></div>`;
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Provider</th><th>Program in the listing</th><th>Listed fee</th><th>Compared with AIM&rsquo;s fee</th></tr></thead><tbody><tr class="aimb-hot"><td><strong>AIM (us)</strong></td><td>AI in all 9 modules, 1-month agency internship, tool access in the ₹9,999 plan</td><td>₹5,999, or ₹9,999 with tools</td><td>Baseline</td></tr><tr><td><strong>Digital Academy 360</strong></td><td>Bangalore programs</td><td>₹1,35,000 to ₹3,30,000</td><td>about 22× to 55×</td></tr><tr><td><strong>Kraftshala</strong></td><td>Online, placement-linked</td><td>₹1,93,520 incl. GST</td><td>about 32×</td></tr><tr><td><strong>Bluetick Academy</strong></td><td>PCP ₹50,150, PGCP ₹89,680, ELEVATE ₹1,35,000</td><td>₹50,150 to ₹1,35,000 incl. GST</td><td>about 8× to 22×</td></tr><tr><td><strong>Web Marketing Academy</strong></td><td>Indiranagar</td><td>₹49,000 to ₹65,000 + GST</td><td>about 8× to 11×</td></tr><tr><td><strong>Digital Monk</strong></td><td>Bangalore</td><td>₹44,999 to ₹64,999 incl. taxes</td><td>about 7.5× to 11×</td></tr><tr><td><strong>NIDM</strong></td><td>BTM Layout, Bangalore</td><td>₹25,000 to ₹75,000</td><td>about 4× to 12.5×</td></tr><tr><td><strong>Indras Academy</strong></td><td>AI-Powered Digital Marketing Master Program (4 months); masterclasses ₹8,000 to ₹15,000</td><td>₹28,000 for the master program</td><td>about 4.7×</td></tr><tr><td><strong>Digital Kora</strong></td><td>BTM Layout and other locations</td><td>₹18,000 to ₹35,000</td><td>about 3× to 6×</td></tr><tr><td><strong>StraTechGy</strong></td><td>Vibe marketing AI powered, 3 months, online and Tamil Nadu centres. Tools not included in the fee</td><td>Check their page</td><td>Check with provider</td></tr><tr><td><strong>UpskillRocket</strong></td><td>Digital marketing programs. Tools not included in the fee</td><td>Check their page</td><td>Check with provider</td></tr><tr><td><strong>Digital Vidya</strong></td><td>Certified AI Digital Marketing Master</td><td>Varies by online cohort tier</td><td>Check with provider</td></tr><tr><td><strong>Learn Digital Academy</strong></td><td>Indiranagar</td><td>Varies by batch; contact the institute</td><td>Check with provider</td></tr></tbody></table></div>`;
 const COMPARE_AI = `<h2 id="aim-vs-ai-vibe">AIM compared with other AI and vibe marketing courses: fees and benefits</h2>
 <p>Details were checked on 1 December 2026 from each provider&rsquo;s public page and can change, so confirm them before you pay. See the <a href="/best-vibe-marketing-courses-india">full vibe marketing comparison</a>.</p>
-<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
 
 const DIFF = (N) => `<h2 id="what-sets-aim-apart">What AIM does that most digital marketing courses${N ? ' in ' + N : ''} do not</h2>
 <ul>
@@ -305,7 +305,7 @@ ${FEE_TABLE}`,
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/ai-digital-marketing-course">${['AI integrated digital marketing course', 'Digital marketing course with AI', 'AI digital marketing course online'][v]}</a> and <a href="/vibe-marketing-course">vibe marketing course</a></li>
 <li><a href="/digital-marketing-course-with-internship">${['Digital marketing course with internship', 'Course with real projects and an agency internship', 'Digital marketing course with internship certificate'][v]}</a> and <a href="/digital-marketing-course-online">${['best online digital marketing course under &#8377;10,000', 'online digital marketing course under 10,000', 'digital marketing course online with tool access'][v]}</a></li>
-<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
+<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
 <li><a href="/about">About AIM and its trainers</a></li>
 ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
@@ -446,6 +446,7 @@ ${faqHtml(faq)}
 <li><a href="/vibe-marketing-course">Vibe marketing course</a></li>
 <li><a href="/digital-marketing-course-online">Best online digital marketing course under &#8377;10,000</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
+<li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li>
 <li><a href="/blogs/agentic-ai-marketing-work-competitors-hand-to-agents">The marketing work competitors are handing to AI agents</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
@@ -707,7 +708,7 @@ ${faqHtml(faq)}
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody>
 <tr><td><a href="/vibe-marketing-course">AIM vibe marketing course</a></td><td>12 weeks, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr>
 <tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr>
-<tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr>
+<tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr>
 <tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr>
 <tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr>
 </tbody></table></div>
@@ -818,6 +819,72 @@ ${faqHtml(faq)}
   }));
 }
 
+// ---------- digital marketing course with real projects ----------
+{
+  const p = '/digital-marketing-course-with-real-projects';
+  const title = 'Digital Marketing Course With Real Projects | AIM';
+  const desc = 'Digital marketing course with real projects: 9 portfolio projects, a live site on your own domain and a 1-month agency internship on client tasks. Rs 5,999 or Rs 9,999.';
+  const faq = [
+    ['Which digital marketing course has real projects?', 'Look for work that could go in front of a client, done in the real platforms, and reviewed by someone. AIM has nine portfolio projects, one per module, and weeks 9 to 12 are real client tasks at a partner agency with a weekly mentor check-in.'],
+    ['What is the difference between a real project and a mock project?', 'A mock project is a made-up brief, often marked once or not at all. A real project uses a live site or account, or a real client task, and someone reviews it. Ask any course which one it means and ask to see sample work.'],
+    ['What projects do I build at AIM?', 'A live website on your own domain, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.'],
+    ['Are the client tasks in the internship real?', 'Yes. Weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks in the areas you trained in. A mentor checks in every week and the agency issues the certificate.'],
+    ['Do I need to pay for tools to do the projects?', 'No separate purchase is needed to do the course work. The ₹5,999 plan has limited tool access and the ₹9,999 plan has full tool access, set up on your own email ID.'],
+    ['Can I show these projects to employers or clients?', 'Yes. The work goes into a portfolio site on your own domain and hosting. The internship work is written up for the portfolio, with the client details handled as the agency allows.'],
+  ].concat(COMMON_FAQ.slice(0, 2));
+  const body = `
+<h2 id="what-real-means">What counts as a real project</h2>
+<p>A real project is work you could hand to a client. It runs in a live platform, it has a result you can point to, and someone reviews it. A mock project is a made-up brief that nobody checks. Many courses use the word project for both, so ask which one you are buying.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Question</th><th>Mock project</th><th>Real project at AIM</th></tr></thead><tbody>
+<tr><td>Brief</td><td>Made up for the class</td><td>A live site, live platforms or a real client task</td></tr>
+<tr><td>Where you work</td><td>A slide or a document</td><td>The real tools, on your own login</td></tr>
+<tr><td>Review</td><td>Often none</td><td>Trainer review per module, weekly mentor check-in in the internship</td></tr>
+<tr><td>What you keep</td><td>A report</td><td>A portfolio site on your own domain</td></tr>
+</tbody></table></div>
+<h2 id="nine-projects">The nine projects you build</h2>
+<p>Each of the nine modules ends with a project that goes into your portfolio.</p>
+<ul>
+<li>A live website on your own domain and hosting</li>
+<li>An SEO audit and roadmap</li>
+<li>A 30-day content calendar with one working automation</li>
+<li>Campaign setups on five platforms</li>
+<li>A media plan</li>
+<li>Your own AI marketing assistant, set up for real tasks</li>
+<li>A lead-to-CRM workflow with a chatbot</li>
+<li>A brand kit</li>
+<li>An ad-account audit with a CRO test plan</li>
+</ul>
+<p>See also the longer <a href="/digital-marketing-projects">list of digital marketing project ideas</a>, and how to put them in a <a href="/digital-marketing-resume">digital marketing resume</a>.</p>
+<h2 id="client-work">Then a month of real client work</h2>
+<p>Weeks 9 to 12 are a 1-month internship at a partner agency. You take client tasks in your strongest area, such as SEO, content, ad setups or automations, and a mentor checks in every week. The agency issues the certificate, so it shows work you did and not only classes you attended. The <a href="/digital-marketing-course-with-internship">internship page</a> shows the four weeks.</p>
+${DIFF('')}
+<h2 id="tools-for-projects">Tools for the projects</h2>
+<p>You work in the real platforms from week 1. The &#8377;5,999 plan gives limited tool access and the &#8377;9,999 plan gives full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The training and internship are the same in both plans.</p>
+<h2 id="plan">The 12-week path</h2>
+${PLAN}
+${COMPARE}
+<h2 id="fee">Fee</h2>
+<p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access, with a 7-day money-back guarantee.</p>
+${FEE_TABLE}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/digital-marketing-course-online">Best online digital marketing course under &#8377;10,000</a></li>
+<li><a href="/ai-digital-marketing-course">AI integrated digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+<li><a href="/blogs/best-online-digital-marketing-course-under-10000-india">Best online digital marketing course under &#8377;10,000: seven checks</a></li>
+</ul>`;
+  write('digital-marketing-course-with-real-projects.html', page({ theme: 'ember', layout: 'left',
+    path: p, title, desc, kicker: 'Digital marketing course with real projects', h1: 'Digital marketing course with real projects, not mock briefs',
+    answer: 'A digital marketing course with real projects gives you work you could hand to a client: a live site, real platforms and a reviewer. AIM has nine portfolio projects and a 1-month agency internship on real client tasks, for ₹5,999, or ₹9,999 with full tool access.',
+    lead: 'Build nine portfolio projects, then spend a month on real client tasks at an agency. Online, from ₹5,999.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with real projects', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course With Real Projects (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with real projects', p]]),
+  }));
+}
+
 // ---------- digital marketing course with internship ----------
 {
   const p = '/digital-marketing-course-with-internship';
@@ -859,7 +926,7 @@ ${DIFF('')}
 <tr><td>Week 12</td><td>You finish, get feedback and receive the agency certificate. Interview prep and applications continue.</td></tr>
 </tbody></table></div>
 <h2 id="real-projects">Digital marketing course with real projects</h2>
-<p>Real projects are work that could go in front of a client: a live website on your own domain, an SEO audit and roadmap, a content calendar with one working automation, campaign setups and an ad-account audit. You build nine of them across the modules, then spend weeks 9 to 12 on real client tasks at a partner agency. See <a href="/digital-marketing-projects">the project list</a> for what each one is.</p>
+<p>Real projects are work that could go in front of a client: a live website on your own domain, an SEO audit and roadmap, a content calendar with one working automation, campaign setups and an ad-account audit. You build nine of them across the modules, then spend weeks 9 to 12 on real client tasks at a partner agency. See <a href="/digital-marketing-course-with-real-projects">the real projects course page</a> and <a href="/digital-marketing-projects">the project list</a> for what each one is.</p>
 <h2 id="tool-access">Tool access during the internship</h2>
 <p>You work in the real platforms from week 1, so the internship does not start with a tools lesson. The &#8377;5,999 plan gives limited tool access and the &#8377;9,999 plan gives full tool access. The internship is the same in both. See the <a href="/digital-marketing-course-online">online course under &#8377;10,000</a> for the plans side by side.</p>
 <h2 id="internship-vs-no-internship">Course with internship or course without: what to check</h2>

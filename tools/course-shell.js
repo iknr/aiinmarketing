@@ -4,6 +4,7 @@
 // Text content is not changed; only wrappers and classes are added.
 const fs = require('fs');
 const path = require('path');
+const EARN = `<section class="cv-sec cv-s-earn" id="sec-earn"><div class="cv-in"><h2 id="earn">Learn to earn from AI, not just use it</h2><p>Inside the AI Generalist specialisation you also learn how to make money from AI, with a process to follow for each route. No income is promised: you learn the work, build it, and decide where to use it.</p><ul class="cv-earn-grid"><li><strong>Content automations.</strong> Turn one brief into a steady stream of on-brand posts, emails and pages with a review step you control, for your own channels or for clients.</li><li><strong>AI services.</strong> Package what you can do, such as audits, automations and content systems, into a clear offer with a scope, a price and a delivery checklist.</li><li><strong>And more.</strong> The same skills open other routes. You learn how to pick one, test it small and measure it before you commit time or money.</li></ul><p><a href="/blogs/how-to-make-money-with-ai-processes-and-sops">Read the long guide: how to make money with AI, with processes and SOPs</a></p></div></section>`;
 // Home page blocks reused on v2 pages, read from index.html at build time so they stay in sync.
 function homeBlock(re, id, newId) {
   let h = '';
@@ -47,7 +48,7 @@ function upgrade(html) {
     }
     return `<section class="cv-sec cv-s-${id.replace(/^(learn-from|work-in)-.*/, '$1')}" id="sec-${id}"><div class="cv-in">${body}</div></section>`;
   });
-  const hero = `<header class="cv-hero"><div class="cv-hero-in"><div class="cv-hero-copy"><p class="aimb-kicker">${kicker}</p><h1>${h1}</h1><p class="aimb-lead">${lead}</p><div class="cv-actions"><a class="cv-btn" href="/#bonus">See the fee and apply</a><a class="cv-link" href="#sec-plan">See the 12-week plan</a></div><ul class="cv-facts"><li><b>12 weeks</b><span>live online, Monday to Friday</span></li><li><b>1 month</b><span>inside a partner agency</span></li><li><b>9 modules</b><span>AI in every one</span></li></ul></div><aside class="cv-fee" aria-label="Fee"><span class="cv-fee-tag">The fee</span><div class="cv-fee-row"><div><b>&#8377;5,999</b><span>Limited tool access</span></div><div><b>&#8377;9,999</b><span>Full tool access</span></div></div><p>Same training and agency internship in both plans. 7-day money-back guarantee.</p><a class="cv-btn" href="/#bonus">See the fee and apply</a></aside></div></header>`;
+  const hero = `<header class="cv-hero"><div class="cv-hero-in"><div class="cv-hero-copy"><p class="aimb-kicker">${kicker}</p><h1>${h1}</h1><p class="aimb-lead">${lead}</p><p class="cv-earn"><b>Also taught: how to earn from AI</b> through content automations, services and more.</p><div class="cv-actions"><a class="cv-btn" href="/#bonus">See the fee and apply</a><a class="cv-link" href="#sec-plan">See the 12-week plan</a></div><ul class="cv-facts"><li><b>12 weeks</b><span>live online, Monday to Friday</span></li><li><b>1 month</b><span>inside a partner agency</span></li><li><b>9 modules</b><span>AI in every one</span></li><li><b>Earn from AI</b><span>content, automations, services</span></li></ul></div><aside class="cv-fee" aria-label="Fee"><span class="cv-fee-tag">The fee</span><div class="cv-fee-row"><div><b>&#8377;5,999</b><span>Limited tool access</span></div><div><b>&#8377;9,999</b><span>Full tool access</span></div></div><p>Same training and agency internship in both plans. 7-day money-back guarantee.</p><a class="cv-btn" href="/#bonus">See the fee and apply</a></aside></div></header>`;
   const cta2 = cta.replace('<aside class="aimb-cta">', '<aside class="aimb-cta cv-cta">').replace('class="aimb-btn"', 'class="aimb-btn cv-btn"');
   // v2 design layer: all generated course and city pages except the site map. Home page is never touched.
   const v2 = html.includes('<link rel="canonical" href="https://aiinmarketing.in/all-pages">') ? '' : ' cv-v2';
@@ -72,6 +73,7 @@ function upgrade(html) {
       const band = '<section class="cv-sec cv-s-magnet-band" id="sec-magnet-band"><div class="cv-in">' +
         gb[0].replace('id="free-guide-box"', 'id="free-guide-box-top"').replace(/id="([a-z0-9-]+)-([nep])"/g, 'id="$1-top-$2"').replace(/for="([a-z0-9-]+)-([nep])"/g, 'for="$1-top-$2"') + '</div></section>';
       putAfter(['what-sets-aim-apart', 'plan', 'what-you-learn'], band);
+      putAfter(['magnet-band'], EARN);
     }
     if (trainers) { const a = startOf('trainers'); if (a > 0) { const z = endOf('trainers'); o2 = o2.slice(0, a) + o2.slice(z); } }
     const chain = (trainers || '') + (rv ? rv[0] : '');

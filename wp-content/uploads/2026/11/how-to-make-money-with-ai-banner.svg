@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Seven ways to make money with AI: content automation, AI services, content systems, audits, training, tools and research">
+<title>Seven ways to make money with AI, each with a process and an SOP</title>
+<style>text{font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1b3d"/><stop offset="1" stop-color="#14286b"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1100" cy="40" r="220" fill="#0b4fd6" opacity=".35"/><circle cx="60" cy="620" r="170" fill="#ffd43b" opacity=".13"/>
+<g transform="translate(60 70)"><rect width="300" height="40" rx="20" fill="#ffd43b"/><text x="150" y="27" text-anchor="middle" font-size="18" font-weight="800" fill="#0f1b3d">PROCESSES AND SOPs</text></g>
+<text x="60" y="200" font-size="58" font-weight="800" fill="#fff">How to Make</text>
+<text x="60" y="266" font-size="58" font-weight="800" fill="#fff">Money With AI</text>
+<text x="60" y="324" font-size="26" fill="#b8c4e0">Seven routes, the steps for each,</text>
+<text x="60" y="358" font-size="26" fill="#b8c4e0">and what to check before you start.</text>
+<g transform="translate(640 70)" font-size="21" font-weight="800" fill="#0f1b3d">
+<rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">1  Content automations</text>
+<g transform="translate(0 76)"><rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">2  AI services for local businesses</text></g>
+<g transform="translate(0 152)"><rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">3  Content systems for brands</text></g>
+<g transform="translate(0 228)"><rect width="500" height="62" rx="14" fill="#ffd43b"/><text x="24" y="39">4  Audits and reports</text></g>
+<g transform="translate(0 304)"><rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">5  Training and workshops</text></g>
+<g transform="translate(0 380)"><rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">6  Small tools and templates</text></g>
+<g transform="translate(0 456)"><rect width="500" height="62" rx="14" fill="#fff"/><text x="24" y="39">7  Research and monitoring</text></g>
+</g>
+<text x="60" y="570" font-size="22" font-weight="800" fill="#ffd43b">aiinmarketing.in</text>
+</svg>

@@ -875,6 +875,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-online">Best online digital marketing course under &#8377;10,000</a></li>
 <li><a href="/ai-digital-marketing-course">AI integrated digital marketing course</a></li>
 <li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+<li><a href="/blogs/digital-marketing-course-with-real-projects-what-counts">Digital marketing course with real projects: seven checks</a></li>
 <li><a href="/blogs/best-online-digital-marketing-course-under-10000-india">Best online digital marketing course under &#8377;10,000: seven checks</a></li>
 </ul>`;
   write('digital-marketing-course-with-real-projects.html', page({ theme: 'ember', layout: 'left',

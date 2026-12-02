@@ -14,6 +14,17 @@ function homeBlock(re, id, newId) {
   const e = h.indexOf('</section>', i) + 10;
   return h.slice(s, e).replace(`id="${id}"`, `id="${newId}"`);
 }
+// Trainer cards as on the home page, plus: LinkedIn link on every card and a "View profile" link to the author page for Kautilya and Kailas.
+function trainerBlock(b) {
+  if (!b) return b;
+  const LI = '<svg width="21" height="21" viewBox="0 0 32 32" aria-label="LinkedIn">';
+  // Kailas's card has the LinkedIn badge without a link on the home page: link it here
+  b = b.replace(/(Kailas Nath R\s*)(<svg width="21" height="21" viewBox="0 0 32 32" aria-label="LinkedIn">[\s\S]*?<\/svg>)/, '$1<a href="https://www.linkedin.com/in/iamknr" target="_blank" rel="noopener" title="Kailas Nath R on LinkedIn" aria-label="Kailas Nath R on LinkedIn" style="display:inline-flex">$2</a>');
+  const view = (slug, name) => `<a class="tr-view" href="/author/${slug}" aria-label="View profile of ${name}">View profile &rarr;</a>`;
+  b = b.replace(/(<p class="tr-b">Delivers and audits[^<]*<\/p>)/, '$1' + view('kailasnathr', 'Kailas Nath R'));
+  b = b.replace(/(<p class="tr-b">IIT Delhi certified[^<]*<\/p>)/, '$1' + view('kautilyaroshan', 'Kautilya Roshan'));
+  return b;
+}
 function upgrade(html) {
   const m = html.match(/<article class="aimb-article aimb-fw">([\s\S]*?)<\/article>/);
   if (!m) return html;
@@ -46,7 +57,7 @@ function upgrade(html) {
     const strip = homeBlock(/<section class="amx-toolstrip"/, 'tool-strip', 'home-tool-strip');
     const tools = homeBlock(/<div class="am-eyebrow">Tools<\/div>/, 'curriculum', 'home-tools');
     const compare = homeBlock(/<div class="am-eyebrow">Compare your options<\/div>/, 'compare', 'home-compare');
-    const trainers = homeBlock(/<div class="am-eyebrow">Your Trainers<\/div>/, 'trainers', 'home-trainers');
+    const trainers = trainerBlock(homeBlock(/<div class="am-eyebrow">Your Trainers<\/div>/, 'trainers', 'home-trainers'));
     const endOf = (id) => { const k = o2.indexOf(`id="sec-${id}"`); return k < 0 ? -1 : o2.indexOf('</section>', k) + 10; };
     const startOf = (id) => { const k = o2.indexOf(`id="sec-${id}"`); return k < 0 ? -1 : o2.lastIndexOf('<section', k); };
     const putAfter = (ids, add) => { if (!add) return; for (const id of ids) { const e = endOf(id); if (e > 0) { o2 = o2.slice(0, e) + add + o2.slice(e); return; } } };
@@ -62,6 +73,7 @@ function upgrade(html) {
         gb[0].replace('id="free-guide-box"', 'id="free-guide-box-top"').replace(/id="([a-z0-9-]+)-([nep])"/g, 'id="$1-top-$2"').replace(/for="([a-z0-9-]+)-([nep])"/g, 'for="$1-top-$2"') + '</div></section>';
       putAfter(['what-sets-aim-apart', 'plan', 'what-you-learn'], band);
     }
+    if (trainers) { const a = startOf('trainers'); if (a > 0) { const z = endOf('trainers'); o2 = o2.slice(0, a) + o2.slice(z); } }
     const chain = (trainers || '') + (rv ? rv[0] : '');
     putAfter(['compare-institutes'], (compare || '') + (tools || ''));
     putBefore(['fee', 'plans', 'faq'], chain);

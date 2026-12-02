@@ -1276,3 +1276,6 @@ body[data-aimlayout="left"] .aimb-bandcopy h1{border-left:6px solid var(--blue);
 .cv-v2 .cv-hero{background-image:radial-gradient(circle at 92% 12%,rgba(255,255,255,.55) 0,transparent 34%),radial-gradient(#e9b800 1.2px,transparent 1.2px);background-size:auto,24px 24px}
 .cv-v2 .am-sec{background:#fffdf7}.cv-v2 .am-sec.am-sec--alt{background:#f7f3ea}
 @media(max-width:860px){.cv-v2 .cv-s-magnet-band{padding:44px 0}.cv-v2 .cv-s-magnet-band .aimp-mag{padding:20px;box-shadow:5px 5px 0 #ffd43b}.cv-v2 .cv-s-fee .cv-in{padding:22px 20px;margin:0 22px;max-width:none}}
+/* trainer cards: View profile link */
+.cv-v2 .tr-c .tr-view{display:block;width:max-content;max-width:100%;margin:12px 0 0;padding:7px 14px;border:2px solid #111827;border-radius:999px;background:#ffd43b;color:#111827 !important;font-size:14px;font-weight:800;text-decoration:none;box-shadow:3px 3px 0 #111827;transition:transform .15s ease,box-shadow .15s ease}
+.cv-v2 .tr-c .tr-view:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #111827}

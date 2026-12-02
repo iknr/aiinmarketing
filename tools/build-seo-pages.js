@@ -305,7 +305,7 @@ ${FEE_TABLE}`,
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/ai-digital-marketing-course">${['AI integrated digital marketing course', 'Digital marketing course with AI', 'AI digital marketing course online'][v]}</a> and <a href="/vibe-marketing-course">vibe marketing course</a></li>
 <li><a href="/digital-marketing-course-with-internship">${['Digital marketing course with internship', 'Course with real projects and an agency internship', 'Digital marketing course with internship certificate'][v]}</a> and <a href="/digital-marketing-course-online">${['best online digital marketing course under &#8377;10,000', 'online digital marketing course under 10,000', 'digital marketing course online with tool access'][v]}</a></li>
-<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-course-with-tool-access">digital marketing course with tool access</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
+<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-course-with-tool-access">digital marketing course with tool access</a>, <a href="/digital-marketing-course-under-10000">digital marketing course under 10k</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
 <li><a href="/about">About AIM and its trainers</a></li>
 ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
@@ -448,6 +448,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
 <li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
+<li><a href="/digital-marketing-course-under-10000">Digital marketing course under &#8377;10,000</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li>
 <li><a href="/blogs/agentic-ai-marketing-work-competitors-hand-to-agents">The marketing work competitors are handing to AI agents</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
@@ -780,8 +781,8 @@ ${faqHtml(faq)}
 // ---------- online course ----------
 {
   const p = '/digital-marketing-course-online';
-  const title = 'Best Online Digital Marketing Course Under 10,000 (2027)';
-  const desc = 'Best online digital marketing course under Rs 10,000: live evening classes, tool access, a 1-month agency internship and 6 months of mentor support. Rs 5,999 or Rs 9,999.';
+  const title = 'Best Online Digital Marketing Course in India (2027)';
+  const desc = 'Best online digital marketing course in India: live evening classes, tool access, a 1-month agency internship and 6 months of mentor support. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Are the classes live or pre-recorded?', 'They are live, Monday to Friday, 9 to 11 pm IST. Weekends are used for one-on-one doubt clearing, project reviews and interview prep.'],
     ['Is an online digital marketing course as good as a classroom one?', 'It can be, if the classes are live and you do real work. AIM is live, with weekly assignments for your portfolio, one-on-one doubt clearing on weekends and a 1-month online agency internship.'],
@@ -796,7 +797,7 @@ ${faqHtml(faq)}
 <p>Classes run live, Monday to Friday, 9 to 11 pm IST. You work inside the platforms yourself, not on a trainer&rsquo;s screen. Each week has one assignment that goes into your portfolio, and weekends are for one-on-one doubt clearing, project reviews and interview prep.</p>
 ${DIFF('')}
 <h2 id="under-10000">Online digital marketing course under &#8377;10,000</h2>
-<p>You do not need a lakh to learn digital marketing online. AIM has two openly listed plans: <strong>&#8377;5,999</strong> with limited tool access, and <strong>&#8377;9,999</strong> with full tool access. The training is the same in both. Only tool access and live ad experience differ, so you can start with the lower plan and still do the 12 weeks and the internship.</p>
+<p>You do not need a lakh to learn digital marketing online (see the <a href="/digital-marketing-course-under-10000">digital marketing course under &#8377;10,000</a> page). AIM has two openly listed plans: <strong>&#8377;5,999</strong> with limited tool access, and <strong>&#8377;9,999</strong> with full tool access. The training is the same in both. Only tool access and live ad experience differ, so you can start with the lower plan and still do the 12 weeks and the internship.</p>
 <h2 id="tool-access">Tool access: what you can work in</h2>
 <p>Tools are part of the plan, not an extra bill. The &#8377;5,999 plan gives limited tool access, the &#8377;9,999 plan gives full tool access, and both are set up on your own email ID. The fee note below the fee table names the tools, so you can compare them with what other courses ask you to buy.</p>
 <h2 id="internship">The internship is online too</h2>
@@ -811,7 +812,7 @@ ${faqHtml(faq)}
 <p>${CITIES.map((c) => `<a href="/digital-marketing-course/${c.slug}">${esc(c.name)}</a>`).join(', ')}.</p>
 <p>See also the <a href="/digital-marketing-course">full program page</a> and the <a href="/best-digital-marketing-course">best digital marketing course comparison</a>, the <a href="/ai-digital-marketing-course">AI integrated digital marketing course</a>, the <a href="/digital-marketing-course-with-internship">course with internship</a> and the <a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">guide to choosing a course</a>.</p>`;
   write('digital-marketing-course-online.html', page({ theme: 'forest', layout: 'center',
-    path: p, title, desc, kicker: 'Online digital marketing course under 10,000', h1: 'Best online digital marketing course under ₹10,000, with live classes',
+    path: p, title, desc, kicker: 'Online digital marketing course', h1: 'Best online digital marketing course in India, with live evening classes',
     answer: 'The best online digital marketing course under ₹10,000 has live classes, tool access and real work you can show. AIM runs live classes Monday to Friday, 9 to 11 pm IST, with a 1-month online agency internship, for ₹5,999 with limited tool access or ₹9,999 with full tool access.',
     lead: 'Learn online, live, in the evening, with tools and an agency internship included. ₹5,999 or ₹9,999.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Online course', null]], body, faq,
@@ -939,6 +940,72 @@ ${faqHtml(faq)}
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with tool access', null]], body, faq,
     course: courseLd({ name: 'Digital Marketing Course With Tool Access (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with tool access', p]]),
+  }));
+}
+
+// ---------- digital marketing course under 10,000 ----------
+{
+  const p = '/digital-marketing-course-under-10000';
+  const title = 'Digital Marketing Course Under 10,000: Fees and Plans | AIM';
+  const desc = 'Digital marketing course under Rs 10,000 (under 10k): two plans at Rs 5,999 and Rs 9,999, live classes, tool access, 9 projects and a 1-month agency internship.';
+  const faq = [
+    ['Is there a digital marketing course under ₹10,000?', 'Yes. AIM costs ₹5,999 with limited tool access or ₹9,999 with full tool access. Both are under ₹10,000 and include the 12 weeks of live classes, nine projects and the 1-month agency internship.'],
+    ['What is the best digital marketing course under 10k?', 'Judge it by what the fee includes: live classes, tool access, real project work and an internship, all shown openly. AIM lists two fees, ₹5,999 and ₹9,999, and says what each includes. Compare any course on the same checks.'],
+    ['What do I get for ₹5,999?', 'The 12-week live program, nine portfolio projects, the 1-month agency internship, limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting), placement help and a 7-day money-back guarantee.'],
+    ['What do I get for ₹9,999?', 'Everything in the ₹5,999 plan plus full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva.'],
+    ['Are there extra costs on top of ₹5,999 or ₹9,999?', 'No subscriptions are needed to do the course work, and domain and hosting for your portfolio are part of the plan. Ask any other course for the full cost in writing.'],
+    ['Is a course under ₹10,000 worth it compared with a ₹1 lakh bootcamp?', 'Fee alone does not decide it. The public listings we collected in October 2026 for other programs ran from ₹25,000 to ₹1.64 lakh. What matters is live classes, real work and proof you can show. No course, cheap or costly, can promise a job.'],
+  ].concat(COMMON_FAQ.slice(0, 2));
+  const body = `
+<h2 id="what-10000-buys">What a digital marketing course under &#8377;10,000 can include</h2>
+<p>A low fee does not have to mean a thin course. It does mean you should check what the fee covers. AIM keeps both plans under &#8377;10,000 and lists exactly what each one includes.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What is included</th><th>&#8377;5,999</th><th>&#8377;9,999</th></tr></thead><tbody>
+<tr><td>12 weeks of live online classes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Nine portfolio projects and a 1-month agency internship</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Domain and hosting for your portfolio</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Tool access</td><td>Limited: Spectra Pro, Elementor Pro, Canva and Semrush</td><td>Full: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva</td></tr>
+<tr><td>7-day money-back guarantee</td><td>Yes</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>Placement help covers a CV rewrite, 3 mock interviews and 6 months of mentor support after the course. We do not promise a job. See the <a href="/digital-marketing-course-with-tool-access">tool access page</a> for the tools and the <a href="/digital-marketing-course-with-real-projects">real projects page</a> for the nine projects.</p>
+<h2 id="which-plan">Which plan to pick</h2>
+<ul>
+<li>Pick &#8377;5,999 if you mainly want to build the website, SEO and design projects and finish the internship.</li>
+<li>Pick &#8377;9,999 if you also want the AI assistants and the full set of SEO tools for your own work.</li>
+</ul>
+<p>The training does not change between the plans, so you can start with the lower one.</p>
+<h2 id="checks">Checks for any course under 10k</h2>
+<ol>
+<li>Are the classes live, and when?</li>
+<li>Which tools are included, and on whose login?</li>
+<li>Is there real project or client work?</li>
+<li>Who issues the certificate?</li>
+<li>Is the fee shown without a sales call?</li>
+<li>What is the refund rule?</li>
+</ol>
+<p>The longer version is in the blog on the <a href="/blogs/best-online-digital-marketing-course-under-10000-india">seven checks before you pay</a>. Classes run online, so see the <a href="/digital-marketing-course-online">online digital marketing course</a> page for the schedule.</p>
+${DIFF('')}
+<h2 id="plan">The 12-week path</h2>
+${PLAN}
+${COMPARE}
+<h2 id="fee">Fee</h2>
+<p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access.</p>
+${FEE_TABLE}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/digital-marketing-course-online">Online digital marketing course</a></li>
+<li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
+<li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+</ul>`;
+  write('digital-marketing-course-under-10000.html', page({ theme: 'rose', layout: 'card',
+    path: p, title, desc, kicker: 'Digital marketing course under 10,000', h1: 'Digital marketing course under ₹10,000: two plans, what each includes',
+    answer: 'A digital marketing course under ₹10,000 should still give you live classes, tool access, real projects and an internship. AIM has two plans, ₹5,999 with limited tool access and ₹9,999 with full tool access, and lists what each includes.',
+    lead: 'Two plans under 10k, with live classes, tools, projects and an agency internship.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course under 10,000', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course Under 10,000 (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course under 10,000', p]]),
   }));
 }
 

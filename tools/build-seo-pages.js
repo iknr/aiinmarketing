@@ -305,7 +305,7 @@ ${FEE_TABLE}`,
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
 <li><a href="/ai-digital-marketing-course">${['AI integrated digital marketing course', 'Digital marketing course with AI', 'AI digital marketing course online'][v]}</a> and <a href="/vibe-marketing-course">vibe marketing course</a></li>
 <li><a href="/digital-marketing-course-with-internship">${['Digital marketing course with internship', 'Course with real projects and an agency internship', 'Digital marketing course with internship certificate'][v]}</a> and <a href="/digital-marketing-course-online">${['best online digital marketing course under &#8377;10,000', 'online digital marketing course under 10,000', 'digital marketing course online with tool access'][v]}</a></li>
-<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
+<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-course-with-tool-access">digital marketing course with tool access</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
 <li><a href="/about">About AIM and its trainers</a></li>
 ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
@@ -447,6 +447,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-online">Best online digital marketing course under &#8377;10,000</a></li>
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
+<li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
 <li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li>
 <li><a href="/blogs/agentic-ai-marketing-work-competitors-hand-to-agents">The marketing work competitors are handing to AI agents</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
@@ -859,7 +860,7 @@ ${faqHtml(faq)}
 <p>Weeks 9 to 12 are a 1-month internship at a partner agency. You take client tasks in your strongest area, such as SEO, content, ad setups or automations, and a mentor checks in every week. The agency issues the certificate, so it shows work you did and not only classes you attended. The <a href="/digital-marketing-course-with-internship">internship page</a> shows the four weeks.</p>
 ${DIFF('')}
 <h2 id="tools-for-projects">Tools for the projects</h2>
-<p>You work in the real platforms from week 1. The &#8377;5,999 plan gives limited tool access and the &#8377;9,999 plan gives full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The training and internship are the same in both plans.</p>
+<p>You work in the real platforms from week 1, and the <a href="/digital-marketing-course-with-tool-access">tool access page</a> lists the tools per plan. The &#8377;5,999 plan gives limited tool access and the &#8377;9,999 plan gives full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The training and internship are the same in both plans.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
 ${COMPARE}
@@ -882,6 +883,62 @@ ${faqHtml(faq)}
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with real projects', null]], body, faq,
     course: courseLd({ name: 'Digital Marketing Course With Real Projects (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with real projects', p]]),
+  }));
+}
+
+// ---------- digital marketing course with tool access ----------
+{
+  const p = '/digital-marketing-course-with-tool-access';
+  const title = 'Digital Marketing Course With Tool Access Included | AIM';
+  const desc = 'Digital marketing course with tool access in the fee: Spectra Pro, Elementor Pro, Canva and Semrush at Rs 5,999, or Claude, Ahrefs and more at Rs 9,999.';
+  const faq = [
+    ['Which digital marketing course includes tool access?', 'AIM includes tool access in the fee. The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan has full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva.'],
+    ['What does tool access mean in a course?', 'It means you get a working login to the paid tools you need for the assignments, for a stated period, without buying subscriptions yourself. Ask which tools, how long, and whether the login is on your own email ID.'],
+    ['Do I have to buy any tools on top of the fee?', 'No subscriptions are needed to do the course work. Access is set up on your own email ID in both plans.'],
+    ['What is the difference between limited and full tool access?', 'Limited tool access gives you the website, design and SEO tools you need for the portfolio projects. Full tool access adds the AI assistants and more SEO tools. The training and the agency internship are the same in both plans.'],
+    ['Do other courses include tools in the fee?', 'Most of the programs we looked at do not list tools as included. Check each provider and ask for the tool list in writing before you pay.'],
+    ['Is domain and hosting included?', 'Yes. Domain and hosting for your portfolio site are part of the plan, so the live website project does not cost extra.'],
+  ].concat(COMMON_FAQ.slice(0, 2));
+  const body = `
+<h2 id="what-access-means">What tool access should mean</h2>
+<p>Many courses teach tools and then leave you to pay for them. Tool access in the fee means you get a login to the paid tools you need for the work, without buying subscriptions yourself. Before you pay any course, ask four things: which tools, for how long, on whose login, and whether anything else is billed.</p>
+<h2 id="what-you-get">What you get in each AIM plan</h2>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Plan</th><th>Fee</th><th>Tools</th></tr></thead><tbody>
+<tr><td>Limited tool access</td><td>&#8377;5,999</td><td>Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting</td></tr>
+<tr class="aimb-hot"><td><strong>Full tool access</strong></td><td><strong>&#8377;9,999</strong></td><td>Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva</td></tr>
+</tbody></table></div>
+<p>Access is set up on your own email ID, so the tools are yours to work in. The training, the nine portfolio projects and the 1-month agency internship are the same in both plans, and there is a 7-day money-back guarantee.</p>
+<h2 id="where-used">Where each tool is used</h2>
+<ul>
+<li><strong>Website and design tools:</strong> the live portfolio site on your own domain, landing pages and brand kit.</li>
+<li><strong>SEO tools:</strong> keyword research, audits and the SEO roadmap project.</li>
+<li><strong>AI assistants:</strong> research, drafts, reports, your own AI marketing assistant and the lead workflow.</li>
+<li><strong>Design tools:</strong> ad creatives and content calendars.</li>
+</ul>
+<p>See the <a href="/digital-marketing-course-with-real-projects">real projects page</a> for what you build with them and the <a href="/digital-marketing-course-online">online course under &#8377;10,000</a> for the plans side by side.</p>
+${DIFF('')}
+<h2 id="plan">The 12-week path</h2>
+${PLAN}
+${COMPARE}
+<h2 id="fee">Fee</h2>
+<p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access.</p>
+${FEE_TABLE}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/digital-marketing-course-online">Best online digital marketing course under &#8377;10,000</a></li>
+<li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
+<li><a href="/ai-digital-marketing-course">AI integrated digital marketing course</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+</ul>`;
+  write('digital-marketing-course-with-tool-access.html', page({ theme: 'ocean', layout: 'center',
+    path: p, title, desc, kicker: 'Digital marketing course with tool access', h1: 'Digital marketing course with tool access included in the fee',
+    answer: 'A digital marketing course with tool access gives you a login to the paid tools you need, without buying subscriptions yourself. AIM includes limited tool access at ₹5,999 and full tool access at ₹9,999, set up on your own email ID.',
+    lead: 'Paid tools are part of the fee, not an extra bill. ₹5,999 or ₹9,999.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with tool access', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course With Tool Access (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with tool access', p]]),
   }));
 }
 

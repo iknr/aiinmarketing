@@ -36,7 +36,7 @@ const ORG_LD = {
       email: 'contact@adsmentor.in',
       contactPoint: { '@type': 'ContactPoint', telephone: '+91-62824-34535', contactType: 'customer support', areaServed: 'IN', availableLanguage: ['English'] },
       areaServed: { '@type': 'Country', name: 'India' },
-      parentOrganization: { '@type': 'Organization', name: 'Adsmentor', url: 'https://adsmentor.in', sameAs: ['https://adsmentor.in'] },
+      parentOrganization: { '@type': 'Organization', name: 'Adsmentor', url: 'https://adsmentor.in', sameAs: ['https://adsmentor.in', 'https://share.google/3I2iXEhTI1lQ2Bw6f'], aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' } },
     },
     {
       '@type': 'WebSite',

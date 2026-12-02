@@ -513,6 +513,7 @@ a.aimb-pill:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px;
 /* List markers: keep numbers and bullets inside the page gutter on every width */
 .aimb-fw > ol:not(.aimb-band), .aimb-fw > ul:not(.aimb-band) { padding-left: 52px; }
 @media (max-width: 640px) { .aimb-fw > ol:not(.aimb-band), .aimb-fw > ul:not(.aimb-band) { padding-left: 44px; } }
+.aimb-fbrand .aimb-gbp { display: block; margin-top: 8px; font-weight: 700; }
 /* aim-header.css */
 /* Shared site header (1.0.0): announcement bar + nav, same look as the home page header. Used by every page except the home page, which has its own markup. */
 .aimh-top { position: sticky; top: 0; z-index: 60; font-family: "Plus Jakarta Sans","Segoe UI",sans-serif; }

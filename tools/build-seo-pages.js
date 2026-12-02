@@ -296,8 +296,9 @@ ${FEE_TABLE}`,
     more: `<h2 id="more">More digital marketing course pages</h2>
 <ul>
 <li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
-<li><a href="/ai-digital-marketing-course">AI digital marketing course</a> and <a href="/vibe-marketing-course">vibe marketing course</a></li>
-<li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a> and <a href="/digital-marketing-course-online">online digital marketing course</a></li>
+<li><a href="/ai-digital-marketing-course">${['AI integrated digital marketing course', 'Digital marketing course with AI', 'AI digital marketing course online'][v]}</a> and <a href="/vibe-marketing-course">vibe marketing course</a></li>
+<li><a href="/digital-marketing-course-with-internship">${['Digital marketing course with internship', 'Course with real projects and an agency internship', 'Digital marketing course with internship certificate'][v]}</a> and <a href="/digital-marketing-course-online">${['best online digital marketing course under &#8377;10,000', 'online digital marketing course under 10,000', 'digital marketing course online with tool access'][v]}</a></li>
+<li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
 <li><a href="/about">About AIM and its trainers</a></li>
 ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>

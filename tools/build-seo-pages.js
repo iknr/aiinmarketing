@@ -1063,7 +1063,7 @@ ${DIFF('')}
 <tr><td>What can you show?</td><td>A report</td><td>Work you did, written up for your portfolio</td></tr>
 </tbody></table></div>
 <h2 id="near-me">Internship near me: why location does not matter here</h2>
-<p>Many students search for a digital marketing internship near them and find only a few agencies, often unpaid and without training. The AIM internship is online, so your city does not limit you. If you are looking for more routes, read <a href="/blogs/digital-marketing-internship-india-how-to-get-one">how to get a digital marketing internship in India</a>.</p>
+<p>Many students search for a digital marketing internship near them and find only a few agencies, often unpaid and without training. The AIM internship is online, so your city does not limit you. If you are looking for more routes, read <a href="/blogs/digital-marketing-internship-india-how-to-get-one">how to get a digital marketing internship in India</a>, or the <a href="/blogs/digital-marketing-course-with-internship-what-to-check">seven checks for a course with an internship</a>.</p>
 <h2 id="paid">Is it paid?</h2>
 <p>No. It is a training internship, which is why the fee covers the training and the internship together. You get real client work, a mentor and a certificate from the agency instead of a stipend. Be careful with any course that promises a paid internship or a guaranteed job.</p>
 <h2 id="make-the-most">How to make the most of it</h2>

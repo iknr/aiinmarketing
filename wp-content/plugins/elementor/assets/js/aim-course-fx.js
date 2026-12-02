@@ -34,5 +34,7 @@
         mods.forEach(function (o) { if (o !== m) o.open = false; });
       });
     });
+    var all = page.querySelector('.tl-all');
+    if (all && window.matchMedia) { var mq = matchMedia('(max-width:820px)'); all.open = !mq.matches; }
   } catch (e) { /* decoration only */ }
 })();

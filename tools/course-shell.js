@@ -2,6 +2,18 @@
 // Restructures the article of a generated course/city page into a conversion-first layout:
 // hero with fee card, one <section class="cv-sec"> per H2, FAQ as accordion, closing CTA.
 // Text content is not changed; only wrappers and classes are added.
+const fs = require('fs');
+const path = require('path');
+// Home page blocks reused on v2 pages, read from index.html at build time so they stay in sync.
+function homeBlock(re, id, newId) {
+  let h = '';
+  try { h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8'); } catch (e) { return ''; }
+  const i = h.search(re);
+  if (i < 0) return '';
+  const s = h.lastIndexOf('<section', i);
+  const e = h.indexOf('</section>', i) + 10;
+  return h.slice(s, e).replace(`id="${id}"`, `id="${newId}"`);
+}
 function upgrade(html) {
   const m = html.match(/<article class="aimb-article aimb-fw">([\s\S]*?)<\/article>/);
   if (!m) return html;
@@ -26,9 +38,34 @@ function upgrade(html) {
   });
   const hero = `<header class="cv-hero"><div class="cv-hero-in"><div class="cv-hero-copy"><p class="aimb-kicker">${kicker}</p><h1>${h1}</h1><p class="aimb-lead">${lead}</p><div class="cv-actions"><a class="cv-btn" href="/#bonus">See the fee and apply</a><a class="cv-link" href="#sec-plan">See the 12-week plan</a></div><ul class="cv-facts"><li><b>12 weeks</b><span>live online, Monday to Friday</span></li><li><b>1 month</b><span>inside a partner agency</span></li><li><b>9 modules</b><span>AI in every one</span></li></ul></div><aside class="cv-fee" aria-label="Fee"><span class="cv-fee-tag">The fee</span><div class="cv-fee-row"><div><b>&#8377;5,999</b><span>Limited tool access</span></div><div><b>&#8377;9,999</b><span>Full tool access</span></div></div><p>Same training and agency internship in both plans. 7-day money-back guarantee.</p><a class="cv-btn" href="/#bonus">See the fee and apply</a></aside></div></header>`;
   const cta2 = cta.replace('<aside class="aimb-cta">', '<aside class="aimb-cta cv-cta">').replace('class="aimb-btn"', 'class="aimb-btn cv-btn"');
-  // v2 design layer pilot: only the vibe marketing course page for now
-  const v2 = html.includes('<link rel="canonical" href="https://aiinmarketing.in/vibe-marketing-course">') ? ' cv-v2' : '';
+  // v2 design layer: all generated course and city pages except the site map. Home page is never touched.
+  const v2 = html.includes('<link rel="canonical" href="https://aiinmarketing.in/all-pages">') ? '' : ' cv-v2';
   const out = `<article class="aimb-article aimb-fw cv-page${v2}">${crumbs.replace('aimb-small', 'aimb-small cv-crumbs')}${hero}${secs.join('\n')}${cta2}</article>`;
-  return html.replace(m[0], out);
+  let o2 = out;
+  if (v2 && /id="sec-student-reviews"/.test(o2)) {
+    const strip = homeBlock(/<section class="amx-toolstrip"/, 'tool-strip', 'home-tool-strip');
+    const tools = homeBlock(/<div class="am-eyebrow">Tools<\/div>/, 'curriculum', 'home-tools');
+    const compare = homeBlock(/<div class="am-eyebrow">Compare your options<\/div>/, 'compare', 'home-compare');
+    const trainers = homeBlock(/<div class="am-eyebrow">Your Trainers<\/div>/, 'trainers', 'home-trainers');
+    const endOf = (id) => { const k = o2.indexOf(`id="sec-${id}"`); return k < 0 ? -1 : o2.indexOf('</section>', k) + 10; };
+    const startOf = (id) => { const k = o2.indexOf(`id="sec-${id}"`); return k < 0 ? -1 : o2.lastIndexOf('<section', k); };
+    const putAfter = (ids, add) => { if (!add) return; for (const id of ids) { const e = endOf(id); if (e > 0) { o2 = o2.slice(0, e) + add + o2.slice(e); return; } } };
+    const putBefore = (ids, add) => { if (!add) return; for (const id of ids) { const e = startOf(id); if (e > 0) { o2 = o2.slice(0, e) + add + o2.slice(e); return; } } };
+    // pull the reviews out so they can sit right after the trainers
+    const rv = o2.match(/<section class="cv-sec cv-s-student-reviews"[\s\S]*?<\/section>\s*(?=<section|<aside)/);
+    if (rv) o2 = o2.replace(rv[0], '');
+    if (strip) o2 = o2.replace('</header>', '</header>' + strip);
+    // lead magnet band higher up: a second copy of the syllabus form with its own field ids
+    const gb = o2.match(/<div id="free-guide-box" class="aimp-mag">[\s\S]*?<\/form><\/div>/);
+    if (gb) {
+      const band = '<section class="cv-sec cv-s-magnet-band" id="sec-magnet-band"><div class="cv-in">' +
+        gb[0].replace('id="free-guide-box"', 'id="free-guide-box-top"').replace(/id="([a-z0-9-]+)-([nep])"/g, 'id="$1-top-$2"').replace(/for="([a-z0-9-]+)-([nep])"/g, 'for="$1-top-$2"') + '</div></section>';
+      putAfter(['what-sets-aim-apart', 'plan', 'what-you-learn'], band);
+    }
+    const chain = (trainers || '') + (rv ? rv[0] : '');
+    putAfter(['compare-institutes'], (compare || '') + (tools || ''));
+    putBefore(['fee', 'plans', 'faq'], chain);
+  }
+  return html.replace(m[0], o2);
 }
 module.exports = { upgrade };

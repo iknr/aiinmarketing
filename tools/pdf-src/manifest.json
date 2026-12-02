@@ -2,14 +2,14 @@
   "brochure": {
     "source": "tools/pdf-src/brochure.htm",
     "pdf": "wp-content/uploads/2026/11/guides/aim-program-brochure.pdf",
-    "sourceSha256": "4dc9abc60e1ea725ed997a1abd5ad00b07b3130da1e9b8ca09bf5a77d873fe80",
-    "pdfSha256": "03f34f5b55822bca3e65ecceecf71da8692e66ecd999ff4b2f1a125036314d5a"
+    "sourceSha256": "43a671e6b8ff18e560e61c203a5e2828322c7a9df2705312c3a19c673b2a62f9",
+    "pdfSha256": "cfe699e89557e350a52ef0446d974e46b5f4e5956a3ee638dce8814f8f0ea6bc"
   },
   "syllabus": {
     "source": "tools/pdf-src/syllabus.htm",
     "pdf": "wp-content/uploads/2026/11/guides/aim-12-week-syllabus.pdf",
-    "sourceSha256": "185b640d738654735bb357c29476dd1ec681fdb631aab56cf05336fe576160dc",
-    "pdfSha256": "11fbc2ceb4e44f0329532c571f5d4dc2efcbb676d1c7a897d3c8216d0e3cdfce"
+    "sourceSha256": "324e33735c5c043ad71306e81b94e80fc12e843267c70dd20829c643d59e78e2",
+    "pdfSha256": "40a6872b00971752067a07a66f6492e4f4ebd28485fedee4411f69f1379e1d42"
   },
   "checklist": {
     "source": "tools/pdf-src/checklist.htm",

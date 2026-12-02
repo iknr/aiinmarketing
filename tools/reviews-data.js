@@ -106,14 +106,14 @@ const homeSection = () => `<section class="am-strip rvb rvw rvw-home" id="review
 <div class="rvw-side">
 <div class="rvb-score" aria-label="Rated 4.9 out of 5 on Google"><b>4.9</b><span class="rvb-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>on Google</span></div>
 <h2 id="rvb-h">Real reviews, all publicly verifiable</h2>
-<p>What students and colleagues say about our trainers. Open any card to read the full review. Every name links to the person&#8217;s LinkedIn profile or the Google review. Check them before you pay.</p>
+<p>What learners say about our trainers. Open any card to read the full review. Every name links to the person&#8217;s LinkedIn profile or the Google review. Check them before you pay.</p>
 <div class="rvb-links"><a class="am-extlink" href="${LI_KR_URL}" target="_blank" rel="noopener">Kautilya on LinkedIn<svg viewBox="0 0 24 24"><path d="M7 17 L17 7 M9 7h8v8"/></svg></a><a class="am-extlink" href="${LI_KNR_URL}" target="_blank" rel="noopener">Kailas on LinkedIn<svg viewBox="0 0 24 24"><path d="M7 17 L17 7 M9 7h8v8"/></svg></a><a class="am-extlink" href="${GBP_HOME_URL}" target="_blank" rel="noopener">All Google reviews<svg viewBox="0 0 24 24"><path d="M7 17 L17 7 M9 7h8v8"/></svg></a></div>
 </div>
 <div class="rvw-main">${scroller()}</div>
 </div>
 </section>`;
 
-const articleBlock = () => `<h2 id="student-reviews">What students and colleagues say</h2>
+const articleBlock = () => `<h2 id="student-reviews">What learners say about our trainers</h2>
 <p>These are public reviews and LinkedIn recommendations of the Adsmentor program and its trainers. Open any card to read the full review. AIM is the AI-first program from the same team. Each name links to the person who wrote it, so you can open their profile and ask them directly. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
 <h3 id="linkedin-recommendations">${REVIEWS.length} reviews and recommendations</h3>
 <div class="rvw">${scroller()}</div>`;
@@ -123,7 +123,7 @@ const CSS = `.rvw .rvw-in{display:grid;grid-template-columns:320px minmax(0,1fr)
 // Recommendations received by one trainer ('K' = Kailas, 'R' = Kautilya), for that trainer's author page.
 const authorBlock = (who, name, url) => {
   const list = REVIEWS.filter((r) => r[3] === who);
-  return `<section class="au-sec au-recs" id="recommendations"><div class="au-in"><h2>LinkedIn recommendations for ${name}</h2><p>${list.length} public recommendations from students and colleagues. Open any card to read it in full; each name links to the person who wrote it. <a href="${url}" target="_blank" rel="noopener">See them all on LinkedIn &#8599;</a></p><div class="rvw">${scroller(list)}</div></div></section>`;
+  return `<section class="au-sec au-recs" id="recommendations"><div class="au-in"><h2>LinkedIn recommendations for ${name}</h2><p>${list.length} public recommendations from learners. Open any card to read it in full; each name links to the person who wrote it. <a href="${url}" target="_blank" rel="noopener">See them all on LinkedIn &#8599;</a></p><div class="rvw">${scroller(list)}</div></div></section>`;
 };
 
 module.exports = { authorBlock, REVIEWS, GBP_URL, GBP_HOME_URL, LI_KNR_URL, LI_KR_URL, homeSection, articleBlock, CSS };

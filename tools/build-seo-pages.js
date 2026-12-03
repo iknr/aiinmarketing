@@ -32,6 +32,44 @@ const COMPARE_AI = `<h2 id="aim-vs-ai-vibe">AIM compared with other AI and vibe 
 <p>Details were checked on 1 December 2026 from each provider&rsquo;s public page and can change, so confirm them before you pay. See the <a href="/best-vibe-marketing-courses-india">full vibe marketing comparison</a>.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody><tr><td><a href="/ai-digital-marketing-course">AIM AI and vibe marketing course</a></td><td>12 weeks, 100 to 120 hours of training, live online, Monday to Friday 9 to 11 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>1-month agency internship, real-projects portfolio and agency certificate</td></tr><tr><td>Digital Academy 360, AI and vibe marketing</td><td>2 months, evening classes, 80+ hours, online or Bangalore centres</td><td>Courses starts from &#8377;15,000/-</td><td>Not included</td><td>Course certificate</td></tr><tr><td>StraTechGy, vibe marketing AI powered</td><td>3 months, online and Tamil Nadu centres</td><td>Check their page</td><td>Not included</td><td>Capstone project</td></tr><tr><td>UpskillRocket, digital marketing and AI courses</td><td>Check their page</td><td>Check their page</td><td>Not included</td><td>Check their page</td></tr><tr><td>Udemy, vibe coding for digital marketing</td><td>Self-paced, about 5 hours, 45 lectures</td><td>Set on Udemy</td><td>Not included</td><td>Check the Udemy listing</td></tr><tr><td>Lapaas, vibe marketing workshop</td><td>Recorded workshop in Hindi, built around one day of work</td><td>Check their page</td><td>Not included</td><td>A client-ready system you build during the workshop</td></tr></tbody></table></div>`;
 
+const NAMED_HEAD = '<thead><tr><th>Course</th><th>Fee shown</th><th>Length and format</th><th>Tools, projects and support shown</th><th>Ends with</th></tr></thead>';
+const namedRow = (r, hot) => '<tr' + (hot ? ' class="aimb-hot"' : '') + '>' + r.map((c, i) => i === 0 ? '<td><strong>' + c + '</strong></td>' : '<td>' + c + '</td>').join('') + '</tr>';
+const NAMED_AIM = ['<a href="/digital-marketing-course-under-10000">AIM, AI digital marketing course (us)</a>', '₹5,999 (limited tool access) or ₹9,999 (full tool access). EMI instalments available', '12 weeks, 100 to 120 hours, live online, Monday to Friday 9 to 11 pm IST', 'Tools on your own email ID, named on the fee page. Live client projects. 1-on-1 doubt sessions in English, Hindi, Malayalam and Tamil. Trainers with industry experience', '1-month agency internship, agency certificate, 7-day money-back guarantee'];
+const NAMED_LOW = [
+  ['Internshala Trainings, Digital Marketing Course with AI', 'Offer price that changes: ₹554 to ₹799 seen on 3 December 2026; regular ₹999 to ₹1,999', '8 weeks of access, mostly recorded and self-paced, 180+ videos', 'AI tools taught in the lessons; 5 assignments and 1 capstone project', 'Internshala and NSDC / Skill India certificates, placement application assistance'],
+  ['Skill India Digital Hub, Certificate Course in Digital Marketing (Reliance Foundation Skilling Academy)', 'Free, as listed on the portal', '140 hours, online', 'Not listed', 'Reliance Foundation and NSDC certificate after an assessment'],
+  ['HubSpot Academy, Digital Marketing Certification', 'Free', 'About 4 hours, self-paced', 'Not listed', 'Free HubSpot certification'],
+  ['Great Learning Academy, Introduction to Digital Marketing', 'Free', '3.75 hours, self-paced', 'Not listed', 'Certificate of completion'],
+  ['Google Digital Marketing and E-commerce Certificate (Coursera)', 'Coursera subscription; the page shows a US$ price', '7 courses, 240 hours, about 6 months at 10 hours a week, self-paced', 'Hands-on projects using tools such as Canva, Mailchimp and Shopify', 'Google certificate'],
+  ['Udemy, The Complete Digital Marketing Course, 12 Courses in 1', 'Set and often discounted by Udemy', '20+ hours of video, self-paced', 'Not listed', 'Certificate of completion'],
+  ['AISECT Learn, digital marketing courses', '₹2,499 (Bootcamp), ₹9,999 (Advance Certificate with AI Tools), ₹14,999 (Expert Program)', 'Self-paced; the Expert Program is blended', 'Advance Certificate lists an internship module and AI tools webinars', 'Shareable certificate'],
+  ['Direction One, Free Digital Marketing Course', 'Free', 'Self-paced, Hindi and English', 'Not listed', 'Certificate step on its page']
+];
+const NAMED_INST = [
+  ['NIIT, Digital Marketing with GenAI Advanced Program', '₹65,000 + 18% GST', 'About 24 weeks, online, mentor-led', 'Practice on tools used in live work settings', 'NIIT certificate, placement assistance'],
+  ['IIDE, Advanced and Professional Certification with Gen AI', '₹2,25,000 and ₹2,75,000 on its page; EMI from ₹15,575 and ₹19,469 a month', '4 and 6 months, online', '25+ and 35+ tools included, 1-on-1 mentoring, 3 and 4 projects, 5-day campus immersion in the fee', '5 and 6 certificates, career growth assistance'],
+  ['Bluetick Academy, PCP, PGCP and ELEVATE', '₹50,150, ₹89,680 and ₹1,35,000 including GST (checked 3 November 2026); no-cost EMI shown', '3, 5 and 7 months, up to 268 hours', '3 live client projects in 90 days on the longer tracks', 'Placement support wording on its page'],
+  ['NIDM, AI Digital Marketing course', '₹25,000 to ₹75,000 in listings (checked 3 November 2026); no fee on the page we read', '4 months, 100 hours of practical training, live instructor-led', '100+ tools and tool kits listed, 55+ modules, 2 years of student support', 'Course certificate'],
+  ['Henry Harvin, Digital Marketing Masterclass and Advanced courses', 'Check with provider', '126 hours and 144 hours of live online sessions', '42 and 48 hours of live doubt-solving, project facility, 1-year membership', 'Henry Harvin and NSDC certificates'],
+  ['Digital Vidya, Certified AI Digital Marketing Master', '₹45,000 on its blog; check with provider', '6 months, live online, evenings', 'Two assignments need your own ad budget (₹1,000 Google Ads, ₹500 Meta)', 'NSDC-approved certificate'],
+  ['WsCube Tech, AI-Powered Digital Marketing', 'Check with provider', '20 weeks, 112+ live hours', '20+ projects, mentorship', 'Certificate'],
+  ['Win In Life Academy, Advanced Diploma in Digital Marketing + AI Essentials', 'Check with provider', '6 months', 'IBM guided labs', 'Diploma and placement support wording'],
+  ['PW Skills, Digital Marketing with AI', '₹35,000', '3 months, 125+ hours', 'Tools listed on the page', 'Course certificate'],
+  ['Masai School, Digital Marketing', 'Pay-after-placement model on its page; the IIM Trichy programme shows ₹85,000 + GST upfront', '6 months, online', 'Not listed in what we read', 'IIM certificate on those programmes'],
+  ['IIM Tiruchirappalli, Digital Marketing with Applied AI', '₹85,000 + GST (2025 batch page)', '6 months, online, Saturdays', 'Not listed', 'IIM Tiruchirappalli certificate'],
+  ['IIM Calcutta, Digital and AI-Driven Marketing (DigiAIM)', 'Check with provider', '6 months, online, Saturdays', 'Simulations and a capstone project', 'IIM Calcutta programme certificate'],
+  ['ASAP Kerala (Government of Kerala), Digital Marketing Programme', '₹18,000', '120 hours over 3 months, online', 'Not listed', 'Certificate, placement grooming'],
+  ['Other low-fee names that appear in search answers: Pantech, Skillgenic, Smart Marketing Zone, GRN Digital Academy, MXSII, V-Leads', 'No fee page we could read; check with each provider', 'Check with provider', 'Check with provider', 'Check with provider']
+];
+const COMPARE_NAMED = `<h2 id="aim-vs-named-courses">Digital marketing courses in India compared: fees, length and what is included</h2>
+<p>Checked on 3 December 2026 from each provider&rsquo;s public pages. Fees and offers change, so confirm them before you pay. We run AIM, so we are not neutral. &ldquo;Not listed&rdquo; means we did not find it on the page we read, and does not mean the provider leaves it out.</p>
+<h3>Free and low-cost courses</h3>
+<div class="aimb-tablewrap"><table class="aimb-table">${NAMED_HEAD}<tbody>${namedRow(NAMED_AIM, true)}${NAMED_LOW.map((r) => namedRow(r)).join('')}</tbody></table></div>
+<h3>Institute and university programs</h3>
+<div class="aimb-tablewrap"><table class="aimb-table">${NAMED_HEAD}<tbody>${namedRow(NAMED_AIM, true)}${NAMED_INST.map((r) => namedRow(r)).join('')}</tbody></table></div>
+<p>Of the live, instructor-led programs in these tables that show a fee on their own pages, AIM&rsquo;s fee is the lowest, and the fee page names the tools and the plan that includes each one. AIM also gives a 7-day money-back guarantee, a 1-month agency internship, live client projects, 1-on-1 doubt sessions in four languages and EMI instalments. Compare each of these points with any course you are considering.</p>`;
+const COMPARE_ALL = COMPARE + '\n' + COMPARE_NAMED;
+
 const DIFF = (N) => `<h2 id="what-sets-aim-apart">What AIM does that most digital marketing courses${N ? ' in ' + N : ''} do not</h2>
 <ul>
 <li><strong>AI in every module, not one chapter.</strong> From week 1 you work with Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots.</li>
@@ -431,7 +469,7 @@ ${DIFF('')}
 <p>Each module ends with a project in your portfolio: a live website, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 ${COMPARE_AI}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. The tiers differ only in tool access and live ad experience.</p>
@@ -521,7 +559,7 @@ ${faqHtml(faq)}
 ${FEE_TABLE}
 <h2 id="plan">What you do, week by week</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 ${COMPARE_AI}
 ${faqHtml(faq)}
 <h2 id="more">More</h2>
@@ -804,7 +842,7 @@ ${DIFF('')}
 <p>Weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks, with a mentor check-in every week. The certificate comes from the agency, so it shows real work and not only that you finished classes.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 <h2 id="fee">Online course fee compared with other programs</h2>
 ${FEE_TABLE}
 ${faqHtml(faq)}
@@ -865,7 +903,7 @@ ${DIFF('')}
 <p>You work in the real platforms from week 1, and the <a href="/digital-marketing-course-with-tool-access">tool access page</a> lists the tools per plan. The &#8377;5,999 plan gives limited tool access and the &#8377;9,999 plan gives full tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The training and internship are the same in both plans.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access, with a 7-day money-back guarantee.</p>
 ${FEE_TABLE}
@@ -922,7 +960,7 @@ ${faqHtml(faq)}
 ${DIFF('')}
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access.</p>
 ${FEE_TABLE}
@@ -988,7 +1026,7 @@ ${faqHtml(faq)}
 ${DIFF('')}
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
-${COMPARE}
+${COMPARE_ALL}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access.</p>
 ${FEE_TABLE}

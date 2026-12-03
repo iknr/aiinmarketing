@@ -2,8 +2,8 @@
   "brochure": {
     "source": "tools/pdf-src/brochure.htm",
     "pdf": "wp-content/uploads/2026/11/guides/aim-program-brochure.pdf",
-    "sourceSha256": "077d87c016e2d86b7ea7b05aad6cfc38cce88d3080e577faa52c4c18d31249bb",
-    "pdfSha256": "629605fc70a1a98dd0d536cbda432dab66dde1881c9e1acaa6a7b02c012130f8"
+    "sourceSha256": "68a3c5a2024bd68bff3746daa5116a1fd9029a237733f7c173d5a2f25a5a303b",
+    "pdfSha256": "b5e16104dfeb2192d37882104a7a22a921437ff9aaf2f5bd415e4ad468be84d4"
   },
   "syllabus": {
     "source": "tools/pdf-src/syllabus.htm",

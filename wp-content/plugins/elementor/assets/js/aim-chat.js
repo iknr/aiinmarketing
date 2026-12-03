@@ -38,7 +38,7 @@
     fees: {
       say: ['There are two plans. The training is the same in both.',
         '₹5,999 with limited tool access, or ₹9,999 with full tool access.',
-        'Both include all 9 modules and the 4 specialisations, the 1-month agency internship with a certificate, a portfolio site with domain and hosting, and a CV rewrite with 3 mock interviews. There are no other add-ons.'],
+        'Both include all 9 modules and the 4 specialisations, the 1-month agency internship with a certificate, a portfolio site with domain and hosting, and a CV rewrite with 3 mock interviews. You also get live projects, 1-on-1 doubt clearance sessions in English, Hindi, Malayalam and Tamil, and EMI instalment options. There are no other add-ons.'],
       options: [{ label: 'What is tool access?', to: 'tools' }, { label: 'Payment and refund', to: 'payment' }, APPLY, BACK]
     },
     tools: {

@@ -56,7 +56,7 @@ LEARNING
 - Suits freelancers, people who want to work in or build agencies, and job seekers. All take the same program at the same fee.
 
 SCHEDULE
-- Live online, Monday to Friday, 9 to 11 pm IST. Weekends are for doubt clearing, project reviews and interview prep. The program is 12 weeks: 8 weeks of live classes, then a 4-week internship at a partner agency. Total training time is 100 to 120 hours. The agency is matched to the student's projects and strongest area.
+- Live online, Monday to Friday, 8 to 10 pm IST. Weekends are for doubt clearing, project reviews and interview prep. The program is 12 weeks: 8 weeks of live classes, then a 4-week internship at a partner agency. Total training time is 100 to 120 hours. The agency is matched to the student's projects and strongest area.
 
 CONTACT: WhatsApp or phone +91 62824 34535, email contact@adsmentor.in. Applying takes about 30 seconds on the website.
 

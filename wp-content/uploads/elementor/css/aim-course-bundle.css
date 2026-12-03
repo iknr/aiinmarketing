@@ -1310,3 +1310,9 @@ body[data-aimlayout="left"] .aimb-bandcopy h1{border-left:6px solid var(--blue);
 .cv-v2 .cv-s-earn ul.cv-earn-grid li:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #111827}
 .cv-v2 .cv-s-earn ul.cv-earn-grid li strong{display:block;font-size:18px;margin-bottom:6px}
 @media(max-width:860px){.cv-v2 .cv-s-earn ul.cv-earn-grid{grid-template-columns:1fr}}
+
+/* One high-up comparison table: AIM column stands out */
+.cv-glance .aimb-table { min-width: 560px; }
+.cv-glance .aimb-table thead th:nth-child(2) { background: #ffd43b; color: #111827; }
+.cv-glance .aimb-table tbody td:nth-child(2) { background: #fff8d6 !important; font-weight: 700; color: #111827; box-shadow: inset 4px 0 0 #ffd43b; }
+.cv-glance .aimb-table tbody td:nth-child(3) { color: #475569; }

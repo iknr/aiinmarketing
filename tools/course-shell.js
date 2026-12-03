@@ -5,6 +5,16 @@
 const fs = require('fs');
 const path = require('path');
 const EARN = `<section class="cv-sec cv-s-earn" id="sec-earn"><div class="cv-in"><h2 id="earn">Learn to earn from AI, not just use it</h2><p>Inside the AI Generalist specialisation you also learn how to make money from AI, with a process to follow for each route. No income is promised: you learn the work, build it, and decide where to use it.</p><ul class="cv-earn-grid"><li><strong>Content automations.</strong> Turn one brief into a steady stream of on-brand posts, emails and pages with a review step you control, for your own channels or for clients.</li><li><strong>AI services.</strong> Package what you can do, such as audits, automations and content systems, into a clear offer with a scope, a price and a delivery checklist.</li><li><strong>And more.</strong> The same skills open other routes. You learn how to pick one, test it small and measure it before you commit time or money.</li></ul><p><a href="/blogs/how-to-make-money-with-ai-processes-and-sops">Read the long guide: how to make money with AI, with processes and SOPs</a></p></div></section>`;
+const TOP = `<section class="cv-sec cv-s-glance" id="sec-glance"><div class="cv-in"><h2 id="glance">AIM next to a typical digital marketing course</h2><p>Same questions, asked of every course. The longer comparisons with named providers are lower down this page.</p><div class="aimb-tablewrap cv-glance"><table class="aimb-table"><thead><tr><th>What you check</th><th>AIM</th><th>A typical course</th></tr></thead><tbody>
+<tr><td>Fee</td><td>&#8377;5,999 or &#8377;9,999, public on this site, with EMI instalment options</td><td>Often a range, or &ldquo;call us for the fee&rdquo;</td></tr>
+<tr><td>Length</td><td>12 weeks: 8 weeks training + 4 weeks internship</td><td>Training only, often without an internship</td></tr>
+<tr><td>Hours and format</td><td>100 to 120 hours, live online with expert trainers from industry</td><td>Often recorded lessons or large batches</td></tr>
+<tr><td>Doubts</td><td>1-on-1 doubt clearance in English, Hindi, Malayalam and Tamil</td><td>Group Q&amp;A in one language</td></tr>
+<tr><td>Pro tools</td><td>Paid pro tools on your own email ID, included in the fee</td><td>Tools are listed or shown in class, not issued to you</td></tr>
+<tr><td>AI</td><td>AI in every module, from week 1</td><td>One AI module near the end</td></tr>
+<tr><td>Proof of work</td><td>Live projects, agency internship and agency certificate</td><td>Certificate of completion</td></tr>
+<tr><td>Risk</td><td>7-day money-back guarantee</td><td>Rarely stated up front</td></tr>
+</tbody></table></div></div></section>`;
 // Home page blocks reused on v2 pages, read from index.html at build time so they stay in sync.
 function homeBlock(re, id, newId) {
   let h = '';
@@ -77,8 +87,12 @@ function upgrade(html) {
     putAfter(['magnet-band', 'what-sets-aim-apart', 'plan', 'what-you-learn'], EARN);
     if (trainers) { const a = startOf('trainers'); if (a > 0) { const z = endOf('trainers'); o2 = o2.slice(0, a) + o2.slice(z); } }
     const chain = (trainers || '') + (rv ? rv[0] : '');
-    putAfter(['compare-institutes'], (compare || '') + (tools || ''));
+    // one short table high up; every long comparison sits low on the page, after the fee and before the FAQ
+    const cut = (id) => { const a = startOf(id), z = endOf(id); if (a < 0 || z < 0) return ''; const t = o2.slice(a, z); o2 = o2.slice(0, a) + o2.slice(z); return t; };
+    const lower = ['compare-institutes', 'aim-vs-academies', 'aim-vs-ai-vibe', 'aim-vs-named-courses', 'aim-specialisation-tracks'].map(cut).join('') + (compare || '');
+    putAfter(['earn'], TOP + (tools || ''));
     putBefore(['fee', 'plans', 'faq'], chain);
+    putBefore(['faq'], lower);
   }
   if (v2 && !/id="sec-earn"/.test(o2)) {
     for (const id of ['magnet-band', 'what-sets-aim-apart', 'plan', 'what-you-learn', 'faq']) {

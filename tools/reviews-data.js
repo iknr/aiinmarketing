@@ -113,7 +113,7 @@ const homeSection = () => `<section class="am-strip rvb rvw rvw-home" id="review
 </div>
 </section>`;
 
-const articleBlock = () => `<h2 id="student-reviews">What learners say about our trainers</h2>
+const articleBlock = () => `<h2 id="student-reviews">What learners say about our mentors</h2>
 <p>These are public reviews and LinkedIn recommendations of the Adsmentor program and its trainers. Open any card to read the full review. AIM is the AI-first program from the same team. Each name links to the person who wrote it, so you can open their profile and ask them directly. <a href="${GBP_URL}" target="_blank" rel="noopener">Read all 59 Google reviews (4.9 out of 5) &#8599;</a></p>
 <h3 id="linkedin-recommendations">${REVIEWS.length} reviews and recommendations</h3>
 <div class="rvw">${scroller()}</div>`;

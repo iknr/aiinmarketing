@@ -20,7 +20,7 @@ const FEE_TABLE = `<div class="aimb-tablewrap"><table class="aimb-table"><thead>
 <tr><td>Placement-led bootcamps</td><td>4 to 7 months</td><td>&#8377;1.05 lakh to &#8377;1.64 lakh</td></tr>
 <tr><td>Institute certification courses</td><td>3 to 6 months</td><td>&#8377;48,000 to &#8377;75,000</td></tr>
 <tr><td>Short bootcamps</td><td>3 months</td><td>&#8377;25,000</td></tr>
-<tr class="aimb-hot"><td><strong>AIM by Adsmentor</strong></td><td>3 months, live projects, agency internship included, EMI options</td><td><strong>&#8377;5,999</strong>, or <strong>&#8377;9,999</strong> with full tool access</td></tr>
+<tr class="aimb-hot"><td><strong>AIM by Adsmentor</strong></td><td>12 weeks, live projects, agency internship included, EMI options</td><td><strong>&#8377;5,999</strong>, or <strong>&#8377;9,999</strong> with full tool access</td></tr>
 </tbody></table></div>
 <p class="aimb-small">Ranges come from public fee listings for 10 programs, checked October 2026. Fees change, so check each provider before you decide. The two AIM plans differ only in tool access and live ad experience (Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva).</p>`;
 
@@ -695,7 +695,7 @@ ${PLAN}
 <h2 id="vs-short-programs">12-week vibe marketing course vs a 2-month AI marketing program</h2>
 <p>Several institutes now sell short AI and vibe marketing programs of about two months. They can be a good taste of the tools. Before you choose, compare them on the points that decide whether you can get work afterwards.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>What to check</th><th>Typical 2-month program</th><th>AIM vibe marketing course</th></tr></thead><tbody>
-<tr><td>Length</td><td>About 8 weeks</td><td>12 weeks (100 to 120 hours of training): 8 weeks of modules, then a 1-month agency internship</td></tr>
+<tr><td>Length</td><td>About 8 weeks</td><td>12 weeks (100 to 120 hours of training): 8 weeks of modules, then a 4-week agency internship</td></tr>
 <tr><td>Fee on the page</td><td>Often hidden behind a call</td><td>Published: &#8377;5,999 or &#8377;9,999</td></tr>
 <tr><td>Who builds</td><td>Often tool demos and brand case studies</td><td>You build: a live site, ads on five platforms, automations and your own AI assistant</td></tr>
 <tr><td>Proof at the end</td><td>Course certificate</td><td>Agency internship certificate plus a 9-project portfolio</td></tr>
@@ -757,7 +757,7 @@ ${faqHtml(faq)}
   const faq = [
     ['Which is the best vibe marketing course in India?', 'It depends on what you need. A self-paced Udemy course or a one-day recorded workshop suits a cheap first look. A classroom program in Bangalore or Chennai suits people who want a centre. AIM suits people who want live online classes, a published fee and a 1-month agency internship at the end. Compare on length, fee shown, who builds, proof at the end and refund rules.'],
     ['What is a vibe marketing course?', 'A vibe marketing course teaches you to describe the marketing result you want in plain language, direct AI tools to build it, and check the output yourself. Typical topics are AI-driven campaigns, vibe coding for landing pages and tools, and automated marketing workflows.'],
-    ['How long is a vibe marketing course?', 'It ranges from a few hours (self-paced video courses) to one day (workshops), two to three months (institute programs) and 12 weeks (AIM, which ends with a 1-month agency internship).'],
+    ['How long is a vibe marketing course?', 'It ranges from a few hours (self-paced video courses) to one day (workshops), two to three months (institute programs) and 12 weeks (AIM: 8 weeks of training and a 4-week agency internship).'],
     ['How much does a vibe marketing course cost in India?', 'Prices vary a lot, and several institutes do not show the fee on the page. AIM lists Rs 5,999 with limited tool access and Rs 9,999 with full tool access. For the others, check the current fee on their own pages before you decide.'],
     ['Do I need to know coding to join?', 'No, for the programs compared here the point is to describe what you want to AI tools. Ask whichever course you pick whether you will build things yourself or watch demos.'],
     ['Is a 2-month vibe marketing program enough?', 'It can teach the tools. Two months rarely leaves room for real client work, so check whether the program ends with an internship or live projects you can show.'],
@@ -1240,7 +1240,7 @@ ${faqHtml(faq)}
     ['Can I do the course along with college?', 'Yes. Classes are live online, Monday to Friday, 9 to 11 pm IST, so they fit around college hours. Recordings stay in the LMS if you miss a class.'],
     ['Is a digital marketing degree better than a course?', 'A degree such as a BBA or B.Sc takes three years and costs much more, and it gives you a degree certificate. A short course teaches the working skills in weeks and gives you projects and an internship to show. Many students do both: a degree for the certificate and a course for the skills employers ask about in interviews.'],
     ['What jobs can I get with digital marketing after 12th?', 'Common entry roles are SEO executive, social media executive, performance marketing or ads executive, content executive and e-commerce marketer. You can also freelance. Placement support is included: interview prep sessions, job application support and guidance.'],
-    ['How long does a digital marketing course after 12th take?', 'Courses run from about three months to three years depending on the type. AIM is 12 weeks: eight weeks of live classes and a 1-month agency internship.'],
+    ['How long does a digital marketing course after 12th take?', 'Courses run from about three months to three years depending on the type. AIM is 12 weeks: eight weeks of live classes and a 4-week agency internship.'],
     ['Are online digital marketing courses valid?', 'Employers care about what you can show: a live website, campaign setups, an SEO audit and real client work. AIM gives you those, plus an internship certificate issued by the agency.'],
     ['How much does it cost?', 'The AIM program costs ₹5,999 with limited tool access, or ₹9,999 with full tool access. A three-year degree costs several lakh rupees. See the fee comparison on this page.'],
   ];
@@ -1489,7 +1489,7 @@ ${faqHtml(faq)}
     ['How do I find my first freelance client?', 'Start with people who already know you and local businesses with weak websites or no ads. Show a short, specific audit of their page, then offer one clear fix. A portfolio link and a short call do more than a long pitch.'],
     ['How should I price freelance work?', 'There are three common models: a fixed price per project, a monthly retainer and an hourly rate. Fixed or retainer prices work better for beginners, because you are paid for the outcome and not the time you spend.'],
     ['Do I need a portfolio to freelance?', 'Yes. A live site with three to five projects, each with the brief, process and what you decided, is the strongest proof you can have.'],
-    ['Freelancing or a job first?', 'Both work. A job or internship gives you training and real accounts. Many people freelance on the side first, then decide. The AIM internship gives one month of real client work before you choose.'],
+    ['Freelancing or a job first?', 'Both work. A job or internship gives you training and real accounts. Many people freelance on the side first, then decide. The AIM internship gives four weeks of real client work before you choose.'],
     ['Can AI replace a freelancer?', 'AI does a lot of routine work, so freelancers who use it well finish faster and take on more. The skill that stays valuable is judgement: what to do for this client and why.'],
     ['What does AIM teach that helps freelancers?', 'Live portfolio site, SEO, content and automation, ads on five platforms, media planning, four specialisations and a 1-month agency internship. One path in the program is built for freelancers.'],
   ];

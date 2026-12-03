@@ -723,6 +723,7 @@ ${PLAN}
 <li><strong>रेटिंग:</strong> Google पर 59 रिव्यू के साथ 4.9/5।</li>
 </ul>
 <p lang="hi">कोई भी कोर्स नौकरी की गारंटी नहीं दे सकता, और हम भी नहीं देते। शुरू करने के लिए ऊपर दी गई फीस और सिलेबस देखें।</p>
+${COMPARE_ALL}
 <h2 id="fee">Fee</h2>
 <p>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access (Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva). The training is the same in both.</p>
 ${faqHtml(faq)}
@@ -809,6 +810,7 @@ ${faqHtml(faq)}
 <li><strong>Prove:</strong> a 9-project portfolio and a 1-month agency internship with an agency certificate.</li>
 </ul>
 <p>Rating: 4.9 out of 5 from 59 Google reviews of the Adsmentor program behind AIM. Full syllabus, tools and trainers are on the <a href="/vibe-marketing-course">vibe marketing course page</a>.</p>
+${COMPARE_ALL}
 <h2 id="fee">Fee</h2>
 ${FEE_TABLE}
 ${faqHtml(faq)}
@@ -1134,6 +1136,7 @@ ${DIFF('')}
 <li>Write up your best task as a one-page case, without client secrets.</li>
 </ol>
 <p>See <a href="/blogs/digital-marketing-portfolio-for-freshers-india">what a fresher portfolio needs</a> and the full <a href="/digital-marketing-course-syllabus">12-week syllabus</a>.</p>
+${COMPARE_ALL}
 <h2 id="fee">Fee compared with other programs</h2>
 <p>The internship is in both plans. The plans differ only in tool access and live ad experience.</p>
 ${FEE_TABLE}
@@ -1282,6 +1285,7 @@ ${PLAN}
 <li>Do they promise a job? Be careful if they do. AIM offers placement support, not a guarantee.</li>
 </ul>
 ${DIFF('India')}
+${COMPARE_ALL}
 <h2 id="fee">Fee compared with other options</h2>
 <p>The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan adds full tool access and live ad experience on an agency or brand account with a real ad budget. The training and the internship are the same.</p>
 ${FEE_TABLE}
@@ -1374,6 +1378,7 @@ ${ideas.map(([a, b, c]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>${esc(c)
 </ul>
 <p>Looking for real work next? Read <a href="/blogs/digital-marketing-internship-india-how-to-get-one">how to get a digital marketing internship</a>.</p>
 ${DIFF('India')}
+${COMPARE_ALL}
 <h2 id="fee">Fee compared with other options</h2>
 <p>The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan adds full tool access and live ad experience on an agency or brand account with a real ad budget. The training and the internship are the same.</p>
 ${FEE_TABLE}

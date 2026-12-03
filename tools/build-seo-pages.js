@@ -1014,8 +1014,8 @@ ${faqHtml(faq)}
 // ---------- digital marketing course with internship ----------
 {
   const p = '/digital-marketing-course-with-internship';
-  const title = 'Digital Marketing Course With Internship and Real Projects | AIM';
-  const desc = 'Digital marketing course with real projects, a 1-month agency internship on client tasks, tool access and an agency certificate. Rs 5,999 or Rs 9,999.';
+  const title = 'Digital Marketing Course With Internship and AI | AIM';
+  const desc = 'Digital marketing course with AI and a 1-month agency internship on real client tasks, tool access and an agency certificate. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Is the internship really included in the fee?', 'Yes. The 1-month agency internship is weeks 9 to 12 of the program and is in both plans, ₹5,999 and ₹9,999. There is no separate internship fee.'],
     ['Is the internship paid?', 'No. It is a training internship. You get real client tasks, a weekly mentor check-in and an agency certificate, not a stipend.'],
@@ -1088,7 +1088,7 @@ ${faqHtml(faq)}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 </ul>`;
   write('digital-marketing-course-with-internship.html', page({ theme: 'plum', layout: 'card',
-    path: p, title, desc, kicker: 'Digital marketing course with internship', h1: 'Digital marketing course with a 1-month agency internship',
+    path: p, title, desc, kicker: 'Digital marketing course with internship', h1: 'Digital marketing course with AI and a 1-month agency internship',
     answer: 'A digital marketing course with internship should give you a month of real client work, reviewed by a mentor, with a certificate from the agency. AIM includes a 1-month agency internship in both plans, in weeks 9 to 12 of a 12-week live online course, from ₹5,999, or ₹9,999 with full tool access. Placement support is included.',
     lead: 'Learn live, then spend a month on real client tasks at an agency. Online, from ₹5,999.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Course with internship', null]], body, faq,
@@ -1100,8 +1100,8 @@ ${faqHtml(faq)}
 // ---------- Syllabus pillar page ----------
 {
   const p = '/digital-marketing-course-syllabus';
-  const title = 'Digital Marketing Course Syllabus: AI Integrated, Online | AIM';
-  const desc = '12-week digital marketing course syllabus: 9 modules, AI integrated in every one, live online, 4 specialisations and an agency internship. From Rs 5,999.';
+  const title = 'Digital Marketing Course 2027: Fees and Syllabus | AIM';
+  const desc = 'Digital marketing course 2027 fees and syllabus: 12 weeks, 100 to 120 hours, 9 modules with AI in each, live online, agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['What is in the AIM digital marketing course syllabus?', 'Nine modules over 12 weeks, 100 to 120 hours of training. Weeks 1 to 4 are five core modules: web development with WordPress, WordPress MCP and vibe coding; SEO and AI search; social media, content and automations; ads on Facebook, Instagram, LinkedIn, Snapchat and X; and media planning. Weeks 5 to 8 are four specialisations: AI Generalist, Marktech, Branding and Content, and Performance and Growth. Weeks 9 to 12 are a 1-month agency internship.'],
     ['What does an AI integrated digital marketing course mean?', 'AI is used inside every module, not taught as one separate chapter. You use Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots on the same tasks a marketer does at work, such as building a site, auditing SEO, running ads and planning media.'],
@@ -1140,7 +1140,7 @@ ${mods.map(([w, m, b]) => `<tr><td>${w}</td><td>${esc(m)}</td><td>${esc(b)}</td>
 <h2 id="online">A digital marketing course online, live, from any city in India</h2>
 <p>You do not need to live near a training centre. The course is a live digital marketing course online, for students and working people anywhere in India, with classes in the evening. See the <a href="/digital-marketing-course-online">online digital marketing course</a> page for how the format works, or browse the <a href="/digital-marketing-course">digital marketing course in India</a> page and the <a href="/all-pages">city pages</a>.</p>
 ${DIFF('India')}
-<h2 id="plans">What is included in the fee</h2>
+<h2 id="plans">Digital marketing course fees 2027: what is included</h2>
 ${PLAN}
 <p>The training is the same in both plans. The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan adds full tool access and live ad experience on an agency or brand account with a real ad budget.</p>
 ${FEE_TABLE}
@@ -1156,11 +1156,11 @@ ${faqHtml(faq)}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 </ul>`;
   write('digital-marketing-course-syllabus.html', page({ theme: 'ocean', layout: 'card',
-    path: p, title, desc, kicker: 'Digital marketing course syllabus', h1: 'Digital marketing course syllabus: 12 weeks, AI in every module, live online',
+    path: p, title, desc, kicker: 'Digital marketing course syllabus', h1: 'Digital marketing course 2027: syllabus, fees and the 12-week plan',
     answer: 'The AIM digital marketing course syllabus is 12 weeks, 100 to 120 hours of training and nine modules, taught live online. Weeks 1 to 4 cover five core modules, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. AI is built into every module, so you learn to work with it, not just hear about it. From ₹5,999, or ₹9,999 with full tool access.',
     lead: 'Every module, what you build in each, and why AI sits inside all of them. Online, from ₹5,999.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Syllabus', null]], body, faq,
-    course: courseLd({ name: 'Digital Marketing Course Syllabus: AI Integrated, Live Online (AIM)', desc, path: p }),
+    course: courseLd({ name: 'Digital Marketing Course 2027: Fees and Syllabus, AI Integrated, Live Online (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Syllabus', p]]),
   }));
 }

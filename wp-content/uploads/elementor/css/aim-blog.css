@@ -488,3 +488,20 @@ a.aimb-pill:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px;
 .aimb-fw > ol:not(.aimb-band), .aimb-fw > ul:not(.aimb-band) { padding-left: 52px; }
 @media (max-width: 640px) { .aimb-fw > ol:not(.aimb-band), .aimb-fw > ul:not(.aimb-band) { padding-left: 44px; } }
 .aimb-fbrand .aimb-gbp { display: block; margin-top: 8px; font-weight: 700; }
+
+/* UI refresh 3 Dec 2026: comparison tables read as scannable cards */
+.aimb-tablewrap { background: #fff linear-gradient(to right, #fff 30%, rgba(255,255,255,0)) 0 0 / 40px 100% no-repeat local, linear-gradient(to left, #fff 30%, rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local, linear-gradient(to right, rgba(17,24,39,.16), rgba(17,24,39,0)) 0 0 / 14px 100% no-repeat scroll, linear-gradient(to left, rgba(17,24,39,.16), rgba(17,24,39,0)) 100% 0 / 14px 100% no-repeat scroll; border-radius: 16px; }
+.aimb-table tbody tr:not(.aimb-hot):nth-child(even) td { background: rgba(244,246,251,.7); }
+.aimb-table tbody tr:not(.aimb-hot):hover td { background: #eef4ff; }
+.aimb-table tbody td:first-child { font-weight: 700; color: var(--ink); }
+.aimb-table tr.aimb-hot td { background: #fff4c2; border-top: 2px solid var(--ink); }
+.aimb-table tr.aimb-hot td:first-child { box-shadow: inset 6px 0 0 #ffd43b; padding-left: 20px; }
+.aimb-table thead th { position: sticky; top: 0; white-space: nowrap; }
+@media (max-width: 760px) {
+  .aimb-table th, .aimb-table td { padding: 11px 12px; font-size: 14px; }
+  .aimb-table thead th:first-child, .aimb-table tbody td:first-child { position: sticky; left: 0; z-index: 2; min-width: 132px; box-shadow: 2px 0 0 var(--line); }
+  .aimb-table tbody td:first-child { background: #fff; }
+  .aimb-table tr.aimb-hot td:first-child { background: #fff4c2; box-shadow: inset 6px 0 0 #ffd43b, 2px 0 0 var(--line); }
+  .aimb-table thead th:first-child { background: var(--navy); }
+  .aimb-tablewrap::after { content: "Swipe to see more \2192"; display: block; position: sticky; left: 0; padding: 8px 14px; font-size: 12px; font-weight: 700; color: #475569; background: #f8fafc; border-top: 1px solid var(--line); }
+}

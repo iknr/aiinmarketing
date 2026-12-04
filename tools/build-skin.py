@@ -15,7 +15,6 @@ css=r'''/* AIM v1 skin 1.0.0: soft bento design language, shared by every page. 
 body[data-v1="city"]{--v1-acc:#15803d;--v1-acct:#e9f8ef}
 body[data-v1="blog"]{--v1-acc:#d92d20;--v1-acct:#fdeeec}
 body[data-v1="author"],body[data-v1="about"]{--v1-acc:#111827;--v1-acct:#fff6cf}
-html{scroll-behavior:smooth}
 body{background:var(--v1-mist)!important}
 /* top progress bar (added by aim-v1.js) */
 .v1-progress{position:fixed;inset:0 0 auto 0;height:4px;z-index:9999;background:linear-gradient(90deg,var(--v1-blue),var(--v1-sun));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
@@ -114,7 +113,7 @@ html body :is(.au-pubs,.au-more) summary,html body .aimb-pill,html body .au-side
 /* cursor-follow glow on big tiles */
 html body :is(.am-card,.cv-fee,.ab-card,.aimp-card):before{background-image:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(11,79,214,.07),transparent 60%)}
 @media (max-width:760px){html body .am-sec--alt,html body #fees-market{margin-left:6px!important;margin-right:6px!important;border-radius:28px}html body .cv-hero-in,html body .aimb-bandin{border-radius:26px!important}html body .amx-hero .am-wrap{border-radius:26px!important}.v1-stack>*{position:relative!important;top:auto!important;transform:none!important;filter:none!important}}
-@media (prefers-reduced-motion:reduce){.v1-rv{opacity:1;transform:none;transition:none}.v1-stack>*{position:relative!important;transform:none!important;filter:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.v1-rv{opacity:1;transform:none;transition:none}.v1-stack>*{position:relative!important;transform:none!important;filter:none!important}}
 '''
 open(CSSD+'aim-v1.css','w').write(css)
 print('aim-v1.css',len(css))

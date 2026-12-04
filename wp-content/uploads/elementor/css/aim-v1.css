@@ -1,6 +1,6 @@
 /* AIM v1 skin 1.0.0: soft bento design language, shared by every page. Restyle only, no content.
    Palette: ink #111827, blue #0b4fd6, sun #ffd43b, white, mist; leaf green and coral red as small accents. */
-:root{--v1-ink:#111827;--v1-blue:#0b4fd6;--v1-blue2:#2563eb;--v1-sky:#e8efff;--v1-sun:#ffd43b;--v1-mist:#f3f5fa;--v1-line:#e5e9f2;--v1-mute:#5b6476;--v1-leaf:#15803d;--v1-leaft:#e9f8ef;--v1-coral:#d92d20;--v1-coralt:#fdeeec;--v1-r:26px;--v1-acc:var(--v1-blue);--v1-acct:var(--v1-sky)}
+:root{--wrap:1640px;--v1-w:min(1640px,calc(100vw - 64px));--v1-ink:#111827;--v1-blue:#0b4fd6;--v1-blue2:#2563eb;--v1-sky:#e8efff;--v1-sun:#ffd43b;--v1-mist:#f3f5fa;--v1-line:#e5e9f2;--v1-mute:#5b6476;--v1-leaf:#15803d;--v1-leaft:#e9f8ef;--v1-coral:#d92d20;--v1-coralt:#fdeeec;--v1-r:26px;--v1-acc:var(--v1-blue);--v1-acct:var(--v1-sky)}
 body[data-v1="city"]{--v1-acc:#15803d;--v1-acct:#e9f8ef}
 body[data-v1="blog"]{--v1-acc:#d92d20;--v1-acct:#fdeeec}
 body[data-v1="author"],body[data-v1="about"]{--v1-acc:#111827;--v1-acct:#fff6cf}
@@ -9,7 +9,7 @@ body{background:var(--v1-mist)!important}
 .v1-progress{position:fixed;inset:0 0 auto 0;height:4px;z-index:9999;background:linear-gradient(90deg,var(--v1-blue),var(--v1-sun));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
 /* sections: mist and white bands instead of cream and tan */
 html body .am-sec,html body .cv-sec,html body .aimb-main,html body .ab-sec{background:transparent!important}
-html body .am-sec--alt{background:#fff!important;border-radius:44px;width:min(1320px,calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box}
+html body .am-sec--alt{background:#fff!important;border-radius:44px;width:min(calc(var(--v1-w) + 40px),calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box}
 html body .am-sec,html body .cv-sec{padding-top:clamp(40px,5vw,72px)!important;padding-bottom:clamp(40px,5vw,72px)!important}
 /* headings and eyebrows */
 html body .am-eyebrow,html body .aimb-kicker{background:var(--v1-sun)!important;color:var(--v1-ink)!important;border:0!important;box-shadow:none!important;border-radius:999px!important}
@@ -196,7 +196,8 @@ html body :is(.am-btn-primary,.aimb-btn,.cv-btn,.amh-btn,.aimp-mag button,.eleme
 html body :is(.am-btn-primary,.aimb-btn,.cv-btn,.amh-btn,.aimp-mag button,.elementor-button,.aimh-apply):hover{transform:translateY(-2px)!important;box-shadow:0 18px 30px -10px rgba(11,79,214,.6)!important}
 html body .am-btn-ghost{border:1px solid var(--v1-line)!important;box-shadow:none!important;border-radius:16px!important;background:#fff!important}
 html body :is(.amx-tabbar button,.tk-tabs button,.lab-tabs button,.fq-tabs button,.md-list button){border-radius:14px!important;box-shadow:none!important;border:1px solid var(--v1-line)!important;background:#fff!important;transition:background .2s,transform .2s}
-html body :is(.amx-tabbar button,.tk-tabs button,.lab-tabs button,.fq-tabs button,.md-list button):is([aria-selected="true"],.is-on){background:var(--v1-ink)!important;color:#fff!important;border-color:var(--v1-ink)!important}
+html body :is(.amx-tabbar button,.tk-tabs button,.lab-tabs button,.fq-tabs button,.md-list button):is([aria-selected="true"],.is-on,.on){background:var(--v1-ink)!important;color:#fff!important;border-color:var(--v1-ink)!important}
+html body :is(.amx-tabbar button,.tk-tabs button,.lab-tabs button,.fq-tabs button,.md-list button):is([aria-selected="true"],.is-on,.on) :is(small,span,b,i,em){color:#fff!important;opacity:1!important}
 /* tables */
 html body :is(.amx-tablewrap,.aimb-tablewrap){overflow:hidden;background:#fff!important}
 html body :is(.amx-tablewrap,.aimb-tablewrap) th{background:var(--v1-mist)!important}
@@ -208,7 +209,7 @@ html body :is(.aimh-mark,.am-aim-mark){border-radius:12px!important;box-shadow:n
 html body .aimh-ddp,html body .am-ddp{border-radius:20px!important;border:1px solid var(--v1-line)!important;box-shadow:0 30px 60px -30px rgba(17,24,39,.4)!important}
 /* dark bands */
 html body :is(.am-band--dark,.am-sec--dark,.cv-s-syllabus){border-radius:44px}
-html body #fees-market{width:min(1320px,calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box;border-radius:44px!important;overflow:hidden}
+html body #fees-market{width:min(calc(var(--v1-w) + 40px),calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box;border-radius:44px!important;overflow:hidden}
 /* tool strip and marquee */
 html body .amx-toolstrip{background:transparent!important;border:0!important}
 html body .amx-marquee,html body .amx-toolstrip .amx-marquee{background:#fff;border:1px solid var(--v1-line);border-radius:22px}
@@ -247,7 +248,9 @@ html body .am-lp .am-sec:not(.am-sec--alt):not(.am-pay):not(.am-finalcta){backgr
 html body .elementor-622 .am-lp :is(.tk-tabs,.md-list,.lab-tabs,.fq-tabs) button{border:1px solid var(--v1-line)!important;box-shadow:0 8px 18px -14px rgba(17,24,39,.4)!important;border-radius:16px!important}
 html body .elementor-622 .am-lp #three-tracks .tk-A .tk-tabs button{border-top:5px solid var(--c)!important}
 html body .elementor-622 .am-lp :is(.tk-tabs,.md-list,.lab-tabs,.fq-tabs) button:is(.is-on,[aria-selected="true"]){box-shadow:0 14px 26px -12px rgba(17,24,39,.55)!important}
-html body .elementor-622 .am-lp #tracks .md-A .md-list button.is-on,html body .elementor-622 .am-lp #ai-lab .lab-tabs button.is-on{background:var(--v1-ink)!important;color:#fff!important;border-color:var(--v1-ink)!important}
+html body .elementor-622 .am-lp :is(.tk-tabs,.md-list,.lab-tabs,.fq-tabs) button:not(.is-on):not(.on):not([aria-selected="true"]){background:#fff!important;color:var(--v1-ink)!important}
+html body .elementor-622 .am-lp :is(.tk-tabs,.md-list,.lab-tabs,.fq-tabs) button:is(.is-on,.on,[aria-selected="true"]){background:var(--c,var(--v1-ink))!important;color:#fff!important;border-color:var(--c,var(--v1-ink))!important}
+html body .elementor-622 .am-lp :is(.tk-tabs,.md-list,.lab-tabs,.fq-tabs) button:is(.is-on,.on,[aria-selected="true"]) :is(small,span,b,i,em){color:#fff!important;opacity:1!important}
 html body .elementor-622 .am-lp #three-tracks .tk-A .tk-ul,html body .elementor-622 .am-lp #apply-steps .st-n,html body .elementor-622 .am-lp .amx-spec{border:1px solid var(--v1-line)!important;box-shadow:none!important}
 html body .am-chip,html body .md-chips span,html body .amx-chip{border:1px solid var(--v1-line)!important;box-shadow:none!important}
 html body :is(#inside,#ask,#phases,#curriculum,#compare,#prep,#popular-courses,#faq){background:#fff!important}
@@ -257,6 +260,19 @@ html body :is(.au-pubs,.au-more) summary,html body .aimb-pill,html body .au-side
 html body .cv-v2 table.amx-t .amx-hl,html body .cv-v2 table.amx-t thead .amx-hl{border-left:0!important;border-right:0!important;box-shadow:none!important;border-radius:0!important}
 html body .cv-v2 table.amx-t thead .amx-hl{border-radius:18px 18px 0 0!important}
 html body .cv-sec h2::before{display:none!important}
+
+/* full width: containers follow the screen up to 1440px instead of 1080 to 1180px */
+html body .elementor-622,html body .am-lp,html body .cv-v2,html body .cv-page{--wrap:1640px!important}
+html body :is(.am-wrap,.cv-in,.cv-crumbs,.aimp-inner,.aimh-nav,.aimb-nav,.aimb-gridwrap,.aimb-foot,.ab-in,.au-grid,.au-in,.au-stats,.ab-stats,.lg-wrap,.nf-in,.cv-s-trainers .cv-in,#programs-home .aimp-inner,#brochure .aimp-inner){max-width:var(--v1-w)!important}
+html body :is(.cv-hero-in,.aimb-bandin){width:calc(100% - 32px)!important;max-width:var(--v1-w)!important;box-sizing:border-box}
+html body :is(.cv-cta,.aimb-fw>.aimb-cta,.aimb-fw>.aimb-tablewrap,.aimb-fw>.aimb-trainers,.aimb-fw>.aimb-more-posts,.aimb-fw>.aimb-authors,.aimb-fw>.aimb-aprof,.aimb-fw>.aimb-bridge,.aimb-fw.ab-page>.aimb-cta,.aimb-fw.cv-page>.cv-cta){max-width:calc(var(--v1-w) - 40px)!important}
+html body :is(.am-sec-head,.cv-v2 .am-sec-head){max-width:960px!important}
+html body .cv-v2 .am-sec{padding-top:56px!important;padding-bottom:56px!important}
+html body .cv-page :is(p,.aimb-lead):not(.cp-hint){max-width:min(1180px,100%)!important}
+html body .aimb-rating a>span[aria-hidden]{color:#a66a00!important}
+html body .cv-sec{padding-top:40px!important;padding-bottom:40px!important}
+html body .cv-sec{padding-left:0!important;padding-right:0!important}
+html body :is(.amx-tablewrap,.aimb-tablewrap,.cv-tablewrap) th:not(.amx-hl){color:var(--v1-ink)!important}
 /* scroll reveal (class added by aim-v1.js; disabled when motion is reduced) */
 .v1-rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms),transform .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms)}
 .v1-rv.v1-in{opacity:1;transform:none}

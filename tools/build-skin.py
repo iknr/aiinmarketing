@@ -20,10 +20,10 @@ body{background:var(--v1-mist)!important}
 .v1-progress{position:fixed;inset:0 0 auto 0;height:4px;z-index:9999;background:linear-gradient(90deg,var(--v1-blue),var(--v1-sun));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
 /* sections: mist and white bands instead of cream and tan */
 html body .am-sec,html body .cv-sec,html body .aimb-main,html body .ab-sec{background:transparent!important}
-html body .am-sec--alt{background:#fff!important;border-radius:44px;margin:14px max(10px,calc(50vw - 660px));padding-left:0;padding-right:0}
+html body .am-sec--alt{background:#fff!important;border-radius:44px;width:min(1320px,calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box}
 html body .am-sec,html body .cv-sec{padding-top:clamp(40px,5vw,72px)!important;padding-bottom:clamp(40px,5vw,72px)!important}
 /* headings and eyebrows */
-html body .am-eyebrow,html body .cv-sec h2::before,html body .aimb-kicker{background:var(--v1-sun)!important;color:var(--v1-ink)!important;border:0!important;box-shadow:none!important;border-radius:999px!important}
+html body .am-eyebrow,html body .aimb-kicker{background:var(--v1-sun)!important;color:var(--v1-ink)!important;border:0!important;box-shadow:none!important;border-radius:999px!important}
 html body .am-sec h2,html body .cv-sec h2,html body .aimb-article h2{letter-spacing:-.03em;line-height:1.08}
 html body .cv-v2 .cv-sec h2::after{display:none!important}
 /* every card: soft border, soft shadow, no hard offset shadow */
@@ -42,7 +42,7 @@ html body .amx-hero .am-wrap:before,html body .cv-hero-in:before,html body .aimb
 html body .cv-hero{padding:18px 0 0!important;border:0!important}
 html body .cv-fee-row{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))!important}html body .cv-fee-row b{font-size:clamp(22px,2vw,30px)!important}html body .cv-fee-row div{min-width:0}
 html body .cv-hero-in{padding:clamp(28px,4vw,56px)!important;margin-left:auto;margin-right:auto}
-html body .amx-hl{background:linear-gradient(transparent 62%,var(--v1-sun) 62%)!important;border-radius:6px}
+html body .amx-hero .amx-hl{background:linear-gradient(transparent 62%,var(--v1-sun) 62%)!important;border-radius:6px}
 /* fee card: dark tile with a sun glow */
 html body :is(.amh-fee,.cv-fee){background:var(--v1-ink)!important;color:#fff!important;border:0!important;position:relative;overflow:hidden}
 html body :is(.amh-fee,.cv-fee) :is(h2,h3,p,li,span,small,strong,div){color:inherit}
@@ -66,7 +66,7 @@ html body :is(.aimh-mark,.am-aim-mark){border-radius:12px!important;box-shadow:n
 html body .aimh-ddp,html body .am-ddp{border-radius:20px!important;border:1px solid var(--v1-line)!important;box-shadow:0 30px 60px -30px rgba(17,24,39,.4)!important}
 /* dark bands */
 html body :is(.am-band--dark,.am-sec--dark,.cv-s-syllabus){border-radius:44px}
-html body #fees-market{margin:14px max(10px,calc(50vw - 660px))!important;border-radius:44px!important;overflow:hidden}
+html body #fees-market{width:min(1320px,calc(100% - 20px))!important;max-width:none!important;margin:14px auto!important;box-sizing:border-box;border-radius:44px!important;overflow:hidden}
 /* tool strip and marquee */
 html body .amx-toolstrip{background:transparent!important;border:0!important}
 html body .amx-marquee,html body .amx-toolstrip .amx-marquee{background:#fff;border:1px solid var(--v1-line);border-radius:22px}
@@ -85,6 +85,15 @@ html body :is(.aimb-cta,.cv-cta,.am-finalcta) :is(.am-btn-primary,.aimb-btn,.cv-
 /* authors, footer */
 html body .aimb-authors{background:#fff;border:1px solid var(--v1-line);border-radius:38px;padding:clamp(22px,3vw,40px)}
 html body .aimb-footer{background:var(--v1-ink)!important;border-radius:44px 44px 0 0;margin-top:30px}
+html body .aimb-footer{border:0!important;color:rgba(255,255,255,.72)!important}
+html body .aimb-footer :is(p,span,li,small,label){color:rgba(255,255,255,.72)!important}
+html body .aimb-footer a{color:#fff!important}
+html body .aimb-footer a:hover{color:var(--v1-sun)!important}
+html body .aimb-footer :is(strong,h3,h4){color:var(--v1-sun)!important}
+html body .aimb-footer .aimb-mark{background:var(--v1-sun)!important;color:var(--v1-ink)!important;border:0!important}
+html body .aimb-footer :is(input,textarea,select){background:rgba(255,255,255,.08)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:14px!important}
+html body .aimb-footer :is(input,textarea)::placeholder{color:rgba(255,255,255,.55)!important}
+html body .aimb-footer :is(button,.aimb-btn){background:var(--v1-sun)!important;color:var(--v1-ink)!important;border-radius:14px!important}
 /* FAQ and details */
 html body :is(.fq-d,.cv-q,details){transition:background .25s}
 html body :is(.fq-d,.cv-q)[open]{background:#fff!important;border-color:#cdd6ea!important}
@@ -103,6 +112,9 @@ html body :is(#inside,#ask,#phases,#curriculum,#compare,#prep,#popular-courses,#
 html body :is(#ai-lab,#three-tracks,#access,#tracks,#outcomes,#bonus,#trainers,#apply-steps,#featured-blogs){background:transparent!important}
 html body :is(.au-stats li,.ab-stats li,.ab-tcard,.ab-row,.aimb-bface img){border:1px solid var(--v1-line)!important;border-radius:22px!important;background:#fff}
 html body :is(.au-pubs,.au-more) summary,html body .aimb-pill,html body .au-side a{border:1px solid var(--v1-line)!important;box-shadow:none!important}
+html body .cv-v2 table.amx-t .amx-hl,html body .cv-v2 table.amx-t thead .amx-hl{border-left:0!important;border-right:0!important;box-shadow:none!important;border-radius:0!important}
+html body .cv-v2 table.amx-t thead .amx-hl{border-radius:18px 18px 0 0!important}
+html body .cv-sec h2::before{display:none!important}
 /* scroll reveal (class added by aim-v1.js; disabled when motion is reduced) */
 .v1-rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms),transform .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms)}
 .v1-rv.v1-in{opacity:1;transform:none}
@@ -112,7 +124,7 @@ html body :is(.au-pubs,.au-more) summary,html body .aimb-pill,html body .au-side
 .v1-stack>*:hover{transform:scale(var(--v1-s,1))!important}
 /* cursor-follow glow on big tiles */
 html body :is(.am-card,.cv-fee,.ab-card,.aimp-card):before{background-image:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(11,79,214,.07),transparent 60%)}
-@media (max-width:760px){html body .am-sec--alt,html body #fees-market{margin-left:6px!important;margin-right:6px!important;border-radius:28px}html body .cv-hero-in,html body .aimb-bandin{border-radius:26px!important}html body .amx-hero .am-wrap{border-radius:26px!important}.v1-stack>*{position:relative!important;top:auto!important;transform:none!important;filter:none!important}}
+@media (max-width:760px){html body .am-sec--alt,html body #fees-market{width:calc(100% - 12px)!important;border-radius:28px}html body .cv-hero-in,html body .aimb-bandin{border-radius:26px!important}html body .amx-hero .am-wrap{border-radius:26px!important}.v1-stack>*{position:relative!important;top:auto!important;transform:none!important;filter:none!important}}
 @media (prefers-reduced-motion:reduce){.v1-rv{opacity:1;transform:none;transition:none}.v1-stack>*{position:relative!important;transform:none!important;filter:none!important}}
 '''
 open(CSSD+'aim-v1.css','w').write(css)

@@ -1,0 +1,54 @@
+.ab-stats li
+.ab-yrs
+.aimb-aphoto
+.aimb-bface img
+.aimb-bl-avbtn
+.aimb-bl-cphoto
+.aimb-btn
+.aimb-btn.cv-btn
+.aimb-hero img
+.aimb-links .aimb-apply
+.aimb-mark
+.aimb-pill
+.aimb-tphoto
+.aimp-badge
+.aimp-ic
+.aimp-mag button
+.am-lp .amx-tabbar button
+.am-lp .amx-tabbar button[aria-selected="true"]
+.am-tr-yrs
+.au-stats li
+.cv-btn
+.cv-v2 #home-tools .tl-stat
+.cv-v2 .am-tr-yrs
+.elementor-622 .am-lp #ai-lab .lab-tabs button
+.elementor-622 .am-lp #apply-steps .st-n
+.elementor-622 .am-lp #curriculum .tl-stat
+.elementor-622 .am-lp #faq .fq-A .fq-tabs button
+.elementor-622 .am-lp #fees-market .fs-bar.us .fs-t em
+.elementor-622 .am-lp #fees-market .fs-t
+.elementor-622 .am-lp #phases .ph-A .ph-week div
+.elementor-622 .am-lp #salary .pl-A .pl-stat
+.elementor-622 .am-lp #three-tracks .tk-A .tk-pn
+.elementor-622 .am-lp #three-tracks .tk-A .tk-tabs button
+.elementor-622 .am-lp #three-tracks .tk-A .tk-tabs button.is-on
+.elementor-622 .am-lp #three-tracks .tk-A .tk-ul
+.elementor-622 .am-lp #tracks .md-A .md-list button
+.elementor-622 .am-lp #tracks .md-A .md-pn
+.elementor-622 .am-lp #tracks .md-b
+.elementor-622 .am-lp .am-aim-mark
+.elementor-622 .am-lp .am-btn-ghost
+.elementor-622 .am-lp .am-btn-primary
+.elementor-622 .am-lp .amh-bar
+.elementor-622 .am-lp .amh-btn
+.elementor-622 .am-lp .amh-specs a
+.elementor-622 .am-lp .amx-bar.amx-us .amx-track
+.elementor-622 .am-lp .amx-bar.amx-us .amx-val
+.elementor-622 .am-lp .amx-protools .am-btn
+.elementor-622 .am-lp .amx-spec
+.elementor-622 .am-lp .rvb-nav button
+.elementor-622 .elementor-widget-form .elementor-button
+.nf-btn
+.rvw-nav button
+html body #programs-home .pg-badge
+html body #programs-home .pg-chips span

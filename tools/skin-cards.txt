@@ -1,0 +1,101 @@
+.ab-card
+.ab-prom .ab-in > .ab-body
+.ab-row
+.ab-tcard
+.ab-tl
+.aimb-article blockquote
+.aimb-banner
+.aimb-card
+.aimb-cta
+.aimb-ddp
+.aimb-note
+.aimb-tablewrap
+.aimb-tcard
+.aimb-trainers
+.aimp-card
+.aimp-card.is-pop
+.aimp-lead
+.aimp-mag
+.aimp-mag input
+.am-lp .amx-plan.amx-best
+.au-fc
+.au-more summary
+.au-pubs .aimb-pubcard
+.au-rc
+.au-side
+.cv-facts li
+.cv-fee
+.cv-fee-row div
+.cv-q
+.cv-s-authors li a
+.cv-s-blog-posts li a
+.cv-s-cities li a
+.cv-s-courses li a
+.cv-s-kerala-cities li a
+.cv-s-main-pages li a
+.cv-s-more li a
+.cv-s-plan li
+.cv-s-projects li
+.cv-sec .aimb-pcard
+.cv-sec .aimb-tablewrap
+.cv-v2 #bonus > .am-wrap > .amx-guarbox
+.cv-v2 #home-compare .amx-tablewrap
+.cv-v2 #home-trainers .tr-A .tr-c
+.cv-v2 #home-trainers .tr-spend
+.cv-v2 .aimb-takeaways
+.cv-v2 .amx-tablewrap
+.cv-v2 .cv-cta
+.cv-v2 .cv-earn
+.cv-v2 .cv-s-earn ul.cv-earn-grid li
+.cv-v2 .cv-s-fee .cv-in
+.cv-v2 .cv-s-how-we-teach ul li
+.cv-v2 .cv-s-magnet-band .aimp-mag
+.cv-v2 .cv-s-trainers ul li
+.cv-v2 .cv-s-what-sets-aim-apart ul li
+.cv-v2 .cv-s-what-you-build ul li
+.cv-v2 .cv-s-what-you-finish-with ul li
+.cv-v2 .tr-c .tr-view
+.elementor-622 .am-ctaband .am-formcard
+.elementor-622 .am-ctaband .elementor-widget-form
+.elementor-622 .am-lp #access .ac-C .ac-c
+.elementor-622 .am-lp #ai-lab .lab-b
+.elementor-622 .am-lp #ai-lab .lab-b b
+.elementor-622 .am-lp #ai-lab .lab-pn
+.elementor-622 .am-lp #ask .ak-A .ak-c
+.elementor-622 .am-lp #bonus .amx-plan
+.elementor-622 .am-lp #bonus > .am-wrap > .amx-guarbox
+.elementor-622 .am-lp #compare .amx-tablewrap
+.elementor-622 .am-lp #faq .fq-d
+.elementor-622 .am-lp #featured-blogs .amx-feat-card
+.elementor-622 .am-lp #inside .vs-A
+.elementor-622 .am-lp #outcomes .pj-c
+.elementor-622 .am-lp #phases .ph-A .ph-c
+.elementor-622 .am-lp #popular-courses .am-card
+.elementor-622 .am-lp #prep .pp-A .c0
+.elementor-622 .am-lp #prep .pp-A .pp-c
+.elementor-622 .am-lp #salary .pl-A .pl-c
+.elementor-622 .am-lp #trainers .tr-A .tr-c
+.elementor-622 .am-lp #trainers .tr-spend
+.elementor-622 .am-lp .am-bandcell
+.elementor-622 .am-lp .am-card.amx-dark
+.elementor-622 .am-lp .am-card.amx-q
+.elementor-622 .am-lp .amh-card
+.elementor-622 .am-lp .amh-fee
+.elementor-622 .am-lp .amx-feat-card
+.elementor-622 .am-lp .amx-lead-earn
+.elementor-622 .am-lp .amx-path
+.elementor-622 .am-lp .amx-plan.amx-best
+.elementor-622 .am-lp .amx-receipt
+.elementor-622 .am-lp .amx-tablewrap
+.elementor-622 .am-lp .rvb-list .am-rv
+.elementor-622 .am-lp .rvb-score
+.lg-sec
+.lg-toc
+.nf-card
+.rvw .rvw-c
+.rvw .rvw-more
+.rvw-dlg-in
+.rvw-x
+body[data-aimlayout="card"] .aimb-bandin
+html body #programs-home .pg-A .pg-c
+html body #programs-home .pg-A .pg-c:nth-child(n+4)

@@ -197,7 +197,7 @@ const PROOF_CSS = `<style>${RV.CSS}.aimb-rating{margin:6px 0 14px}.aimb-rating a
 
 function page(o) {
   const url = SITE + o.path;
-  const ld = [o.course, o.breadcrumb, o.faq && faqLd(o.faq)].filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n');
+  const ld = [o.course, o.breadcrumb, o.faq && faqLd(o.faq), ...(o.extraLd || [])].filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n');
   return bundlePage(syncHeader(upgrade(`<!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -375,6 +375,7 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
   sec.inst = `<h2 id="institute-${c.slug}">Best digital marketing institute in ${N}, or live online?</h2>
 <p>Searching for the best digital marketing institute or academy in ${N} mostly returns ranking lists and centres. A centre means travelling across ${N} on a fixed timetable, and the fee is only part of the cost. AIM is live online, so you compare on what you learn: tools included, AI in every module, trainers who run client campaigns, and the fee in writing.</p>
 <p>Use the questions in the table above with any institute in ${N}. For a wider comparison, read <a href="/best-digital-marketing-course">what the best digital marketing course should include</a> and the <a href="/best-vibe-marketing-courses-india">side by side comparison of vibe marketing courses</a>.</p>`;
+  if (c.slug === 'bangalore') sec.inst += '\n<p>We compared the institutes and academies Bangalore learners search for most, NIDM, Digital Academy 360, Indras Academy, ExcelR and Web Marketing Academy, on format, length and fee shown. Read the <a href="/best-digital-marketing-courses-bangalore">best digital marketing courses in Bangalore, compared</a>.</p>';
   const INST = ['delhi', 'pune', 'bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
   const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
   const keralaBlock = c.hub ? `<h2 id="kerala-cities">Digital marketing course by city in Kerala</h2>
@@ -667,6 +668,8 @@ ${faqHtml(faq)}
 <li>Your own AI marketing assistant, and a lead-to-CRM workflow with a chatbot.</li>
 <li>A brand kit, and an ad-account audit with a CRO test plan.</li>
 </ul>
+<h2 id="vibe-bangalore">Vibe marketing course in Bangalore, Chennai and other cities</h2>
+<p>AIM has no classroom, so the vibe marketing course is the same whether you join from Bangalore, Chennai, Hyderabad or a smaller town: live classes Monday to Friday, 8 to 10 pm IST, the same tools and the same 1-month agency internship. Bangalore learners often compare it with centre-based programs; our <a href="/best-digital-marketing-courses-bangalore">comparison of the best digital marketing courses in Bangalore</a> lists them side by side, including vibe marketing options.</p>
 <h2 id="who-for">Who it suits</h2>
 <p>Freelancers who want to deliver more client work alone, people who want to work in or start an agency, and job seekers who need proof of real work. You do not need to code, and you start from zero. Learners join live from any city, including <a href="/digital-marketing-course/delhi">Delhi NCR</a>, <a href="/digital-marketing-course/mumbai">Mumbai</a>, <a href="/digital-marketing-course/bangalore">Bangalore</a>, <a href="/digital-marketing-course/hyderabad">Hyderabad</a>, <a href="/digital-marketing-course/pune">Pune</a>, <a href="/digital-marketing-course/chennai">Chennai</a>, <a href="/digital-marketing-course/jaipur">Jaipur</a> and <a href="/digital-marketing-course/kochi">Kochi</a>.</p>
 ${DIFF('')}
@@ -766,6 +769,7 @@ ${faqHtml(faq)}
   ];
   const body = `
 <h2 id="compared">Vibe marketing courses in India, compared</h2>
+<p>Looking for the AIM course itself? Go straight to the <a href="/vibe-marketing-course">vibe marketing course in India</a> page for the syllabus, fee and internship.</p>
 <p>This table uses what each provider shows publicly, plus fee and tool details that AIM confirmed directly with the providers. Details were checked on 1 December 2026 and can change, so confirm them on the provider&rsquo;s own page before you pay. We run AIM, so read our row with that in mind.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee</th><th>Tools included in the fee</th><th>Ends with</th></tr></thead><tbody>
 <tr><td><a href="/vibe-marketing-course">AIM vibe marketing course</a></td><td>12 weeks, 100 to 120 hours of training, live online, Monday to Friday 8 to 10 pm IST</td><td>Published: &#8377;5,999 or &#8377;9,999</td><td>Yes, on your own email ID, listed by name (limited in the &#8377;5,999 plan, full in the &#8377;9,999 plan)</td><td>Live projects, 1-month agency internship, agency certificate. 1-on-1 doubt sessions in English, Hindi, Malayalam and Tamil. EMI options</td></tr>
@@ -836,6 +840,91 @@ ${faqHtml(faq)}
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best vibe marketing courses', null]], body, faq,
     course: courseLd({ name: 'Vibe Marketing Course (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best vibe marketing courses', p]]),
+  }));
+}
+
+
+// ---------- Best digital marketing courses in Bangalore (comparison page for the head term; checked 5 Dec 2026) ----------
+{
+  const p = '/best-digital-marketing-courses-bangalore';
+  const title = 'Best Digital Marketing Course in Bangalore (2027), Compared';
+  const desc = 'Best digital marketing courses and institutes in Bangalore compared: NIDM, Digital Academy 360, Indras, ExcelR, Web Marketing Academy and AIM. Format, length, fee shown.';
+  const LIST = [
+    ['AIM (AI in Marketing) by Adsmentor', '/digital-marketing-course/bangalore', 'Live online, join from anywhere in Bangalore', '12 weeks: 8 weeks of training and a 1-month agency internship, 100 to 120 hours, Monday to Friday 8 to 10 pm IST', 'Published: &#8377;5,999 (limited tool access) or &#8377;9,999 (full tool access)', 'Agency internship certificate and a 9-project portfolio on your own domain'],
+    ['National Institute of Digital Marketing (NIDM)', 'https://nidmindia.com/', 'Classroom (BTM, Jayanagar, Koramangala) and online', '55+ modules and 100 hours of practical training, as listed on its site', 'Not shown on the page; ask for a written quote', 'Institute certificate; the site mentions placement support'],
+    ['Digital Academy 360', 'https://www.digitalacademy360.com/digital-marketing-courses-bangalore', 'Classroom at Bangalore centres, and online', '12-month leadership program with a 6-month internship (240+ hours), plus 6-month and 3-month courses; AI and vibe marketing course of 2 months (80+ hours)', 'Vibe marketing course listed from &#8377;15,000; other fees on request', 'Course certificate; internship on the longer programs'],
+    ['Indras Academy', 'https://indrasacademy.com/digital-marketing-courses-in-bangalore/', 'Classroom (Varthur Main Road) and online', '30 modules, as listed on its course page', 'Not shown on the page; EMI mentioned', 'Course certificate and placement assistance'],
+    ['ExcelR', 'https://excelr.com/digital-marketing-course-training-in-bangalore', 'Online, with Bangalore listing', '120+ hours over 6 months', 'Not shown on the course page we checked', 'ExcelR course completion certificate'],
+    ['Web Marketing Academy', 'https://www.webmarketingacademy.in/', 'Classroom in Indiranagar, instructor-led', 'Modern Digital Marketing Certificate Course; length on request', 'Not shown on the page', 'Certificate and a live portfolio project, as its page describes'],
+  ];
+  const faq = [
+    ['Which is the best digital marketing course in Bangalore?', 'There is no single best one for everyone. A classroom institute suits you if you want to travel to a centre on a fixed timetable. A live online course suits you if you work or study and want evening classes. AIM is the live online option on this list: ₹5,999 or ₹9,999, 12 weeks, a 1-month agency internship and a 7-day money-back guarantee. Compare the table above before you pay anyone.'],
+    ['Which is the best digital marketing institute in Bangalore?', 'Compare institutes on four things you can check: whether the fee is published, whether you work inside real ad accounts and tools, whether there is an internship or real client work at the end, and whether you can look up the trainers. Ranking lists are often written by one of the institutes on the list, including this one, so check the facts yourself.'],
+    ['Is there a good digital marketing academy in Bangalore with AI?', 'Several Bangalore institutes now list AI modules. Ask whether AI is used inside every module or taught as one chapter at the end. At AIM, AI is part of every module, and you work in tools such as Claude, Gemini, WordPress MCP and Semrush.'],
+    ['What is the fee for a digital marketing course in Bangalore?', 'Most Bangalore institutes we checked on 5 December 2026 do not show the fee on the page, so ask for a written quote that includes taxes and tools. AIM lists ₹5,999 with limited tool access and ₹9,999 with full tool access.'],
+    ['Is there a vibe marketing course in Bangalore?', 'Yes. Digital Academy 360 runs an AI and vibe marketing course at its Bangalore centres. AIM runs a live online vibe marketing course that you can join from Bangalore, with a 1-month agency internship.'],
+    ['Classroom or online: which is better in Bangalore?', 'Classroom suits people who learn better in a room and live near the centre. Online suits people who would lose an hour or more to Bangalore traffic, or who study after work. The skill you leave with depends on the practice, not the room.'],
+    ['Does any course guarantee a job?', 'No course can promise a job, and we do not. Read the written placement terms of any institute that advertises a guarantee.'],
+  ];
+  const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Digital marketing courses in Bangalore, compared', itemListOrder: 'https://schema.org/ItemListUnordered', numberOfItems: LIST.length,
+    itemListElement: LIST.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n.replace(/&#8377;/g, 'Rs '), url: u.startsWith('/') ? SITE + u : u })) };
+  const body = `
+<h2 id="compared">Best digital marketing courses in Bangalore, compared</h2>
+<p>This table uses what each institute shows on its own public page, checked on 5 December 2026. Fees and formats change, so confirm them with the institute before you pay. We run AIM, so read our row with that in mind and check the others yourself.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course or institute</th><th>Format in Bangalore</th><th>Length</th><th>Fee shown</th><th>Ends with</th></tr></thead><tbody>
+${LIST.map(([n, u, f, l, fee, end]) => `<tr><td>${u.startsWith('/') ? `<a href="${u}">${n}</a>` : n}</td><td>${f}</td><td>${l}</td><td>${fee}</td><td>${end}</td></tr>`).join('\n')}
+</tbody></table></div>
+<h2 id="institutes">The institutes and academies, one by one</h2>
+<h3>1. AIM (AI in Marketing) by Adsmentor: live online, AI in every module</h3>
+<p>AIM is a live online program, so you join from Koramangala, Whitefield, Electronic City or anywhere else without a commute. Classes run Monday to Friday, 8 to 10 pm IST. Weeks 1 to 4 are core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks. The fee is on the page: &#8377;5,999 with limited tool access or &#8377;9,999 with full tool access, with a 7-day money-back guarantee. Read the <a href="/digital-marketing-course/bangalore">digital marketing course in Bangalore</a> page for the syllabus and projects.</p>
+<h3>2. National Institute of Digital Marketing (NIDM)</h3>
+<p>NIDM runs classroom branches in BTM, Jayanagar and Koramangala, plus online classes. Its site lists 55+ modules, 100 hours of practical training and two years of student support. The fee is not on the page, so ask for it in writing.</p>
+<h3>3. Digital Academy 360</h3>
+<p>Digital Academy 360 has centres across Bangalore and online batches. It lists a 12-month leadership program with a 6-month internship, shorter 6 and 3 month courses, and a 2-month AI and vibe marketing course of 80+ hours, listed from &#8377;15,000. Tools are not part of that fee, so ask which paid tools you can use.</p>
+<h3>4. Indras Academy</h3>
+<p>Indras Academy offers classroom and online training from Varthur Main Road, with a 30-module syllabus that now includes AI tools for marketers. The page mentions EMI but not the fee.</p>
+<h3>5. ExcelR</h3>
+<p>ExcelR lists a digital marketing course of 120+ hours over 6 months for Bangalore learners, with a course completion certificate. Check the current fee and whether classes are live or recorded.</p>
+<h3>6. Web Marketing Academy</h3>
+<p>Web Marketing Academy is a classroom institute in Indiranagar with instructor-led training and a live portfolio project. Ask for the length, fee and batch size.</p>
+<h2 id="vibe-bangalore">Vibe marketing and AI courses in Bangalore</h2>
+<p>If you are searching for a vibe marketing course in Bangalore, the two options we found are Digital Academy 360&rsquo;s AI and vibe marketing course at its centres, and the live online <a href="/vibe-marketing-course">vibe marketing course in India</a> from AIM, which you can join from Bangalore. The full side by side is on our <a href="/best-vibe-marketing-courses-india">vibe marketing courses comparison</a>.</p>
+<h2 id="checks">Five checks before you join any institute in Bangalore</h2>
+<ol>
+<li><strong>Is the fee written down?</strong> Ask for a written quote with taxes, tools and exam fees.</li>
+<li><strong>Do you work in real accounts?</strong> Ask what you will build in the first two weeks.</li>
+<li><strong>Is AI inside every module?</strong> One AI chapter at the end is not the same thing.</li>
+<li><strong>What is at the end?</strong> An internship or client work you can show beats a certificate for attendance.</li>
+<li><strong>Can you check the trainers?</strong> Look for public profiles and real work.</li>
+</ol>
+${COMPARE_ALL}
+<h2 id="fee">Fee</h2>
+${FEE_TABLE}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course/bangalore">Digital marketing course in Bangalore: live online, AI in every module</a></li>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li>
+<li><a href="/ai-digital-marketing-course">AI integrated digital marketing course in India</a></li>
+<li><a href="/vibe-marketing-course">Vibe marketing course in India</a></li>
+<li><a href="/blogs/digital-marketing-course-fees-india-2026">Digital marketing course fees in India</a></li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://nidmindia.com/" target="_blank" rel="noopener">NIDM: home page</a>, checked 5 Dec 2026</li>
+<li><a href="https://www.digitalacademy360.com/digital-marketing-courses-bangalore" target="_blank" rel="noopener">Digital Academy 360: digital marketing courses in Bangalore</a> and <a href="https://www.digitalacademy360.com/ai-automation-vibe-marketing-courses-bangalore" target="_blank" rel="noopener">AI and vibe marketing course</a>, checked 5 Dec 2026</li>
+<li><a href="https://indrasacademy.com/digital-marketing-courses-in-bangalore/" target="_blank" rel="noopener">Indras Academy: digital marketing courses in Bangalore</a>, checked 5 Dec 2026</li>
+<li><a href="https://excelr.com/digital-marketing-course-training-in-bangalore" target="_blank" rel="noopener">ExcelR: digital marketing course training in Bangalore</a>, checked 5 Dec 2026</li>
+<li><a href="https://www.webmarketingacademy.in/" target="_blank" rel="noopener">Web Marketing Academy: home page</a>, checked 5 Dec 2026</li>
+</ul>`;
+  write('best-digital-marketing-courses-bangalore.html', page({ theme: 'ocean', layout: 'left',
+    path: p, title, desc, kicker: 'Best digital marketing course in Bangalore', h1: 'Best digital marketing course in Bangalore: institutes compared (2027)',
+    answer: 'The best digital marketing course in Bangalore depends on how you want to learn. Classroom institutes such as NIDM, Digital Academy 360, Indras Academy and Web Marketing Academy suit people who can reach a centre. AIM by Adsmentor is a live online option for Bangalore learners: 12 weeks, AI in every module, a 1-month agency internship, ₹5,999 or ₹9,999 with the fee published.',
+    lead: 'Format, length, fee shown and what each course ends with, for the institutes and academies Bangalore learners search for most.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best course in Bangalore', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course for Bangalore (AIM)', desc, path: p, city: 'Bangalore' }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best course in Bangalore', p]]),
+    extraLd: [itemList],
   }));
 }
 
@@ -1577,7 +1666,7 @@ ${faqHtml(faq)}
 <ul><li><a href="/">Home: the AIM program, fee and how to apply</a></li><li><a href="/about">About AIM</a></li><li><a href="/blogs">Blog</a></li><li><a href="/terms">Terms and refund policy</a></li><li><a href="/all-pages">All pages</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul>
 <h2 id="courses">Courses</h2>
 <ul><li><a href="/digital-marketing-course">Digital marketing course in India</a></li><li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
-<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li></ul>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/best-digital-marketing-courses-bangalore">Best digital marketing courses in Bangalore, compared</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li></ul>
 <h2 id="cities">Digital marketing course by city</h2>
 <ul>${CITIES.map((c) => `<li><a href="/digital-marketing-course/${c.slug}">Digital marketing course in ${esc(c.name)}</a></li>`).join('')}</ul>
 <h2 id="blog-posts">Blog posts</h2>

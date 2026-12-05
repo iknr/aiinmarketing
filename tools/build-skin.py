@@ -166,7 +166,7 @@ html body .au-sec.au-arts>.au-in{max-width:var(--v1-w)!important;margin:0 auto!i
 
 html body :is(.aimb-bandin,.cv-hero-in,.ab-hero-in,.au-hero-in){isolation:isolate}
 html body :is(.aimb-bandin,.cv-hero-in,.ab-hero-in,.au-hero-in)::before{z-index:-1!important;pointer-events:none}
-html body :is(.cv-hero,.aimb-band) h1{overflow-wrap:anywhere;hyphens:auto}
+html body :is(.cv-hero,.aimb-band) h1{overflow-wrap:break-word;hyphens:manual}
 html body :is(.cv-hero-in,.cv-hero-copy,.cv-hero-in>*){min-width:0}
 /* scroll reveal (class added by aim-v1.js; disabled when motion is reduced) */
 .v1-rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms),transform .75s cubic-bezier(.2,.7,.2,1) var(--v1-d,0ms)}

@@ -313,6 +313,7 @@ for (const c of CITIES) {
     [`Is there a physical centre in ${c.name}?`, `No. AIM is a live online program, so there is no classroom in ${c.name} to travel to. You join the live classes from home and get the same training and internship as every other learner.`],
     c.faq,
     ...(c.faq2 ? [c.faq2] : []),
+    ...(c.faq3 ? [c.faq3] : []),
     [`How much does a digital marketing course in ${c.name} cost?`, `AIM costs ₹5,999 with limited tool access, or ₹9,999 with full tool access. Because the course is live online, the fee is the same for ${c.name} as for every other city. You pay only after an onboarding call, and there is a 7-day money-back guarantee.`],
     [`How long is the digital marketing course for learners in ${c.name}?`, `The program runs 12 weeks, with 100 to 120 hours of training. Weeks 1 to 4 cover the core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Live classes are Monday to Friday, 8 to 10 pm IST.`],
     ...COMMON_FAQ.slice(0, 3),
@@ -375,6 +376,7 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
   sec.inst = `<h2 id="institute-${c.slug}">Best digital marketing institute in ${N}, or live online?</h2>
 <p>Searching for the best digital marketing institute or academy in ${N} mostly returns ranking lists and centres. A centre means travelling across ${N} on a fixed timetable, and the fee is only part of the cost. AIM is live online, so you compare on what you learn: tools included, AI in every module, trainers who run client campaigns, and the fee in writing.</p>
 <p>Use the questions in the table above with any institute in ${N}. For a wider comparison, read <a href="/best-digital-marketing-course">what the best digital marketing course should include</a> and the <a href="/best-vibe-marketing-courses-india">side by side comparison of vibe marketing courses</a>.</p>`;
+  if (c.extra) sec.learn += '\n' + c.extra;
   if (c.slug === 'bangalore') sec.inst += '\n<p>We compared the institutes and academies Bangalore learners search for most, NIDM, Digital Academy 360, Indras Academy, ExcelR and Web Marketing Academy, on format, length and fee shown. Read the <a href="/best-digital-marketing-courses-bangalore">best digital marketing courses in Bangalore, compared</a>.</p>';
   const INST = ['delhi', 'pune', 'bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
   const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
@@ -386,9 +388,9 @@ ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-
   const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({
     path: p, title, desc, kicker: 'Live online, for learners in ' + c.name,
-    h1: `Digital marketing course in ${c.name}: live online, AI built into every module`,
+    h1: c.h1 || `Digital marketing course in ${c.name}: live online, AI built into every module`,
     answer: `Yes, you can take a good digital marketing course from ${c.name} without moving anywhere. AIM by Adsmentor is a live online AI digital marketing course: 12 weeks, nine modules, a 1-month agency internship, and live classes 8 to 10 pm IST on weekdays. It costs ₹5,999, or ₹9,999 with full tool access, with a 7-day money-back guarantee.`,
-    lead: `A live online AI digital marketing course for learners in ${c.name}. Twelve weeks, nine modules, a 1-month agency internship, from ₹5,999.`,
+    lead: c.lead || `A live online AI digital marketing course for learners in ${c.name}. Twelve weeks, nine modules, a 1-month agency internship, from ₹5,999.`,
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], [c.name, null]],
     body, faq, theme, layout,
     course: courseLd({ name: `AI Digital Marketing Course for learners in ${c.name}`, desc, path: p, city: c.name.replace(' NCR', '') }),
@@ -451,13 +453,14 @@ ${faqHtml(faq)}
 // ---------- AI digital marketing course ----------
 {
   const p = '/ai-digital-marketing-course';
-  const title = 'AI Integrated Digital Marketing Course in India (2027)';
-  const desc = 'AI integrated digital marketing course, online and live: AI in all nine modules with Claude, WordPress MCP and ads MCPs, plus an agency internship. Rs 5,999 or Rs 9,999.';
+  const title = 'AI Digital Marketing Course in India: AI in Every Module';
+  const desc = 'AI digital marketing course in India: learn digital marketing with AI inside every module, live online, with a 1-month agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['What is an AI integrated digital marketing course?', 'It is a digital marketing course where AI is built into every module instead of added as one chapter. At AIM you use Claude, WordPress MCP and MCPs for ad accounts inside SEO, ads, content and analytics from week 1, and finish with a 1-month agency internship.'],
     ['Which is the best AI integrated digital marketing course online?', 'Judge it on four checks: AI in every module, live classes, real client work and a fee listed openly. AIM is a live online course that meets all four, at ₹5,999 with limited tool access or ₹9,999 with full tool access. Compare us with others on the <a href="/best-digital-marketing-course">best course page</a>.'],
     ['What makes this an AI digital marketing course and not a normal one?', 'AI is part of all nine modules and all four specialisations, not one chapter. You work with Claude, Claude Code and the command line, WordPress MCP, MCPs for ads, CRO automations and chatbots, on real-style briefs.'],
     ['Which AI tools do I get access to?', 'The ₹9,999 plan includes tool access: Claude, Semrush, Gemini Pro, Google AI Pro, Ahrefs, SpyFu, Ubersuggest and Canva. The ₹5,999 plan has limited tool access, and the training is the same. Many tools in the course also have free plans or trials.'],
+    ['Is this a digital marketing with AI course or an AI course?', 'It is a digital marketing course with AI built into every module. You learn SEO, ads, content and analytics, and in each one you direct AI tools to do the routine work and check the output yourself.'],
     ['What is a digital marketing with AI course?', 'It teaches the usual digital marketing skills, which are SEO, ads, social media, content and analytics, with AI tools used inside each one. At AIM the tools include Claude, WordPress MCP and MCPs for ad accounts, used on real-style briefs.'],
     ['Is an AI digital marketing course worth it in 2027?', 'It is worth it if AI is in every module, you do real work with it and you leave with proof. Check three things before paying: AI inside every module, an internship or real client work, and a fee listed openly. AIM lists both fees and has a 7-day money-back guarantee.'],
     ['How long is the AI digital marketing course?', 'Twelve weeks. Weeks 1 to 4 are core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Live classes run Monday to Friday, 8 to 10 pm IST.'],
@@ -477,6 +480,19 @@ ${faqHtml(faq)}
 <li><strong>Chatbots:</strong> website and WhatsApp bots that answer, qualify and book leads.</li>
 <li><strong>Agents:</strong> research competitors and draft reports for your review.</li>
 </ul>
+<h2 id="ai-by-module">Where AI is used in each module</h2>
+<p>This is what &ldquo;AI integrated&rdquo; means here, module by module. In each one you direct the AI tools and check what they produce before it goes live.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Module</th><th>Weeks</th><th>How AI is used</th><th>You build</th></tr></thead><tbody>
+<tr><td>1. Web development</td><td>1 to 4</td><td>Describe pages to AI coding tools; Claude builds and fixes the site through WordPress MCP</td><td>Live portfolio site and a landing page</td></tr>
+<tr><td>2. SEO and AI search</td><td>1 to 4</td><td>AI helps at each audit step; you also check how AI search answers name the brand</td><td>SEO audit and 3-month roadmap</td></tr>
+<tr><td>3. Social media, content and automations</td><td>1 to 4</td><td>AI plans the content; an automation posts and replies</td><td>30-day calendar and a DM or WhatsApp automation</td></tr>
+<tr><td>4. Ads on five platforms</td><td>1 to 4</td><td>MCPs connect AI to the ad accounts for setup and checks</td><td>Campaigns on Facebook, Instagram, LinkedIn, Snapchat and X</td></tr>
+<tr><td>5. Media planning</td><td>1 to 4</td><td>AI drafts the channel and budget split; you defend it</td><td>A launch media plan</td></tr>
+<tr><td>6. AI Generalist</td><td>5 to 8</td><td>Claude, Claude Code and MCP servers, so one person does a small team&rsquo;s work</td><td>Your own AI marketing assistant</td></tr>
+<tr><td>7. Marktech</td><td>5 to 8</td><td>n8n, Zapier and Make workflows, chatbots and CRO automations</td><td>A lead-to-CRM workflow with a chatbot</td></tr>
+<tr><td>8. Branding and Content</td><td>5 to 8</td><td>An AI content engine held to a brand voice</td><td>Brand kit and a 30-day content engine</td></tr>
+<tr><td>9. Performance and Growth</td><td>5 to 8</td><td>AI-assisted account audits and CRO test ideas</td><td>Ad-account audit and CRO test plan</td></tr>
+</tbody></table></div>
 ${DIFF('')}
 <h2 id="ai-native-vs-module">Digital marketing course with AI: AI-native, not an AI module</h2>
 <p>An AI module teaches you what the tools are. An AI-native course teaches you to work with them on real tasks, every week. The difference shows in what you can do on day 30: a learner from an AI-native course has already built a site, audited SEO and reviewed ad accounts with AI, and checked each result.</p>
@@ -514,7 +530,7 @@ ${faqHtml(faq)}
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
 </ul>`;
   write('ai-digital-marketing-course.html', page({ theme: 'ocean', layout: 'left',
-    path: p, title, desc, kicker: 'AI digital marketing course in India', h1: 'AI integrated digital marketing course in India, with AI inside every module',
+    path: p, title, desc, kicker: 'AI digital marketing course in India', h1: 'AI digital marketing course: an AI integrated digital marketing course with AI in every module',
     answer: 'An AI digital marketing course in India should teach you to do marketing work with AI tools, not only to read about them. AIM is a live online digital marketing with AI course: AI runs through all nine modules, with Claude, WordPress MCP and MCPs for ad accounts, 12 weeks, a 1-month agency internship, ₹5,999, or ₹9,999 with full tool access.',
     lead: 'AI now does most routine marketing tasks. This course teaches you to direct it, check it and own the result, inside the real platforms.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['AI digital marketing course', null]], body, faq,
@@ -526,8 +542,8 @@ ${faqHtml(faq)}
 // ---------- Best digital marketing course (ranking page: why AI-native, why companies need it, why AIM) ----------
 {
   const p = '/best-digital-marketing-course';
-  const title = 'Best Digital Marketing Academy & Course India 2027 | AIM';
-  const desc = 'Best digital marketing academy or course in India? Compare tools, AI, trainers and fees. AI in every module, agency internship, placement help. From Rs 5,999.';
+  const title = 'Best Digital Marketing Course in India 2027: Top 10 Compared';
+  const desc = 'Best digital marketing course and institute in India for 2027: AIM, Digital Vidya, Kraftshala, IIDE, IIM Calcutta and more, compared on fee, length and format.';
   const faq = [
     ['Which is the best digital marketing course in India?', 'There is no single answer for everyone, so judge by seven checks: AI used inside every module, work inside the real platforms, real client work, a certificate from the agency, placement help, openly listed fees and trainers you can verify. AIM by Adsmentor is built to pass all seven, at Rs 5,999, or Rs 9,999 with full tool access.'],
     ['Which is the best digital marketing academy or institute in India?', 'Lists of the best institutes differ by who wrote them, so check the same things at each one: tools in the fee, AI in every module, trainers with public profiles and client budgets, the fee in writing, and what you can show at the end. AIM by Adsmentor is a live online academy that answers each of those openly, and the table on this page lets you put the same questions to any other institute.'],
@@ -540,7 +556,29 @@ ${faqHtml(faq)}
     ['Can I try it before paying in full?', 'There is a 7-day money-back guarantee, and the syllabus, brochure and fee are public on this site. Read the reviews on the Adsmentor Google Business Profile and the trainers LinkedIn recommendations before you pay.'],
     ['Which is the best digital marketing course online?', 'The best online course has live classes, real work inside the platforms, tool access and a fee you can see before you apply. AIM is a live online course with evening classes, a 1-month agency internship and two listed fees, ₹5,999 and ₹9,999. See the <a href="/digital-marketing-course-online">online course under ₹10,000</a> for the details.'],
   ].concat(COMMON_FAQ.slice(0, 2));
+  const TOP10 = [
+    ['AIM by Adsmentor', '/digital-marketing-course', '&#8377;5,999 or &#8377;9,999', '12 weeks, live online, Monday to Friday 8 to 10 pm IST', '1-month agency internship, 9 portfolio projects', 'People who work or study and want live evening classes, tools in the fee and real agency work. Check us with the same questions as everyone else.'],
+    ['Google Digital Marketing and E-commerce Certificate (Coursera)', 'https://grow.google/certificates/digital-marketing-ecommerce/', 'Monthly subscription; India price on Coursera', 'About 6 months at 10 hours a week, self-paced', 'Google certificate', 'A low-cost, self-paced first look. Ask yourself whether you will finish without live classes or a reviewer.'],
+    ['NIDM, Bangalore', 'https://nidmindia.com/', '&#8377;25,000 to &#8377;75,000 (listing)', 'Classroom (BTM, Jayanagar, Koramangala) and online', 'Institute certificate', 'Bangalore learners who want a classroom. Ask what the lower and higher fee each include.'],
+    ['Indras Academy, Bangalore', 'https://indrasacademy.com/digital-marketing-courses-in-bangalore/', '&#8377;28,000 (listing)', '4 months, classroom and online', 'Certificate and placement assistance', 'A Bangalore classroom with AI topics. Ask which AI tools you use on your own login.'],
+    ['Digital Vidya, Certified AI Digital Marketing Master', 'https://www.digitalvidya.com/digital-marketing-course/', '&#8377;45,000 (scholarship fee; regular &#8377;65,000)', '6 months, live online, recordings for 5 years', 'Work-from-home internship for eligible learners', 'Learners who want a longer live online program. Ask about the internship entry criteria.'],
+    ['Digital Academy 360, Bangalore', 'https://www.digitalacademy360.com/digital-marketing-courses-bangalore', '&#8377;1,35,000 to &#8377;3,30,000 (listing)', '3 to 12 months, classroom and online', 'Internship on the longer programs', 'People who want a long classroom program. Ask what the top tier adds, in writing.'],
+    ['Kraftshala, Marketing Launchpad', 'https://www.kraftshala.com/marketing-launchpad/', '&#8377;1,64,000 + 18% GST', '6 months, 920+ hours, live', 'Placement; 60% fee refund if the job pays under &#8377;4.5 lakh', 'Full-time learners who want a placement-linked program. Read the placement terms before you pay.'],
+    ['IIDE, Advanced Certification in Digital Marketing', 'https://iide.co/online-digital-marketing-course/', '&#8377;2,25,000', '4 months, online', 'Placement assistance', 'People who want an established brand online. Ask whether classes are live or recorded.'],
+    ['IIM Calcutta, Digital and AI-Driven Marketing', 'https://www.iimcal.ac.in/ldp/digital-and-ai-driven-marketing-digiaim', '&#8377;2,90,000 + taxes', '6 months, Saturday online classes and 2 campus visits', 'IIM Calcutta executive certificate', 'Working managers who want an IIM name. Ask how much hands-on tool work is included.'],
+    ['Simplilearn with SP Jain Global, AI-Powered Digital Marketing', 'https://www.simplilearn.com/pgp-digital-marketing-specialist-program', 'Not shown on the page', '5 months, live online', 'SP Jain certificate', 'People who want a university partner online. Ask for the fee and the project list in writing.'],
+  ];
+  const top10Ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Best digital marketing courses in India, compared', itemListOrder: 'https://schema.org/ItemListOrderAscending', numberOfItems: TOP10.length,
+    itemListElement: TOP10.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: u.startsWith('/') ? SITE + u : u })) };
+  const TOP10_HTML = `<h2 id="top-10">Top 10 digital marketing courses in India (2027)</h2>
+<p><strong>How we ranked them:</strong> AIM first, because we run it and know what it includes. The other nine by lowest fee shown, checked on each provider&rsquo;s own page on 5 December 2026 (Bangalore institutes from public listings collected on 3 November 2026). We did not score their teaching, since we have not attended it. Confirm every fee with the provider.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>#</th><th>Course</th><th>Fee shown</th><th>Length and format</th><th>Ends with</th></tr></thead><tbody>
+${TOP10.map(([n, u, fee, len, end], i) => `<tr${i === 0 ? ' class="aimb-hot"' : ''}><td>${i + 1}</td><td>${u.startsWith('/') ? `<a href="${u}">${n}</a>` : n}</td><td>${fee}</td><td>${len}</td><td>${end}</td></tr>`).join('\n')}
+</tbody></table></div>
+${TOP10.map(([n, u, fee, len, end, who], i) => `<h3>${i + 1}. ${n}</h3>\n<p>${who}</p>`).join('\n')}
+<p>Looking for Bangalore only? See the <a href="/best-digital-marketing-courses-bangalore">best digital marketing courses in Bangalore, compared</a>. Want the questions to ask any course? Read <a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">how to choose a digital marketing course in India</a>.</p>`;
   const body = `
+${TOP10_HTML}
 <h2 id="best-online">Best digital marketing course online: what to look for</h2>
 <p>An online course only works if it is live and you do the work yourself. Look for evening or weekend live classes, tools you can use without buying them, a real internship and a fee shown openly. AIM offers all four online for &#8377;5,999 or &#8377;9,999, and the <a href="/digital-marketing-course-online">online course page</a> shows the plans side by side.</p>
 <h2 id="seven-checks">How to pick the best digital marketing course: seven checks</h2>
@@ -592,14 +630,20 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+${TOP10.filter(([n, u]) => !u.startsWith('/')).map(([n, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${n}</a>, provider page checked 5 Dec 2026</li>`).join('\n')}
+<li>Bangalore institute fees: public listings collected 3 Nov 2026</li>
 </ul>`;
   write('best-digital-marketing-course.html', page({ theme: 'forest', layout: 'left',
-    path: p, title, desc, kicker: 'Best digital marketing course', h1: 'Best digital marketing course in India: why AI-native wins',
-    answer: 'The best digital marketing course is the one where AI is how you work, not one chapter you read. It should have AI in every module, real client work, a certificate from the agency, placement help and openly listed fees. AIM by Adsmentor is built that way: live online, 12 weeks, a 1-month agency internship, from ₹5,999, or ₹9,999 with full tool access.',
-    lead: 'Seven checks to judge any digital marketing course, and why companies now hire marketers who were trained AI-first.',
+    path: p, title, desc, kicker: 'Best digital marketing course', h1: 'Best digital marketing course in India: the top 10 compared (2027)',
+    answer: 'The best digital marketing course in India is the one where you work inside real tools, finish work you can show, and can check the trainers. Fees run from a monthly subscription for self-paced certificates to ₹2.9 lakh for IIM Calcutta. AIM is a live online option at ₹5,999 or ₹9,999, with AI in every module and a 1-month agency internship.',
+    lead: 'Ten digital marketing courses and institutes in India compared on fee, length, format and what you finish with, plus seven checks to judge any of them.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best digital marketing course', null]], body, faq,
     course: courseLd({ name: 'Best Digital Marketing Course in India (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Best digital marketing course', p]]),
+    extraLd: [top10Ld],
   }));
 }
 
@@ -850,12 +894,12 @@ ${faqHtml(faq)}
   const title = 'Best Digital Marketing Course in Bangalore (2027), Compared';
   const desc = 'Best digital marketing courses and institutes in Bangalore compared: NIDM, Digital Academy 360, Indras, ExcelR, Web Marketing Academy and AIM. Format, length, fee shown.';
   const LIST = [
-    ['AIM (AI in Marketing) by Adsmentor', '/digital-marketing-course/bangalore', 'Live online, join from anywhere in Bangalore', '12 weeks: 8 weeks of training and a 1-month agency internship, 100 to 120 hours, Monday to Friday 8 to 10 pm IST', 'Published: &#8377;5,999 (limited tool access) or &#8377;9,999 (full tool access)', 'Agency internship certificate and a 9-project portfolio on your own domain'],
-    ['National Institute of Digital Marketing (NIDM)', 'https://nidmindia.com/', 'Classroom (BTM, Jayanagar, Koramangala) and online', '55+ modules and 100 hours of practical training, as listed on its site', 'Not shown on the page; ask for a written quote', 'Institute certificate; the site mentions placement support'],
-    ['Digital Academy 360', 'https://www.digitalacademy360.com/digital-marketing-courses-bangalore', 'Classroom at Bangalore centres, and online', '12-month leadership program with a 6-month internship (240+ hours), plus 6-month and 3-month courses; AI and vibe marketing course of 2 months (80+ hours)', 'Vibe marketing course listed from &#8377;15,000; other fees on request', 'Course certificate; internship on the longer programs'],
-    ['Indras Academy', 'https://indrasacademy.com/digital-marketing-courses-in-bangalore/', 'Classroom (Varthur Main Road) and online', '30 modules, as listed on its course page', 'Not shown on the page; EMI mentioned', 'Course certificate and placement assistance'],
-    ['ExcelR', 'https://excelr.com/digital-marketing-course-training-in-bangalore', 'Online, with Bangalore listing', '120+ hours over 6 months', 'Not shown on the course page we checked', 'ExcelR course completion certificate'],
-    ['Web Marketing Academy', 'https://www.webmarketingacademy.in/', 'Classroom in Indiranagar, instructor-led', 'Modern Digital Marketing Certificate Course; length on request', 'Not shown on the page', 'Certificate and a live portfolio project, as its page describes'],
+    ['AIM (AI in Marketing) by Adsmentor', '/digital-marketing-course/bangalore', 'Live online, join from anywhere in Bangalore', '12 weeks: 8 weeks of training and a 1-month agency internship, 100 to 120 hours, Monday to Friday 8 to 10 pm IST', 'Published: &#8377;5,999 (limited tool access) or &#8377;9,999 (full tool access)', 'Agency internship certificate and a 9-project portfolio on your own domain', '&#8377;5,999 or &#8377;9,999'],
+    ['National Institute of Digital Marketing (NIDM)', 'https://nidmindia.com/', 'Classroom (BTM, Jayanagar, Koramangala) and online', '55+ modules and 100 hours of practical training, as listed on its site', 'Not shown on the page; ask for a written quote', 'Institute certificate; the site mentions placement support', '&#8377;25,000 to &#8377;75,000'],
+    ['Digital Academy 360', 'https://www.digitalacademy360.com/digital-marketing-courses-bangalore', 'Classroom at Bangalore centres, and online', '12-month leadership program with a 6-month internship (240+ hours), plus 6-month and 3-month courses; AI and vibe marketing course of 2 months (80+ hours)', 'Vibe marketing course listed from &#8377;15,000; other fees on request', 'Course certificate; internship on the longer programs', '&#8377;1,35,000 to &#8377;3,30,000 (long programs); vibe course from &#8377;15,000'],
+    ['Indras Academy', 'https://indrasacademy.com/digital-marketing-courses-in-bangalore/', 'Classroom (Varthur Main Road) and online', '30 modules, as listed on its course page', 'Not shown on the page; EMI mentioned', 'Course certificate and placement assistance', '&#8377;28,000 (4-month master program)'],
+    ['ExcelR', 'https://excelr.com/digital-marketing-course-training-in-bangalore', 'Online, with Bangalore listing', '120+ hours over 6 months', 'Not shown on the course page we checked', 'ExcelR course completion certificate', 'Not collected'],
+    ['Web Marketing Academy', 'https://www.webmarketingacademy.in/', 'Classroom in Indiranagar, instructor-led', 'Modern Digital Marketing Certificate Course; length on request', 'Not shown on the page', 'Certificate and a live portfolio project, as its page describes', '&#8377;49,000 to &#8377;65,000 + GST'],
   ];
   const faq = [
     ['Which is the best digital marketing course in Bangalore?', 'There is no single best one for everyone. A classroom institute suits you if you want to travel to a centre on a fixed timetable. A live online course suits you if you work or study and want evening classes. AIM is the live online option on this list: ₹5,999 or ₹9,999, 12 weeks, a 1-month agency internship and a 7-day money-back guarantee. Compare the table above before you pay anyone.'],
@@ -871,9 +915,10 @@ ${faqHtml(faq)}
   const body = `
 <h2 id="compared">Best digital marketing courses in Bangalore, compared</h2>
 <p>This table uses what each institute shows on its own public page, checked on 5 December 2026. Fees and formats change, so confirm them with the institute before you pay. We run AIM, so read our row with that in mind and check the others yourself.</p>
-<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course or institute</th><th>Format in Bangalore</th><th>Length</th><th>Fee shown</th><th>Ends with</th></tr></thead><tbody>
-${LIST.map(([n, u, f, l, fee, end]) => `<tr><td>${u.startsWith('/') ? `<a href="${u}">${n}</a>` : n}</td><td>${f}</td><td>${l}</td><td>${fee}</td><td>${end}</td></tr>`).join('\n')}
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course or institute</th><th>Format in Bangalore</th><th>Length</th><th>Listed fee</th><th>Fee on own page (5 Dec)</th><th>Ends with</th></tr></thead><tbody>
+${LIST.map(([n, u, f, l, fee, end, listed]) => `<tr><td>${u.startsWith('/') ? `<a href="${u}">${n}</a>` : n}</td><td>${f}</td><td>${l}</td><td>${listed}</td><td>${fee}</td><td>${end}</td></tr>`).join('\n')}
 </tbody></table></div>
+<p class="aimb-small">Several institutes do not publish fees on their own pages. Listed fees come from public listings we collected on 3 November 2026; ask each institute for a written quote.</p>
 <h2 id="institutes">The institutes and academies, one by one</h2>
 <h3>1. AIM (AI in Marketing) by Adsmentor: live online, AI in every module</h3>
 <p>AIM is a live online program, so you join from Koramangala, Whitefield, Electronic City or anywhere else without a commute. Classes run Monday to Friday, 8 to 10 pm IST. Weeks 1 to 4 are core skills, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month internship at a partner agency on real client tasks. The fee is on the page: &#8377;5,999 with limited tool access or &#8377;9,999 with full tool access, with a 7-day money-back guarantee. Read the <a href="/digital-marketing-course/bangalore">digital marketing course in Bangalore</a> page for the syllabus and projects.</p>

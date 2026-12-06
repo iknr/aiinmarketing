@@ -453,7 +453,7 @@ ${faqHtml(faq)}
 // ---------- AI digital marketing course ----------
 {
   const p = '/ai-digital-marketing-course';
-  const title = 'AI Digital Marketing Course in India: AI in Every Module';
+  const title = 'AI Integrated Digital Marketing Course in India | AIM';
   const desc = 'AI digital marketing course in India: learn digital marketing with AI inside every module, live online, with a 1-month agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['What is an AI integrated digital marketing course?', 'It is a digital marketing course where AI is built into every module instead of added as one chapter. At AIM you use Claude, WordPress MCP and MCPs for ad accounts inside SEO, ads, content and analytics from week 1, and finish with a 1-month agency internship.'],
@@ -716,8 +716,6 @@ ${TOP10.filter(([n, u]) => !u.startsWith('/')).map(([n, u]) => `<li><a href="${u
 <li>Your own AI marketing assistant, and a lead-to-CRM workflow with a chatbot.</li>
 <li>A brand kit, and an ad-account audit with a CRO test plan.</li>
 </ul>
-<h2 id="vibe-bangalore">Vibe marketing course in Bangalore, Chennai and other cities</h2>
-<p>AIM has no classroom, so the vibe marketing course is the same whether you join from Bangalore, Chennai, Hyderabad or a smaller town: live classes Monday to Friday, 8 to 10 pm IST, the same tools and the same 1-month agency internship. Bangalore learners often compare it with centre-based programs; our <a href="/best-digital-marketing-courses-bangalore">comparison of the best digital marketing courses in Bangalore</a> lists them side by side, including vibe marketing options.</p>
 <h2 id="who-for">Who it suits</h2>
 <p>Freelancers who want to deliver more client work alone, people who want to work in or start an agency, and job seekers who need proof of real work. You do not need to code, and you start from zero. Learners join live from any city, including <a href="/digital-marketing-course/delhi">Delhi NCR</a>, <a href="/digital-marketing-course/mumbai">Mumbai</a>, <a href="/digital-marketing-course/bangalore">Bangalore</a>, <a href="/digital-marketing-course/hyderabad">Hyderabad</a>, <a href="/digital-marketing-course/pune">Pune</a>, <a href="/digital-marketing-course/chennai">Chennai</a>, <a href="/digital-marketing-course/jaipur">Jaipur</a> and <a href="/digital-marketing-course/kochi">Kochi</a>.</p>
 ${DIFF('')}
@@ -734,7 +732,7 @@ ${PLAN}
 </ul>
 <p>Together they have managed &#8377;19 Cr+ in media spend. Check every profile yourself before you pay.</p>
 <h2 id="cities">Vibe marketing course in Bangalore, Chennai, Hyderabad and other cities</h2>
-<p>Many people look for a vibe marketing course in their own city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 8 to 10 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city.</p>
+<p>Many people look for a vibe marketing course in their own city, so here is how it works where you live. AIM has no centre to travel to. Every class is live online from 8 to 10 pm IST, which suits people who already work a day job in a tech city and students in smaller towns alike. The fee, syllabus, internship and trainers are the same in every city. Bangalore learners often compare it with centre-based programs; our <a href="/best-digital-marketing-courses-bangalore">comparison of the best digital marketing courses in Bangalore</a> lists them side by side, including vibe marketing options.</p>
 <div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>City</th><th>How you join</th><th>Local page</th></tr></thead><tbody>
 <tr><td>Bangalore</td><td>Live online after work, no commute across the city</td><td><a href="/digital-marketing-course/bangalore">Course in Bangalore</a></td></tr>
 <tr><td>Chennai</td><td>Live online in the evening, weekend project reviews</td><td><a href="/digital-marketing-course/chennai">Course in Chennai</a></td></tr>

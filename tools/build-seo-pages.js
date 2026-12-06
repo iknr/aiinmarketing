@@ -471,7 +471,7 @@ ${faqHtml(faq)}
   ].concat(COMMON_FAQ.slice(1, 3));
   const body = `
 <h2 id="ai-in-every-module">AI integrated digital marketing course: AI in every module, not one chapter</h2>
-<p>Many courses add one AI chapter near the end. Here AI runs through all nine modules, so you never learn a habit you will have to unlearn. In week 1 you are already working inside the tools.</p>
+<p>Many courses add one AI chapter near the end. Here AI runs through all nine modules, so you never learn a habit you will have to unlearn. In week 1 you are already working inside the tools. To test any course the same way, use our guide to the <a href="/blogs/best-ai-integrated-digital-marketing-course-india-2027">best AI integrated digital marketing course in India</a>.</p>
 <ul>
 <li><strong>WordPress MCP:</strong> connect Claude to a live WordPress site and direct it to build pages and fix issues. You stay the editor.</li>
 <li><strong>Claude and Claude Code:</strong> audits, reports and content batches in the command line that used to take whole days.</li>

@@ -306,11 +306,16 @@ for (const c of CITIES) {
   let title = `Digital Marketing Course in ${c.name} (Live Online, AI) | AIM`;
   if (title.length > 60) title = `Digital Marketing Course in ${c.name} | AIM`;
   if (c.title) title = c.title;
+  // focus keyword: best digital marketing course in <city> (Bangalore keeps its own dedicated comparison page)
+  const BEST = c.slug !== 'bangalore';
+  if (BEST) { title = `Best Digital Marketing Course in ${c.name} | AIM`; if (title.length > 60) title = `Best Digital Marketing Course in ${c.name}`; }
   let desc = `Live online AI digital marketing course for learners in ${c.name}. Agency internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
   if (desc.length > 160) desc = `Live online AI digital marketing course for ${c.name}. Internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
   if (c.desc) desc = c.desc.replace('agency internship, Rs 5,999 or Rs 9,999 with full tool access.', 'internship certificate, 6-month mentor support, from Rs 5,999.');
+  if (BEST) { desc = `Best digital marketing course in ${c.name}? Five checks to run, and how AIM compares: live online, 12 weeks, agency internship, from Rs 5,999.`; if (desc.length > 160) desc = `Best digital marketing course in ${c.name}? Five checks to run. AIM is live online, 12 weeks, agency internship, from Rs 5,999.`; }
   const faq = [
     [`Is there a physical centre in ${c.name}?`, `No. AIM is a live online program, so there is no classroom in ${c.name} to travel to. You join the live classes from home and get the same training and internship as every other learner.`],
+    ...(BEST ? [[`Which is the best digital marketing course in ${c.name}?`, `The best course is the one that fits what you need and shows its terms in writing. Check whether classes are live, which tools are included and on whose login, whether you work on real campaigns, who runs the internship and what the full fee and refund rule are. AIM is live online for learners in ${c.name}: 12 weeks, a 1-month agency internship, ₹5,999 or ₹9,999 with full tool access, and a 7-day money-back guarantee. We do not rank ourselves first; compare us with the institutes you are considering.`]] : []),
     c.faq,
     ...(c.faq2 ? [c.faq2] : []),
     ...(c.faq3 ? [c.faq3] : []),
@@ -376,10 +381,20 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
   sec.inst = `<h2 id="institute-${c.slug}">Best digital marketing institute in ${N}, or live online?</h2>
 <p>Searching for the best digital marketing institute or academy in ${N} mostly returns ranking lists and centres. A centre means travelling across ${N} on a fixed timetable, and the fee is only part of the cost. AIM is live online, so you compare on what you learn: tools included, AI in every module, trainers who run client campaigns, and the fee in writing.</p>
 <p>Use the questions in the table above with any institute in ${N}. For a wider comparison, read <a href="/best-digital-marketing-course">what the best digital marketing course should include</a> and the <a href="/best-vibe-marketing-courses-india">side by side comparison of vibe marketing courses</a>.</p>`;
+  sec.best = `<h2 id="best-in-${c.slug}">How to choose the best digital marketing course in ${N}</h2>
+<p>The best digital marketing course in ${N} is the one that gives you live practice, tools you can use, and a fee in writing before you pay. Ask every institute these five questions, and expect clear answers.</p>
+<ul>
+<li>Are the classes live, or recorded videos?</li>
+<li>Which tools are included in the fee, and are they on your own login?</li>
+<li>Will you work on real campaigns, or only mock briefs?</li>
+<li>Is the internship with a real agency, and what do you get at the end?</li>
+<li>What is the full fee, and what is the refund rule?</li>
+</ul>
+<p>AIM answers all five for learners in ${N}: live classes Monday to Friday, 8 to 10 pm IST; two plans (&#8377;5,999 with limited tool access, &#8377;9,999 with full tool access); live projects; a 1-month agency internship; and a 7-day money-back guarantee. No course can promise a job, and we do not. For a wider comparison, read the <a href="/best-digital-marketing-course">top 10 digital marketing courses in India, compared</a>.</p>`;
   if (c.extra) sec.learn += '\n' + c.extra;
   if (c.slug === 'bangalore') sec.inst += '\n<p>We compared the institutes and academies Bangalore learners search for most, NIDM, Digital Academy 360, Indras Academy, ExcelR and Web Marketing Academy, on format, length and fee shown. Read the <a href="/best-digital-marketing-courses-bangalore">best digital marketing courses in Bangalore, compared</a>.</p>';
   const INST = ['delhi', 'pune', 'bangalore', 'chennai', 'hyderabad', 'mumbai'].includes(c.slug);
-  const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']];
+  const orders = [['learn', 'work', 'projects', 'plan', 'diff', 'fee', 'faq', 'more'], ['work', 'learn', 'plan', 'diff', 'projects', 'faq', 'fee', 'more'], ['projects', 'work', 'learn', 'diff', 'fee', 'plan', 'faq', 'more']].map((o) => (BEST ? ['best', ...o] : o));
   const keralaBlock = c.hub ? `<h2 id="kerala-cities">Digital marketing course by city in Kerala</h2>
 <p>One live online program serves every Kerala city. Pick the page closest to where you live to see projects and context for your area.</p>
 <ul>
@@ -388,7 +403,7 @@ ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-
   const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({
     path: p, title, desc, kicker: 'Live online, for learners in ' + c.name,
-    h1: c.h1 || `Digital marketing course in ${c.name}: live online, AI built into every module`,
+    h1: BEST ? `Best digital marketing course in ${c.name}: what to check, and how AIM compares` : (c.h1 || `Digital marketing course in ${c.name}: live online, AI built into every module`),
     answer: `Yes, you can take a good digital marketing course from ${c.name} without moving anywhere. AIM by Adsmentor is a live online AI digital marketing course: 12 weeks, nine modules, a 1-month agency internship, and live classes 8 to 10 pm IST on weekdays. It costs ₹5,999, or ₹9,999 with full tool access, with a 7-day money-back guarantee.`,
     lead: c.lead || `A live online AI digital marketing course for learners in ${c.name}. Twelve weeks, nine modules, a 1-month agency internship, from ₹5,999.`,
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], [c.name, null]],

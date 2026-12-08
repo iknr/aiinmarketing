@@ -309,6 +309,7 @@ for (const c of CITIES) {
   // focus keyword: best digital marketing course in <city> (Bangalore keeps its own dedicated comparison page)
   const BEST = c.slug !== 'bangalore';
   if (BEST) { title = `Best Digital Marketing Course in ${c.name} | AIM`; if (title.length > 60) title = `Best Digital Marketing Course in ${c.name}`; }
+  if (c.bestTitle) title = c.bestTitle; // per-city title that matches how people search (e.g. "courses in kollam", "trivandrum")
   let desc = `Live online AI digital marketing course for learners in ${c.name}. Agency internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
   if (desc.length > 160) desc = `Live online AI digital marketing course for ${c.name}. Internship certificate, placement help, 6 months of mentor support. From Rs 5,999.`;
   if (c.desc) desc = c.desc.replace('agency internship, Rs 5,999 or Rs 9,999 with full tool access.', 'internship certificate, 6-month mentor support, from Rs 5,999.');

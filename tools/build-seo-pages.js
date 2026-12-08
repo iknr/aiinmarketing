@@ -469,7 +469,7 @@ ${faqHtml(faq)}
 // ---------- AI digital marketing course ----------
 {
   const p = '/ai-digital-marketing-course';
-  const title = 'AI Integrated Digital Marketing Course in India | AIM';
+  const title = 'AI Digital Marketing Course in India (AI Integrated) | AIM';
   const desc = 'AI digital marketing course in India: learn digital marketing with AI inside every module, live online, with a 1-month agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['What is an AI integrated digital marketing course?', 'It is a digital marketing course where AI is built into every module instead of added as one chapter. At AIM you use Claude, WordPress MCP and MCPs for ad accounts inside SEO, ads, content and analytics from week 1, and finish with a 1-month agency internship.'],
@@ -548,7 +548,7 @@ ${faqHtml(faq)}
   write('ai-digital-marketing-course.html', page({ theme: 'ocean', layout: 'left',
     path: p, title, desc, kicker: 'AI digital marketing course in India', h1: 'AI digital marketing course: an AI integrated digital marketing course with AI in every module',
     answer: 'An AI digital marketing course in India should teach you to do marketing work with AI tools, not only to read about them. AIM is a live online digital marketing with AI course: AI runs through all nine modules, with Claude, WordPress MCP and MCPs for ad accounts, 12 weeks, a 1-month agency internship, ₹5,999, or ₹9,999 with full tool access.',
-    lead: 'AI now does most routine marketing tasks. This course teaches you to direct it, check it and own the result, inside the real platforms.',
+    lead: 'AI now does most routine marketing tasks. This AI marketing course teaches you to direct it, check it and own the result, inside the real platforms.',
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['AI digital marketing course', null]], body, faq,
     course: courseLd({ name: 'AI Digital Marketing Course (AIM)', desc, path: p }),
     breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['AI digital marketing course', p]]),

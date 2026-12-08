@@ -138,7 +138,7 @@ const CITIES = [
     seo: 'a bilingual local SEO setup for a hospitality or healthcare business, with English and Malayalam service pages that do not copy each other',
     nearby: ['kochi', 'thiruvananthapuram', 'kozhikode', 'thrissur', 'kollam', 'kannur'],
     faq: ['Is the course taught in Malayalam?', 'Classes are taught in English. The AI-assisted content workflow works for Malayalam too, so you can apply what you learn to Malayalam content for local clients.'] },
-  { slug: 'thiruvananthapuram', name: 'Thiruvananthapuram', vol: null, state: 'Kerala', region: 'kerala',
+  { slug: 'thiruvananthapuram', name: 'Thiruvananthapuram', alias: 'Trivandrum', vol: null, state: 'Kerala', region: 'kerala',
     bestTitle: 'Digital Marketing Courses in Trivandrum: Fees, Online | AIM',
     faq2: ['Is this the same course for Trivandrum and Thiruvananthapuram?', 'Yes. Trivandrum and Thiruvananthapuram are the same city. Learners from anywhere in Trivandrum, including Technopark, Kazhakkoottam and Pattom, join the same live online classes, with the same fee of Rs 5,999 or Rs 9,999 and the same agency internship.'],
     industries: 'Thiruvananthapuram is the state capital, with government offices, a large base of education and research institutions, tourism and an IT presence around Technopark. Many small businesses here serve tourists and professionals, and there is steady demand for people who can run their online presence.',

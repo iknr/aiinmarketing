@@ -373,7 +373,7 @@ ${FEE_TABLE}`,
 <li><a href="/digital-marketing-course-with-internship">${['Digital marketing course with internship', 'Course with real projects and an agency internship', 'Digital marketing course with internship certificate'][v]}</a> and <a href="/digital-marketing-course-online">${['best online digital marketing course under &#8377;10,000', 'online digital marketing course under 10,000', 'digital marketing course online with tool access'][v]}</a></li>
 <li><a href="/best-digital-marketing-course">${['Best digital marketing course in India', 'Best digital marketing course online', 'Best digital marketing academy in India'][v]}</a>, <a href="/digital-marketing-course-with-real-projects">digital marketing course with real projects</a>, <a href="/digital-marketing-course-with-tool-access">digital marketing course with tool access</a>, <a href="/digital-marketing-course-under-10000">digital marketing course under 10k</a>, <a href="/digital-marketing-projects">digital marketing projects</a>, <a href="/digital-marketing-freelancing">freelancing with digital marketing</a> and <a href="/digital-marketing-resume">digital marketing resume</a></li>
 <li><a href="/about">About AIM and its trainers</a></li>
-${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name)}</a></li>`).join('\n')}
+${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? 'Digital marketing course in Kerala: all cities' : 'Digital marketing course in ' + esc(n.name) + (n.alias ? ' (' + esc(n.alias) + ')' : '')}</a></li>`).join('\n')}
 <li><a href="/blogs/best-digital-marketing-courses-india-2026-how-to-choose">How to choose the best digital marketing course in India</a></li>
 <li><a href="/blogs/digital-marketing-course-fees-india-2026">Digital marketing course fees in India</a></li>
 <li><a href="/blogs/vibe-marketing-course-india-what-you-learn">Vibe marketing buyer checklist</a></li>${kerala ? '\n<li><a href="/blogs/digital-marketing-course-kerala-what-to-look-for">Digital marketing course in Kerala: what to look for</a></li>' : ''}
@@ -399,7 +399,7 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
   const keralaBlock = c.hub ? `<h2 id="kerala-cities">Digital marketing course by city in Kerala</h2>
 <p>One live online program serves every Kerala city. Pick the page closest to where you live to see projects and context for your area.</p>
 <ul>
-${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-marketing-course/${x.slug}">Digital marketing course in ${esc(x.name)}</a></li>`).join('\n')}
+${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-marketing-course/${x.slug}">Digital marketing course in ${esc(x.name)}${x.alias ? ' (' + esc(x.alias) + ')' : ''}</a></li>`).join('\n')}
 </ul>` : (c.region === 'kerala' ? `<p class="aimb-small">Also in Kerala: <a href="/digital-marketing-course/kerala">digital marketing course in Kerala, all cities</a>.</p>` : '');
   const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({

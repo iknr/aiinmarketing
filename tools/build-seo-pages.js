@@ -541,7 +541,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
 <li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
 <li><a href="/digital-marketing-course-under-10000">Digital marketing course under &#8377;10,000</a></li>
-<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li>
+<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li>
 <li><a href="/blogs/agentic-ai-marketing-work-competitors-hand-to-agents">The marketing work competitors are handing to AI agents</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
 </ul>`;
@@ -1713,6 +1713,127 @@ ${faqHtml(faq)}
   }));
 }
 
+// ---------- Business owner page ----------
+{
+  const p = '/digital-marketing-course-for-business-owners';
+  const title = 'Digital Marketing Course for Business Owners | AIM';
+  const desc = 'A live online digital marketing course for business owners in India: run your own site, SEO, ads, content and lead follow-up with AI. 12 weeks, evening classes, from Rs 5,999.';
+  const faq = [
+    ['Is the AIM course meant for business owners?', 'AIM is built mainly for learners who want a marketing career or income, but the same nine modules teach the work a business owner needs: a website, SEO, content, ads on five platforms and automated follow-up. Owners can join the same live evening batch.'],
+    ['Will I learn to run ads myself?', 'Yes. Module 4 covers ads on Facebook, Instagram, LinkedIn, Snapchat and X, and the Rs 9,999 plan adds live ad experience on an agency or brand account with a real ad budget.'],
+    ['Do I need to be technical?', 'No. You build a WordPress site step by step, and AI tools such as Claude do much of the routine work. You check the output and decide.'],
+    ['How much time does it take?', '12 weeks and 100 to 120 hours of live online training, with classes from 8 to 10 pm. Ask the team on your onboarding call how the last four weeks, the agency internship, would work for you as an owner.'],
+    ['Can this replace my marketing agency?', 'It can help you brief, check and question an agency with confidence, and you can take over simple work such as content, a landing page or lead follow-up. A larger ad budget or a complex funnel still benefits from specialists.'],
+    ['What does it cost?', 'Rs 5,999 with limited tool access, or Rs 9,999 with full tool access. The training is the same. You pay on your onboarding call, after your questions are answered, and a 7-day money-back guarantee applies.'],
+    ['I run an agency. Is this useful for me?', 'Partly. The modules on AI search, WordPress MCP, ad account MCPs, CRO automations and chatbots show how work gets done faster, and the specialisations let you go deeper in one area. It is a learning program for one person, not a team management course.'],
+    ['Do I get certificates?', 'Yes. The agency that hosts the internship issues the certificate for the internship period.'],
+  ];
+  const body = `
+<h2 id="why">Why business owners learn marketing now</h2>
+<p>Most owners pay for marketing they cannot judge. A report arrives, the numbers go up or down, and it is hard to know whether the money worked. AI has also lowered the cost of the routine work: first drafts, landing pages, reports and follow-up messages. An owner who understands the basics can do more in house and ask better questions of an agency.</p>
+<h2 id="learn">What you can do after the course</h2>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Business need</th><th>AIM module</th><th>What you build</th></tr></thead><tbody>
+<tr><td>A site that brings enquiries</td><td>Module 1: WordPress, WordPress MCP and vibe coding</td><td>A live site on your own domain and hosting</td></tr>
+<tr><td>Be found on Google and in AI answers</td><td>Module 2: SEO and AI search</td><td>An SEO plan and fixes for your pages</td></tr>
+<tr><td>Steady content without a big team</td><td>Module 3: social media, content and automations</td><td>A content system and automated follow-up</td></tr>
+<tr><td>Paid leads</td><td>Module 4: ads on Facebook, Instagram, LinkedIn, Snapchat and X</td><td>Campaign setups and a test plan</td></tr>
+<tr><td>Know where the budget goes</td><td>Module 5: media planning</td><td>A media plan for a launch</td></tr>
+</tbody></table></div>
+<h2 id="fit">Is it right for you</h2>
+<ul>
+<li><strong>Good fit:</strong> you run a small or growing business, you are ready to spend evenings on it for 12 weeks and you want to understand the work, not only hire for it.</li>
+<li><strong>Weaker fit:</strong> you want someone else to run everything, you cannot spare evenings, or you need ads managed at a large monthly budget from day one. A specialist agency suits that better.</li>
+</ul>
+<h2 id="agency-owners">If you run an agency</h2>
+<p>AIM is a single learner program, not team training. It may still help if you want to learn the AI workflows your team keeps asking about: AI search, WordPress MCP, ad account MCPs, CRO automations and chatbots. Pick one of the four specialisations to go deeper: AI Generalist, Marktech, Branding and Content, or Performance and Growth. The agency track also covers how to join an agency team or run your own.</p>
+<h2 id="format">Format, fee and guarantee</h2>
+<ul>
+<li>12 weeks, 100 to 120 hours, live online, evening classes from 8 to 10 pm.</li>
+<li>Rs 5,999 (limited tool access) or Rs 9,999 (full tool access). The training is the same.</li>
+<li>Payment on your onboarding call, after your questions are answered.</li>
+<li>7-day money-back guarantee.</li>
+<li>1-on-1 doubt sessions in English, Hindi, Malayalam and Tamil, and six months of mentor support after the course.</li>
+</ul>
+<p>See the <a href="/digital-marketing-course-syllabus">full syllabus</a> and the <a href="/digital-marketing-course">program page</a>.</p>
+${DIFF('India')}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li>
+<li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
+<li><a href="/digital-marketing-course-under-10000">Digital marketing course under 10,000</a></li>
+<li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li>
+<li><a href="/digital-marketing-course-with-internship">Course with internship</a></li>
+</ul>`;
+  write('digital-marketing-course-for-business-owners.html', page({ theme: 'ocean', layout: 'card',
+    path: p, title, desc, kicker: 'For business owners', h1: 'Digital marketing course for business owners: run your own marketing with AI',
+    answer: 'The AIM digital marketing course is a 12-week live online program with evening classes from 8 to 10 pm. Business owners learn to build a site, handle SEO and content, run ads on five platforms and automate lead follow-up with AI. It costs Rs 5,999 or Rs 9,999 with full tool access, paid after your onboarding call, with a 7-day money-back guarantee.',
+    lead: 'What an owner can learn and run in house, who it fits, and what it costs.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['For business owners', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course for Business Owners (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['For business owners', p]]),
+  }));
+}
+
+// ---------- Working professionals page ----------
+{
+  const p = '/digital-marketing-course-for-working-professionals';
+  const title = 'Digital Marketing Course for Working Professionals | AIM';
+  const desc = 'A live online digital marketing course for working professionals in India: evening classes 8 to 10 pm, 12 weeks, AI in every module, from Rs 5,999. See who it suits.';
+  const faq = [
+    ['Can I do the AIM course while working a full-time job?', 'Classes are live online in the evening, 8 to 10 pm, for 12 weeks. Many people with jobs can attend. Ask on your onboarding call how the 1-month agency internship in weeks 9 to 12 would fit around your hours.'],
+    ['I am from a non marketing background. Can I switch?', 'Yes. You start from the basics with a WordPress site, SEO, content, ads and media planning, with AI in every module, and you finish with a live portfolio, a CV rewrite and 3 mock interviews.'],
+    ['What do I show an employer after the course?', 'A live portfolio site on your own domain, the projects you built in each module and an internship certificate from the agency that hosts it.'],
+    ['Is it worth it if I already do some marketing?', 'It can be if your gap is AI workflows, ads on several platforms or analytics. If you already run ads and SEO at depth, the four specialisations in weeks 5 to 8 are the part to look at.'],
+    ['Will I be able to catch up if I miss a class?', 'Ask the team on your onboarding call how missed sessions are handled for your batch, and get the answer before you pay. Payment is taken on that call, after your questions are answered.'],
+    ['What does it cost?', 'Rs 5,999 with limited tool access, or Rs 9,999 with full tool access and live ad experience on an agency or brand account. EMI instalment options are available and a 7-day money-back guarantee applies.'],
+    ['Can I get a better job after this?', 'The course gives you skills, a portfolio, a CV rewrite, 3 mock interviews and interview prep. No course can promise a job or a salary, so read how to judge claims in the guide on courses with placement.'],
+  ];
+  const body = `
+<h2 id="who">Who this course suits</h2>
+<ul>
+<li><strong>Career switchers</strong> moving into marketing from sales, operations, design, IT or teaching.</li>
+<li><strong>Marketers who want AI skills</strong> to work faster and show a new skill set.</li>
+<li><strong>Professionals with a side business</strong> or a plan to freelance after hours.</li>
+</ul>
+<h2 id="schedule">How it fits around a job</h2>
+<p>Classes run live online from 8 to 10 pm, so the day stays free for work. The program is 12 weeks with 100 to 120 hours of training. Weeks 1 to 4 cover five core modules, weeks 5 to 8 cover your chosen specialisation, and weeks 9 to 12 are a 1-month agency internship on real client tasks. The internship is the part to plan around your job, so ask about it on your onboarding call before you pay.</p>
+<h2 id="what-you-get">What you take away</h2>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Outcome</th><th>How AIM delivers it</th></tr></thead><tbody>
+<tr><td>Proof of skill</td><td>A live portfolio site on your own domain and hosting, and projects from each module</td></tr>
+<tr><td>A recognised record</td><td>A certificate issued by the agency that hosts your internship</td></tr>
+<tr><td>Interview readiness</td><td>CV rewrite, 3 mock interviews and interview prep from week 1</td></tr>
+<tr><td>Current skills</td><td>AI in all nine modules: Claude, WordPress MCP, ad account MCPs, CRO automations, chatbots</td></tr>
+<tr><td>Support after the course</td><td>Six months of mentor support and 1-on-1 doubt sessions in English, Hindi, Malayalam and Tamil</td></tr>
+</tbody></table></div>
+<h2 id="honest">What to weigh before you join</h2>
+<ul>
+<li>Live evening classes for 12 weeks are a real load next to a job. Think about your busiest work months.</li>
+<li>A certificate and a portfolio open doors but do not promise a role or a salary.</li>
+<li>If your goal is a leadership marketing role, experience still counts more than any course.</li>
+</ul>
+<h2 id="fee">Fee</h2>
+<p>Rs 5,999 with limited tool access, or Rs 9,999 with full tool access and live ad experience on an agency or brand account with a real ad budget. The training and internship are the same. You pay on your onboarding call, after your questions are answered, and a 7-day money-back guarantee applies. Compare it with other options in the <a href="/best-digital-marketing-course">best digital marketing course comparison</a>.</p>
+${DIFF('India')}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li>
+<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li>
+<li><a href="/digital-marketing-resume">Digital marketing resume</a></li>
+<li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li>
+<li><a href="/blogs/digital-marketing-course-with-placement-india">Course with placement: what to check</a></li>
+</ul>`;
+  write('digital-marketing-course-for-working-professionals.html', page({ theme: 'ocean', layout: 'card',
+    path: p, title, desc, kicker: 'For working professionals', h1: 'Digital marketing course for working professionals: evening classes, 12 weeks',
+    answer: 'The AIM digital marketing course runs live online from 8 to 10 pm for 12 weeks, so it can fit around a job. It covers a WordPress site, SEO, content, ads on five platforms and media planning with AI in every module, and ends with a 1-month agency internship and a portfolio. It costs Rs 5,999 or Rs 9,999 with full tool access.',
+    lead: 'Evening classes, what you take away and what to weigh before you join.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['For working professionals', null]], body, faq,
+    course: courseLd({ name: 'Digital Marketing Course for Working Professionals (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['For working professionals', p]]),
+  }));
+}
+
 // ---------- HTML sitemap (not in seo-pages.json: it has no Course schema) ----------
 {
   const blogDir = path.join(ROOT, 'blogs');
@@ -1732,7 +1853,7 @@ ${faqHtml(faq)}
 <ul><li><a href="/">Home: the AIM program, fee and how to apply</a></li><li><a href="/about">About AIM</a></li><li><a href="/blogs">Blog</a></li><li><a href="/terms">Terms and refund policy</a></li><li><a href="/all-pages">All pages</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul>
 <h2 id="courses">Courses</h2>
 <ul><li><a href="/digital-marketing-course">Digital marketing course in India</a></li><li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
-<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/best-digital-marketing-courses-bangalore">Best digital marketing courses in Bangalore, compared</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li></ul>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/best-digital-marketing-courses-bangalore">Best digital marketing courses in Bangalore, compared</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li></ul>
 <h2 id="cities">Digital marketing course by city</h2>
 <ul>${CITIES.map((c) => `<li><a href="/digital-marketing-course/${c.slug}">Digital marketing course in ${esc(c.name)}</a></li>`).join('')}</ul>
 <h2 id="blog-posts">Blog posts</h2>

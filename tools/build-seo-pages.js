@@ -277,7 +277,7 @@ function courseLd(o) {
       { '@type': 'Offer', name: 'AIM program, with limited tool access', price: '5999', priceCurrency: 'INR', category: 'Paid', url: SITE + '/#bonus' },
       { '@type': 'Offer', name: 'AIM program, with full tool access', price: '9999', priceCurrency: 'INR', category: 'Paid', url: SITE + '/#bonus' },
     ],
-    hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT2H per weekday' },
+    hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT100H', courseSchedule: { '@type': 'Schedule', duration: 'PT2H', repeatFrequency: 'Daily', repeatCount: 50 } },
   };
   c.review = o.reviews || REVIEWS_LD;
   c.timeRequired = 'P12W';

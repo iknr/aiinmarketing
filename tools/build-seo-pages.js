@@ -57,7 +57,8 @@ const NAMED_INST = [
   ['PW Skills, Digital Marketing with AI', '₹35,000', '3 months, 125+ hours', 'Tools listed on the page', 'Course certificate'],
   ['Masai School, Digital Marketing', 'Pay-after-placement model on its page; the IIM Trichy programme shows ₹85,000 + GST upfront', '6 months, online', 'Not listed in what we read', 'IIM certificate on those programmes'],
   ['IIM Tiruchirappalli, Digital Marketing with Applied AI', '₹85,000 + GST (2025 batch page)', '6 months, online, Saturdays', 'Not listed', 'IIM Tiruchirappalli certificate'],
-  ['IIM Calcutta, Digital and AI-Driven Marketing (DigiAIM)', 'Check with provider', '6 months, online, Saturdays', 'Simulations and a capstone project', 'IIM Calcutta programme certificate'],
+  ['IIM Calcutta, Digital and AI-Driven Marketing (DigiAIM)', '₹2,90,000 + GST (checked 13 December 2026); needs a graduate with at least 2 years of work experience', '6 months, online, Saturdays', 'Simulations and a capstone project', 'IIM Calcutta programme certificate'],
+  ['Great Learning, PG Program in Strategic Digital Marketing (with Great Lakes Executive Learning)', '₹1,25,000 + GST on its fees page (checked 13 December 2026)', '6 months, online', 'Not listed in what we read', 'Advanced Certificate from Great Lakes Executive Learning'],
   ['ASAP Kerala (Government of Kerala), Digital Marketing Programme', '₹18,000', '120 hours over 3 months, online', 'Not listed', 'Certificate, placement grooming'],
   ['Other low-fee names that appear in search answers: Pantech, Skillgenic, Smart Marketing Zone, GRN Digital Academy, MXSII, V-Leads', 'No fee page we could read; check with each provider', 'Check with provider', 'Check with provider', 'Check with provider']
 ];
@@ -529,6 +530,16 @@ ${DIFF('')}
 <p>Companies are moving routine marketing work to AI and keeping people for judgement: setting goals, reading results honestly and fixing what the tools get wrong. The World Economic Forum&rsquo;s Future of Jobs Report 2025 found that 86% of surveyed employers expect AI and information processing technologies to transform their business by 2030. Microsoft&rsquo;s 2025 Work Trend Index found 78% of leaders considering hiring for AI-specific roles. A marketer who already works this way is useful sooner. See the full argument and sources in <a href="/blogs/ai-native-digital-marketing-course-why-companies-need-it">AI-native marketing: why companies hire marketers trained AI-first</a>, and how we compare in <a href="/best-digital-marketing-course">the best digital marketing course in India</a>.</p>
 <h2 id="what-you-build">What you build</h2>
 <p>Each module ends with a project in your portfolio: a live website, an SEO audit and roadmap, a 30-day content calendar with one working automation, campaign setups on five platforms, a media plan, your own AI marketing assistant, a lead-to-CRM workflow with a chatbot, a brand kit, and an ad-account audit with a CRO test plan.</p>
+<h2 id="ai-head-to-head">AI digital marketing course in India: AIM, IIM Calcutta, NIIT, Great Learning and Skill India</h2>
+<p>Details were checked on 13 December 2026 from each provider&rsquo;s public page. Fees and batches change, so confirm them before you pay. We run AIM, so we are not neutral. &ldquo;Not listed&rdquo; means we did not find it on the page we read.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Course</th><th>Length and format</th><th>Fee shown</th><th>Who it is for</th></tr></thead><tbody>
+<tr class="aimb-hot"><td><strong>AIM, AI digital marketing course (us)</strong></td><td>12 weeks, 100 to 120 hours, live online, 8 to 10 pm IST, AI in all nine modules, 1-month agency internship</td><td>₹5,999 (limited tool access) or ₹9,999 (full tool access)</td><td>Students, freshers, career switchers and owners; no marketing experience needed</td></tr>
+<tr><td><a href="https://www.iimcal.ac.in/ldp/digital-and-ai-driven-marketing-digiaim" rel="nofollow noopener">IIM Calcutta, Digital and AI-Driven Marketing (DigiAIM)</a></td><td>6 months, online</td><td>₹2,90,000 + GST</td><td>Graduates with at least 2 years of work experience</td></tr>
+<tr><td><a href="https://www.niit.com/india/blog/best-digital-marketing-training-with-certification-guide" rel="nofollow noopener">NIIT, Digital Marketing program</a></td><td>20 to 24 weeks, online, mentor-led</td><td>₹65,000 to ₹75,000 + GST on its guide; the amount depends on the batch</td><td>Students and early-career learners</td></tr>
+<tr><td><a href="https://greatlearning.in/digital-marketing/courses/fees" rel="nofollow noopener">Great Learning, PG Program in Strategic Digital Marketing</a></td><td>6 months, online</td><td>₹1,25,000 + GST</td><td>Working professionals who want a university-style certificate</td></tr>
+<tr><td>Skill India Digital Hub, Certificate Course in Digital Marketing</td><td>140 hours, online, self-paced</td><td>Free, as listed on the portal</td><td>Beginners who want a free first step</td></tr>
+</tbody></table></div>
+<p>The fee gap is large, but the programs are different. IIM Calcutta and Great Learning are executive programs with an entry bar. The Skill India course is free and a good first step. If you want AI inside every module, live evening classes and an agency internship at one fee, that is what AIM is built for. Whatever you pick, ask what you build and whether the fee lists the tools.</p>
 <h2 id="plan">The 12-week path</h2>
 ${PLAN}
 ${COMPARE_ALL}
@@ -549,7 +560,7 @@ ${faqHtml(faq)}
 <li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
 <li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
 <li><a href="/digital-marketing-course-under-10000">Digital marketing course under &#8377;10,000</a></li>
-<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li>
+<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-projects">Digital marketing projects</a></li><li><a href="/digital-marketing-resume">Digital marketing resume</a></li><li><a href="/digital-marketing-freelancing">Digital marketing freelancing</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li><li><a href="/performance-marketing-course">Performance marketing course</a></li>
 <li><a href="/blogs/agentic-ai-marketing-work-competitors-hand-to-agents">The marketing work competitors are handing to AI agents</a></li>
 <li><a href="/blogs/ai-in-marketing-course-what-to-look-for">Seven questions to ask before paying for an AI marketing course</a></li>
 </ul>`;
@@ -1863,6 +1874,63 @@ ${faqHtml(faq)}
   }));
 }
 
+// ---------- Performance marketing course page ----------
+{
+  const p = '/performance-marketing-course';
+  const title = 'Performance Marketing Course in India, Live Online | AIM';
+  const desc = 'Performance marketing course in India: paid ads on five platforms, tracking and CRO with AI. Live online evenings, 12 weeks, agency internship. From Rs 5,999.';
+  const faq = [
+    ['What is a performance marketing course?', 'It teaches you to run paid campaigns that are judged on results such as leads and sales. You learn audiences, creative, budgets, tracking and testing, and how to read the numbers and fix a campaign that is not working.'],
+    ['Can a beginner learn performance marketing?', 'Yes. AIM starts from the basics and builds step by step, so you do not need marketing experience. You learn the core modules first, then go deeper in the Performance and Growth track.'],
+    ['Which ad platforms does the course cover?', 'Module 4 covers ads on Facebook, Instagram, LinkedIn, Snapchat and X. You also work in tools such as Google Ads, Meta Ads and GA4, and you use MCPs to review ad accounts with AI.'],
+    ['Do I have to spend my own money on ads?', 'No. On both plans you build campaign setups with targeting, creative, budget logic and a test plan. The ₹9,999 plan also gives you live ad experience on an agency or brand account with a real ad budget.'],
+    ['What do I build in the Performance and Growth track?', 'An ad-account audit and a CRO test plan. The track covers ads, CRO and ecommerce growth, with AI doing the routine review and you deciding what to change.'],
+    ['How long is the performance marketing course and what does it cost?', '12 weeks and 100 to 120 hours of live online training, Monday to Friday, 8 to 10 pm IST. The fee is ₹5,999 with limited tool access or ₹9,999 with full tool access. The training and the 1-month agency internship are the same.'],
+    ['What jobs can I get after a performance marketing course?', 'Common entry roles are performance marketing executive, ads executive and growth marketer, and you can also freelance. AIM offers placement support, not a job guarantee.'],
+    ['Is performance marketing the same as digital marketing?', 'Performance marketing is one part of digital marketing, the part where paid channels are measured against a goal. AIM teaches the whole of digital marketing in nine modules, so you can pick performance as your track.'],
+  ];
+  const body = `
+<h2 id="what">What performance marketing is</h2>
+<p>Performance marketing is paid marketing where you pay for a result and check the result. You set a goal such as leads, sign-ups or sales, run ads on one or more platforms, track what happens and change the campaign based on the numbers. It rewards people who can read data, test ideas quickly and explain what they did.</p>
+<h2 id="learn">What you learn and build</h2>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Skill</th><th>Where you learn it</th><th>What you build</th></tr></thead><tbody>
+<tr><td>Paid ads on Facebook, Instagram, LinkedIn, Snapchat and X</td><td>Module 4</td><td>Campaign setups with targeting, creative, budget logic and a test plan</td></tr>
+<tr><td>Landing pages that convert</td><td>Module 1: WordPress, WordPress MCP and vibe coding</td><td>A live landing page on your own site</td></tr>
+<tr><td>Budget and channel planning</td><td>Module 5: media planning</td><td>A media plan for a brand launch</td></tr>
+<tr><td>Tracking and measurement</td><td>Marktech track: GA4, Google Tag Manager and CRM workflows</td><td>A lead-to-CRM workflow with a working chatbot</td></tr>
+<tr><td>Account audits and CRO</td><td>Performance and Growth track</td><td>An ad-account audit and a CRO test plan</td></tr>
+</tbody></table></div>
+<p>AI is used inside each of these, not taught as a separate chapter. You direct the tools, check what they produce and own the result. See the full path on the <a href="/digital-marketing-course-syllabus">syllabus page</a>.</p>
+<h2 id="tools">Tools you use</h2>
+<p>You work in real platforms: Meta Ads, Google Ads, GA4, Google Tag Manager, Semrush, Claude and MCPs for ad accounts, among others. The ₹5,999 plan has limited tool access and the ₹9,999 plan has full tool access. The fee page lists each tool and the plan that includes it.</p>
+<h2 id="plan">The 12-week path</h2>
+${PLAN}
+<h2 id="internship">Real work in the agency internship</h2>
+<p>Weeks 9 to 12 are a 1-month internship at an agency, on client tasks, with a certificate from the agency. That gives you proof of work to show: your campaign setups, your audit and your test plan. Read <a href="/digital-marketing-course-with-internship">how the internship works</a>.</p>
+${COMPARE_TRACKS}
+<h2 id="fee">Fee compared with other options</h2>
+<p>The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan adds full tool access and live ad experience on an agency or brand account with a real ad budget. The training and the internship are the same.</p>
+${FEE_TABLE}
+${DIFF('India')}
+${faqHtml(faq)}
+<h2 id="more">More</h2>
+<ul>
+<li><a href="/digital-marketing-course">Digital marketing course in India: the full program</a></li>
+<li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
+<li><a href="/digital-marketing-course-with-real-projects">Digital marketing course with real projects</a></li>
+<li><a href="/digital-marketing-course-with-tool-access">Digital marketing course with tool access</a></li>
+<li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li>
+</ul>`;
+  write('performance-marketing-course.html', page({ theme: 'sunrise', layout: 'left',
+    path: p, title, desc, kicker: 'Performance marketing course', h1: 'Performance marketing course in India: ads, tracking and CRO with AI',
+    answer: 'The AIM performance marketing course is a 12-week live online program where you run paid campaign setups on five ad platforms, learn tracking and CRO, and spend a month on client tasks in an agency. AI is used in every module. Evening classes, from ₹5,999, or ₹9,999 with full tool access.',
+    lead: 'Paid ads, tracking, CRO and an ad-account audit, with AI in every module. Live online, from ₹5,999.',
+    crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Performance marketing course', null]], body, faq,
+    course: courseLd({ name: 'Performance Marketing Course (AIM)', desc, path: p }),
+    breadcrumb: crumbLd([['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], ['Performance marketing course', p]]),
+  }));
+}
+
 // ---------- HTML sitemap (not in seo-pages.json: it has no Course schema) ----------
 {
   const blogDir = path.join(ROOT, 'blogs');
@@ -1882,7 +1950,7 @@ ${faqHtml(faq)}
 <ul><li><a href="/">Home: the AIM program, fee and how to apply</a></li><li><a href="/about">About AIM</a></li><li><a href="/blogs">Blog</a></li><li><a href="/terms">Terms and refund policy</a></li><li><a href="/all-pages">All pages</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul>
 <h2 id="courses">Courses</h2>
 <ul><li><a href="/digital-marketing-course">Digital marketing course in India</a></li><li><a href="/ai-digital-marketing-course">AI digital marketing course</a></li>
-<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/best-digital-marketing-courses-bangalore">Best digital marketing courses in Bangalore, compared</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li></ul>
+<li><a href="/best-digital-marketing-course">Best digital marketing course in India</a></li><li><a href="/best-digital-marketing-courses-bangalore">Best digital marketing courses in Bangalore, compared</a></li><li><a href="/vibe-marketing-course">Vibe marketing course</a></li><li><a href="/digital-marketing-course-online">Online digital marketing course</a></li><li><a href="/digital-marketing-course-with-internship">Digital marketing course with internship</a></li><li><a href="/digital-marketing-course-syllabus">Digital marketing course syllabus</a></li><li><a href="/digital-marketing-course-after-12th">Digital marketing course after 12th</a></li><li><a href="/digital-marketing-course-for-business-owners">Digital marketing course for business owners</a></li><li><a href="/digital-marketing-course-for-working-professionals">Digital marketing course for working professionals</a></li><li><a href="/performance-marketing-course">Performance marketing course</a></li></ul>
 <h2 id="cities">Digital marketing course by city</h2>
 <ul>${CITIES.map((c) => `<li><a href="/digital-marketing-course/${c.slug}">Digital marketing course in ${esc(c.name)}</a></li>`).join('')}</ul>
 <h2 id="blog-posts">Blog posts</h2>

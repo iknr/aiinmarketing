@@ -595,7 +595,7 @@ html { scroll-padding-top: 126px; }
 .aimh-sub { margin-top: 10px; padding-top: 6px; border-top: 1px solid #e7e1d4; display: grid; gap: 2px; }
 .aimh-links > a.aimh-apply { white-space: nowrap; }
 /* aim-chat.css */
-/* AIM assistant (1.1.0): launcher + pre-written question flow. Colours are fixed so page themes do not change it. */
+/* AIM assistant (1.1.1): launcher + pre-written question flow. Colours are fixed so page themes do not change it. */
 .aimc-launcher, .aimc-panel { font-family: "Plus Jakarta Sans","Segoe UI",sans-serif; letter-spacing: 0; color: #111827; box-sizing: border-box; }
 .aimc-panel *, .aimc-launcher * { box-sizing: border-box; }
 .aimc-launcher { position: fixed; z-index: 9980; right: 12px; bottom: 16px; display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px 8px 8px; font: 800 15px/1 "Plus Jakarta Sans","Segoe UI",sans-serif; color: #111827; background: #fff; border: 2px solid #111827; border-radius: 999px; box-shadow: 3px 3px 0 #111827; cursor: pointer; }
@@ -627,7 +627,7 @@ html { scroll-padding-top: 126px; }
 .aimc-btn:hover { background: #eef3fe; }
 .aimc-primary { color: #fff; background: #0b4fd6; border-color: #111827; box-shadow: 2px 2px 0 #111827; }
 .aimc-primary:hover { background: #0a45bd; }
-@media (max-width: 380px) { .aimc-ltext { display: none; } .aimc-launcher { padding: 6px; } }
+@media (max-width: 820px) { .aimc-ltext { display: none; } .aimc-launcher { padding: 4px; right: 8px; bottom: 10px; box-shadow: 2px 2px 0 #111827; } .aimc-av { width: 30px; height: 30px; } }
 @media print { .aimc-launcher, .aimc-panel { display: none !important; } }
 @media (prefers-reduced-motion: reduce) { .aimc-panel.is-in, .aimc-msg { animation: none; } }
 

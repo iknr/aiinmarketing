@@ -404,7 +404,7 @@ ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-
   const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({
     path: p, title, desc, kicker: 'Live online, for learners in ' + c.name,
-    h1: BEST ? `Best digital marketing course in ${c.name}: what to check, and how AIM compares` : (c.h1 || `Digital marketing course in ${c.name}: live online, AI built into every module`),
+    h1: BEST ? `Best digital marketing course in ${c.name}: how AIM compares` : (c.h1 || `Digital marketing course in ${c.name}: live online, with AI`),
     answer: `Yes, you can take a good digital marketing course from ${c.name} without moving anywhere. AIM by Adsmentor is a live online AI digital marketing course: 12 weeks, nine modules, a 1-month agency internship, and live classes 8 to 10 pm IST on weekdays. It costs ₹5,999, or ₹9,999 with full tool access, with a 7-day money-back guarantee.`,
     lead: c.lead || `A live online AI digital marketing course for learners in ${c.name}. Twelve weeks, nine modules, a 1-month agency internship, from ₹5,999.`,
     crumbs: [['Home', '/'], ['Digital marketing course', '/digital-marketing-course'], [c.name, null]],
@@ -910,7 +910,7 @@ ${faqHtml(faq)}
 {
   const p = '/best-digital-marketing-courses-bangalore';
   const title = 'Best Digital Marketing Course in Bangalore (2027), Compared';
-  const desc = 'Best digital marketing courses and institutes in Bangalore compared: NIDM, Digital Academy 360, Indras, ExcelR, Web Marketing Academy and AIM. Format, length, fee shown.';
+  const desc = 'Best digital marketing courses in Bangalore compared: NIDM, Digital Academy 360, Indras, ExcelR, Web Marketing Academy and AIM. Format, length and fee.';
   const LIST = [
     ['AIM (AI in Marketing) by Adsmentor', '/digital-marketing-course/bangalore', 'Live online, join from anywhere in Bangalore', '12 weeks: 8 weeks of training and a 1-month agency internship, 100 to 120 hours, Monday to Friday 8 to 10 pm IST', 'Published: &#8377;5,999 (limited tool access) or &#8377;9,999 (full tool access)', 'Agency internship certificate and a 9-project portfolio on your own domain', '&#8377;5,999 or &#8377;9,999'],
     ['National Institute of Digital Marketing (NIDM)', 'https://nidmindia.com/', 'Classroom (BTM, Jayanagar, Koramangala) and online', '55+ modules and 100 hours of practical training, as listed on its site', 'Not shown on the page; ask for a written quote', 'Institute certificate; the site mentions placement support', '&#8377;25,000 to &#8377;75,000'],
@@ -998,7 +998,7 @@ ${faqHtml(faq)}
 {
   const p = '/digital-marketing-course-online';
   const title = 'Best Online Digital Marketing Course in India (2027)';
-  const desc = 'Best online digital marketing course in India: live evening classes, tool access, a 1-month agency internship and 6 months of mentor support. Rs 5,999 or Rs 9,999.';
+  const desc = 'Best online digital marketing course in India: live evening classes, tool access, 1-month agency internship, 6 months of mentor support. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Are the classes live or pre-recorded?', 'They are live, Monday to Friday, 8 to 10 pm IST. Weekends are used for one-on-one doubt clearing, project reviews and interview prep.'],
     ['Is an online digital marketing course as good as a classroom one?', 'It can be, if the classes are live and you do real work. AIM is live, with weekly assignments for your portfolio, one-on-one doubt clearing on weekends and a 1-month online agency internship.'],
@@ -1041,7 +1041,7 @@ ${faqHtml(faq)}
 {
   const p = '/digital-marketing-course-with-real-projects';
   const title = 'Digital Marketing Course With Real and Live Projects | AIM';
-  const desc = 'Digital marketing course with real projects: 9 portfolio projects, a live site on your own domain and a 1-month agency internship on client tasks. Rs 5,999 or Rs 9,999.';
+  const desc = 'Digital marketing course with real projects: 9 portfolio projects, a live site on your own domain and a 1-month agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Which digital marketing course has real projects?', 'Look for work that could go in front of a client, done in the real platforms, and reviewed by someone. AIM has nine portfolio projects, one per module, and weeks 9 to 12 are real client tasks at a partner agency with a weekly mentor check-in.'],
     ['Is this a digital marketing course with live projects?', 'Yes. Every project runs live: your own website on your own domain and hosting, campaign setups in the real ad platforms, a working automation and a chatbot. Weeks 9 to 12 are live client tasks at a partner agency, reviewed by a mentor every week.'],
@@ -1717,7 +1717,7 @@ ${faqHtml(faq)}
 {
   const p = '/digital-marketing-course-for-business-owners';
   const title = 'Digital Marketing Course for Business Owners | AIM';
-  const desc = 'A live online digital marketing course for business owners in India: run your own site, SEO, ads, content and lead follow-up with AI. 12 weeks, evening classes, from Rs 5,999.';
+  const desc = 'Digital marketing course for business owners in India: run your own site, SEO, ads and lead follow-up with AI. 12 weeks, evening classes, from Rs 5,999.';
   const faq = [
     ['Is the AIM course meant for business owners?', 'AIM is built mainly for learners who want a marketing career or income, but the same nine modules teach the work a business owner needs: a website, SEO, content, ads on five platforms and automated follow-up. Owners can join the same live evening batch.'],
     ['Will I learn to run ads myself?', 'Yes. Module 4 covers ads on Facebook, Instagram, LinkedIn, Snapchat and X, and the Rs 9,999 plan adds live ad experience on an agency or brand account with a real ad budget.'],
@@ -1779,7 +1779,7 @@ ${faqHtml(faq)}
 {
   const p = '/digital-marketing-course-for-working-professionals';
   const title = 'Digital Marketing Course for Working Professionals | AIM';
-  const desc = 'A live online digital marketing course for working professionals in India: evening classes 8 to 10 pm, 12 weeks, AI in every module, from Rs 5,999. See who it suits.';
+  const desc = 'Digital marketing course for working professionals in India: evening classes 8 to 10 pm, 12 weeks, AI in every module, from Rs 5,999.';
   const faq = [
     ['Can I do the AIM course while working a full-time job?', 'Classes are live online in the evening, 8 to 10 pm, for 12 weeks. Many people with jobs can attend. Ask on your onboarding call how the 1-month agency internship in weeks 9 to 12 would fit around your hours.'],
     ['I am from a non marketing background. Can I switch?', 'Yes. You start from the basics with a WordPress site, SEO, content, ads and media planning, with AI in every module, and you finish with a live portfolio, a CV rewrite and 3 mock interviews.'],

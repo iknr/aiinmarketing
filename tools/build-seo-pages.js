@@ -439,6 +439,14 @@ ${PLAN}
 <h2 id="why-ai">Why the course is built around AI</h2>
 <p>AI now does most routine marketing tasks. If you do not learn how companies use AI at work, employers have less reason to hire you. So you practise with Claude, WordPress MCP, ads MCPs, CRO automations and chatbots inside the platforms, on briefs shaped like real company work. Read more on the <a href="/ai-digital-marketing-course">AI digital marketing course</a> and <a href="/vibe-marketing-course">vibe marketing course</a> pages, or see how <a href="/digital-marketing-course-online">the online format</a> works.</p>
 ${DIFF('')}
+<h2 id="diploma">Digital marketing diploma or course: which one to pick</h2>
+<p>A diploma usually runs six to twelve months and covers the main channels in a set order. A short course is faster and more focused. The AIM program is a 12-week course, not a diploma, so it takes less time and still includes four specialisations and a 1-month agency internship. Ask any provider if classes are live, whether you work on real tools and who issues the certificate.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Option</th><th>Usual length</th><th>Good fit if</th></tr></thead><tbody>
+<tr><td>Diploma</td><td>6 to 12 months</td><td>You want a longer structured path and have the time</td></tr>
+<tr><td>Short certificate</td><td>3 to 6 months</td><td>You want one skill area and a certificate</td></tr>
+<tr><td>AIM program</td><td>12 weeks, live online</td><td>You want AI in every module, projects and an agency internship in one fee</td></tr>
+</tbody></table></div>
+<p>See the <a href="/digital-marketing-course-syllabus">syllabus and duration</a> page and the <a href="/digital-marketing-course-after-12th">after 12th</a> page for more.</p>
 <h2 id="fee">Fee and how it compares</h2>
 <p>There are two plans. &#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access. The training, the four specialisations and the agency internship are the same in both.</p>
 ${FEE_TABLE}
@@ -1040,7 +1048,7 @@ ${faqHtml(faq)}
 // ---------- digital marketing course with real projects ----------
 {
   const p = '/digital-marketing-course-with-real-projects';
-  const title = 'Digital Marketing Course With Real and Live Projects | AIM';
+  const title = 'AI Integrated Digital Marketing Course With Live Projects';
   const desc = 'Digital marketing course with real projects: 9 portfolio projects, a live site on your own domain and a 1-month agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Which digital marketing course has real projects?', 'Look for work that could go in front of a client, done in the real platforms, and reviewed by someone. AIM has nine portfolio projects, one per module, and weeks 9 to 12 are real client tasks at a partner agency with a weekly mentor check-in.'],
@@ -1230,7 +1238,7 @@ ${faqHtml(faq)}
 // ---------- digital marketing course with internship ----------
 {
   const p = '/digital-marketing-course-with-internship';
-  const title = 'Digital Marketing Course With Internship and AI | AIM';
+  const title = 'AI Integrated Digital Marketing Course With Internship | AIM';
   const desc = 'Digital marketing course with AI and a 1-month agency internship on real client tasks, tool access and an agency certificate. Rs 5,999 or Rs 9,999.';
   const faq = [
     ['Is the internship really included in the fee?', 'Yes. The 1-month agency internship is weeks 9 to 12 of the program and is in both plans, ₹5,999 and ₹9,999. There is no separate internship fee.'],
@@ -1317,9 +1325,11 @@ ${faqHtml(faq)}
 // ---------- Syllabus pillar page ----------
 {
   const p = '/digital-marketing-course-syllabus';
-  const title = 'Digital Marketing Course 2027: Fees and Syllabus | AIM';
+  const title = 'Digital Marketing Course: Duration, Fees, Syllabus | AIM';
   const desc = 'Digital marketing course 2027 fees and syllabus: 12 weeks, 100 to 120 hours, 9 modules with AI in each, live online, agency internship. Rs 5,999 or Rs 9,999.';
   const faq = [
+    ['How long is a digital marketing course?', 'It depends on the type. A degree takes three years, a diploma six to twelve months and a short certificate three to six months. The AIM course takes 12 weeks and 100 to 120 hours, with live classes two hours a day on weekdays and a 1-month agency internship.'],
+    ['What are the digital marketing course duration and fees at AIM?', '12 weeks and 100 to 120 hours of training. The fee is ₹5,999 with limited tool access or ₹9,999 with full tool access. The training, the four specialisations and the internship are the same in both plans.'],
     ['What is in the AIM digital marketing course syllabus?', 'Nine modules over 12 weeks, 100 to 120 hours of training. Weeks 1 to 4 are five core modules: web development with WordPress, WordPress MCP and vibe coding; SEO and AI search; social media, content and automations; ads on Facebook, Instagram, LinkedIn, Snapchat and X; and media planning. Weeks 5 to 8 are four specialisations: AI Generalist, Marktech, Branding and Content, and Performance and Growth. Weeks 9 to 12 are a 1-month agency internship.'],
     ['What does an AI integrated digital marketing course mean?', 'AI is used inside every module, not taught as one separate chapter. You use Claude, WordPress MCP, MCPs for ad accounts, CRO automations and chatbots on the same tasks a marketer does at work, such as building a site, auditing SEO, running ads and planning media.'],
     ['Is the course fully online, and can I join from anywhere in India?', 'Yes. Classes are live online, Monday to Friday, 8 to 10 pm IST, so you can join from any city in India without moving. Class recordings are available in the LMS.'],
@@ -1358,6 +1368,14 @@ ${COMPARE_TRACKS}
 <h2 id="online">A digital marketing course online, live, from any city in India</h2>
 <p>You do not need to live near a training centre. The course is a live digital marketing course online, for students and working people anywhere in India, with classes in the evening. See the <a href="/digital-marketing-course-online">online digital marketing course</a> page for how the format works, or browse the <a href="/digital-marketing-course">digital marketing course in India</a> page and the <a href="/all-pages">city pages</a>.</p>
 ${DIFF('India')}
+<h2 id="duration">How long is the digital marketing course?</h2>
+<p>The AIM digital marketing course takes 12 weeks and 100 to 120 hours of training. Classes run for two hours a day, Monday to Friday, 8 to 10 pm IST. Weeks 1 to 4 are five core modules, weeks 5 to 8 are four specialisations, and weeks 9 to 12 are a 1-month agency internship. Other routes run longer, as the table shows.</p>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Route</th><th>Usual length</th><th>Fee</th></tr></thead><tbody>
+<tr><td>Degree (BBA or B.Sc in digital marketing)</td><td>3 years</td><td>Several lakh rupees</td></tr>
+<tr><td>Diploma</td><td>6 to 12 months</td><td>Varies by institute</td></tr>
+<tr><td>Short certificate</td><td>3 to 6 months</td><td>Varies by institute</td></tr>
+<tr><td>AIM program</td><td>12 weeks, live online</td><td>&#8377;5,999 or &#8377;9,999</td></tr>
+</tbody></table></div>
 <h2 id="plans">Digital marketing course fees 2027: what is included</h2>
 ${PLAN}
 <p>The training is the same in both plans. The ₹5,999 plan has limited tool access (Spectra Pro, Elementor Pro, Canva and Semrush, plus domain and hosting). The ₹9,999 plan adds full tool access and live ad experience on an agency or brand account with a real ad budget.</p>
@@ -1386,9 +1404,10 @@ ${faqHtml(faq)}
 // ---------- After 12th pillar page ----------
 {
   const p = '/digital-marketing-course-after-12th';
-  const title = 'Digital Marketing Course After 12th: Eligibility, Fees | AIM';
+  const title = 'Digital Marketing Course After 12th: Fees, Syllabus | AIM';
   const desc = 'Digital marketing course after 12th: who can join from any stream, what you learn, fees and careers. Live online, AI in every module, internship included.';
   const faq = [
+    ['What is the eligibility for a digital marketing course after 12th?', 'You need to have passed 12th. Any stream is fine, and you do not need coding or marketing experience. AIM starts from building a website and goes step by step.'],
     ['Can I do a digital marketing course after 12th?', 'Yes. You can start right after 12th, from any stream. AIM starts from building a website and goes step by step, so you do not need marketing experience.'],
     ['Which stream is best for digital marketing after 12th: commerce, science or arts?', 'None is required. Commerce students find the business side familiar, science students often like the analytics, and arts students often like content and branding. The course teaches all of it from the start, so your stream does not decide whether you can join.'],
     ['Do I need maths or coding for digital marketing?', 'No coding is needed. You use everyday numbers for budgets and reports, and you build your site with WordPress and AI tools instead of writing code from scratch.'],
@@ -1402,6 +1421,16 @@ ${faqHtml(faq)}
   const body = `
 <h2 id="can-you">Can you do digital marketing after 12th?</h2>
 <p>Yes, and 12th pass is enough to start. Digital marketing is a skill you can learn in months and use to get an entry-level job, an internship or your first freelance client, while you are still in college. You do not need a particular stream. You do not need to know coding. You do need to practise on real tools, because that is what employers test.</p>
+<h2 id="after-12th-facts">Digital marketing course after 12th at a glance</h2>
+<div class="aimb-tablewrap"><table class="aimb-table"><thead><tr><th>Question</th><th>Answer for the AIM program</th></tr></thead><tbody>
+<tr><td>Who can join</td><td>Anyone who has passed 12th, from any stream</td></tr>
+<tr><td>Coding needed</td><td>No</td></tr>
+<tr><td>How long</td><td>12 weeks, 100 to 120 hours of live training</td></tr>
+<tr><td>Class timing</td><td>Live online, Monday to Friday, 8 to 10 pm IST, so college hours stay free</td></tr>
+<tr><td>Internship</td><td>1 month at an agency, with a certificate from the agency</td></tr>
+<tr><td>Fee</td><td>&#8377;5,999 with limited tool access, or &#8377;9,999 with full tool access</td></tr>
+<tr><td>Refund</td><td>7-day money-back guarantee, and you pay only after an onboarding call</td></tr>
+</tbody></table></div>
 <h2 id="streams">Digital marketing after 12th: commerce, science or arts</h2>
 <ul>
 <li><strong>Commerce:</strong> Budgets, pricing and customer behaviour will feel familiar. Ads and media planning are a natural fit.</li>

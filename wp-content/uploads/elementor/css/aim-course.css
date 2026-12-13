@@ -503,3 +503,4 @@
 .cv-glance .aimb-table thead th:nth-child(2) { background: #ffd43b; color: #111827; }
 .cv-glance .aimb-table tbody td:nth-child(2) { background: #fff8d6 !important; font-weight: 700; color: #111827; box-shadow: inset 4px 0 0 #ffd43b; }
 .cv-glance .aimb-table tbody td:nth-child(3) { color: #475569; }
+@media (max-width:480px){.cv-hero h1{font-size:28px;line-height:1.1;margin-bottom:12px}}

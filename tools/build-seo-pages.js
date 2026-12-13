@@ -301,6 +301,7 @@ const out = [];
 function write(rel, html) { out.push(rel); const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
 
 // ---------- city pages ----------
+const CITY_INTRO = require('./city-intros');
 const bySlug = Object.fromEntries(CITIES.map((c) => [c.slug, c]));
 for (const c of CITIES) {
   const p = `/digital-marketing-course/${c.slug}`;
@@ -402,7 +403,8 @@ ${near.map((n) => `<li><a href="/digital-marketing-course/${n.slug}">${n.hub ? '
 <ul>
 ${CITIES.filter((x) => x.region === 'kerala').map((x) => `<li><a href="/digital-marketing-course/${x.slug}">Digital marketing course in ${esc(x.name)}${x.alias ? ' (' + esc(x.alias) + ')' : ''}</a></li>`).join('\n')}
 </ul>` : (c.region === 'kerala' ? `<p class="aimb-small">Also in Kerala: <a href="/digital-marketing-course/kerala">digital marketing course in Kerala, all cities</a>.</p>` : '');
-  const body = '\n' + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
+  const intro = CITY_INTRO[c.slug] ? '<p>' + esc(CITY_INTRO[c.slug]) + '</p>\n\n' : '';
+  const body = '\n' + intro + orders[v].flatMap((k) => (k === 'diff' && INST ? ['diff', 'inst'] : [k])).map((k) => sec[k] + (k === 'work' ? '\n' + keralaBlock : '')).join('\n\n');
   write(`digital-marketing-course/${c.slug}.html`, page({
     path: p, title, desc, kicker: 'Live online, for learners in ' + c.name,
     h1: BEST ? `Best digital marketing course in ${c.name}: how AIM compares` : (c.h1 || `Digital marketing course in ${c.name}: live online, with AI`),

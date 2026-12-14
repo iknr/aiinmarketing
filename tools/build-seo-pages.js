@@ -272,7 +272,7 @@ function crumbLd(items) {
 function courseLd(o) {
   const c = {
     '@context': 'https://schema.org', '@type': 'Course', name: o.name, description: o.desc, url: SITE + o.path, inLanguage: 'en-IN',
-    educationalLevel: 'Beginner', courseMode: 'online',
+    educationalLevel: 'Beginner',
     provider: { '@type': 'Organization', name: 'Adsmentor', sameAs: ['https://adsmentor.in', 'https://share.google/3I2iXEhTI1lQ2Bw6f'] },
     offers: [
       { '@type': 'Offer', name: 'AIM program, with limited tool access', price: '5999', priceCurrency: 'INR', category: 'Paid', url: SITE + '/#bonus' },
@@ -285,8 +285,6 @@ function courseLd(o) {
   c.aggregateRating = { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' };
   c.educationalCredentialAwarded = 'Agency internship certificate';
   if (o.rating) c.provider.aggregateRating = { '@type': 'AggregateRating', ratingValue: '4.9', bestRating: '5', reviewCount: '59' };
-  if (o.city) c.areaServed = { '@type': 'City', name: o.city };
-  else c.areaServed = { '@type': 'Country', name: 'India' };
   return c;
 }
 const COMMON_FAQ = [
